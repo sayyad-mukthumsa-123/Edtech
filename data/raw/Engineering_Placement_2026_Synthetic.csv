@@ -1,0 +1,1001 @@
+Student_ID,Gender,Branch,Graduation_Year,Class_10_Percentage,Class_12_Percentage,CGPA,Active_Backlogs,Internship,Projects,Certifications,Placement_Status,Company,Job_Role,Package_LPA,Placement_Type,Placement_Season,Location
+ENG1001,Female,Information Technology,2026,68.27,75.69,7.54,0,Yes,4,2,Placed,EXL,Data Analyst,9.69,On-Campus,January,Pune
+ENG1002,Female,Computer Science & Engineering,2026,98.52,85.18,7.02,2,Yes,1,4,Not Placed,,,0.0,,,
+ENG1003,Male,Civil Engineering,2026,89.0,87.86,7.56,1,Yes,1,2,Placed,Wipro,Software Engineer,5.27,On-Campus,December,Noida
+ENG1004,Female,Mechanical Engineering,2026,78.07,84.34,6.86,2,Yes,2,0,Placed,Google,Graduate Engineer Trainee,6.28,On-Campus,November,Ahmedabad
+ENG1005,Female,Information Technology,2026,80.25,82.81,8.04,0,No,0,2,Not Placed,,,0.0,,,
+ENG1006,Male,Electronics & Communication Engineering,2026,83.78,90.21,7.26,0,Yes,0,3,Not Placed,,,0.0,,,
+ENG1007,Female,Electrical Engineering,2026,76.02,63.61,7.58,0,No,2,3,Placed,Microsoft,Software Engineer,5.89,Off-Campus,March,Pune
+ENG1008,Female,Information Technology,2026,84.91,85.41,7.17,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1009,Female,Information Technology,2026,88.88,76.04,7.6,3,No,2,3,Not Placed,,,0.0,,,
+ENG1010,Female,Chemical Engineering,2026,57.84,76.14,5.83,0,No,3,0,Placed,NBCC,DevOps Engineer,7.15,Pool Campus,March,Delhi NCR
+ENG1011,Male,Computer Science & Engineering,2026,89.23,97.85,7.44,4,Yes,2,0,Placed,Tata Projects,QA Engineer,10.31,On-Campus,January,Delhi NCR
+ENG1012,Male,Electronics & Communication Engineering,2026,74.14,76.13,7.12,1,Yes,3,4,Placed,Indian Oil,DevOps Engineer,10.26,On-Campus,March,Pune
+ENG1013,Male,Architecture,2026,73.28,70.43,9.27,0,Yes,1,0,Placed,Shapoorji Pallonji,Graduate Engineer Trainee,8.83,On-Campus,October,Chennai
+ENG1014,Male,Chemical Engineering,2026,78.81,85.66,5.29,0,No,2,5,Placed,DLF,Graduate Engineer Trainee,10.58,On-Campus,March,Hyderabad
+ENG1015,Male,Information Technology,2026,81.41,81.16,7.75,1,No,1,5,Not Placed,,,0.0,,,
+ENG1016,Male,Civil Engineering,2026,85.01,78.09,8.39,1,Yes,1,2,Not Placed,,,0.0,,,
+ENG1017,Female,Mechanical Engineering,2026,80.62,98.22,5.97,0,No,0,0,Not Placed,,,0.0,,,
+ENG1018,Female,Computer Science & Engineering,2026,88.74,73.12,6.82,0,No,0,0,Placed,BASF,Data Analyst,6.13,On-Campus,November,Kolkata
+ENG1019,Female,Information Technology,2026,82.32,97.44,8.54,1,Yes,3,0,Placed,Amazon,Graduate Engineer Trainee,9.92,Off-Campus,January,Delhi NCR
+ENG1020,Female,Mechanical Engineering,2026,76.41,84.28,8.7,1,No,1,1,Placed,Shapoorji Pallonji,Data Analyst,13.91,On-Campus,November,Bengaluru
+ENG1021,Female,Computer Science & Engineering,2026,74.27,89.65,7.73,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1022,Male,Electronics & Communication Engineering,2026,90.14,77.6,6.87,0,No,4,0,Placed,Wipro,Graduate Engineer Trainee,9.8,On-Campus,October,Ahmedabad
+ENG1023,Female,Computer Science & Engineering,2026,79.23,86.25,7.56,0,Yes,4,0,Placed,DLF,Business Analyst,11.04,On-Campus,January,Mumbai
+ENG1024,Female,Mechanical Engineering,2026,76.33,78.01,7.61,0,No,0,0,Placed,Infosys,Graduate Engineer Trainee,6.67,Pool Campus,December,Kolkata
+ENG1025,Male,Computer Science & Engineering,2026,92.58,77.88,7.09,2,Yes,2,0,Not Placed,,,0.0,,,
+ENG1026,Male,Mechanical Engineering,2026,76.52,87.31,7.7,0,No,3,1,Placed,Mahindra & Mahindra,Data Analyst,13.79,Off-Campus,September,Kolkata
+ENG1027,Male,Architecture,2026,89.14,90.55,7.94,1,Yes,0,5,Placed,Infosys,Data Engineer,5.14,Off-Campus,December,Coimbatore
+ENG1028,Male,Civil Engineering,2026,70.95,73.56,7.49,0,No,7,0,Not Placed,,,0.0,,,
+ENG1029,Male,Electrical Engineering,2026,91.82,59.82,6.7,0,No,6,0,Not Placed,,,0.0,,,
+ENG1030,Female,Electronics & Communication Engineering,2026,94.91,69.84,7.91,0,No,5,0,Placed,ABB,Architect,7.66,On-Campus,February,Ahmedabad
+ENG1031,Male,Information Technology,2026,79.01,76.48,7.24,1,Yes,1,2,Placed,Cognizant,Graduate Engineer Trainee,21.42,On-Campus,March,Bengaluru
+ENG1032,Female,Electronics & Communication Engineering,2026,69.7,91.14,7.58,0,No,6,2,Not Placed,,,0.0,,,
+ENG1033,Male,Electronics & Communication Engineering,2026,71.3,84.53,6.12,2,Yes,1,2,Placed,L&T,Software Engineer,11.73,On-Campus,December,Mumbai
+ENG1034,Male,Civil Engineering,2026,72.67,76.35,6.94,0,No,2,2,Placed,Bosch,Mechanical Engineer,9.48,Off-Campus,October,Bengaluru
+ENG1035,Male,Architecture,2026,72.26,79.23,6.29,1,No,4,2,Not Placed,,,0.0,,,
+ENG1036,Male,Electronics & Communication Engineering,2026,78.9,86.33,8.5,2,No,0,2,Placed,Siemens,Data Analyst,7.17,Off-Campus,October,Chennai
+ENG1037,Male,Electronics & Communication Engineering,2026,79.12,83.53,6.8,2,No,2,1,Placed,PhonePe,QA Engineer,14.65,Off-Campus,December,Delhi NCR
+ENG1038,Male,Electrical Engineering,2026,89.1,80.48,7.52,0,No,5,1,Placed,Asian Paints,Graduate Engineer Trainee,18.14,On-Campus,December,Mumbai
+ENG1039,Male,Mechanical Engineering,2026,88.43,88.52,7.71,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1040,Male,Architecture,2026,98.32,90.04,6.72,1,No,4,0,Placed,Reliance Industries,Graduate Engineer Trainee,7.11,Pool Campus,October,Mumbai
+ENG1041,Male,Electrical Engineering,2026,86.59,78.42,6.29,2,Yes,3,2,Placed,Fractal,Graduate Engineer Trainee,8.4,On-Campus,January,Delhi NCR
+ENG1042,Female,Computer Science & Engineering,2026,81.86,83.54,6.84,0,No,2,2,Placed,Qualcomm,Software Engineer,10.72,On-Campus,October,Bengaluru
+ENG1043,Female,Information Technology,2026,85.65,83.99,6.8,1,Yes,2,1,Not Placed,,,0.0,,,
+ENG1044,Female,Chemical Engineering,2026,94.58,77.84,6.11,0,Yes,0,1,Placed,ZS Associates,QA Engineer,8.64,Off-Campus,February,Mumbai
+ENG1045,Male,Electronics & Communication Engineering,2026,89.12,83.07,7.45,0,Yes,3,1,Placed,Shapoorji Pallonji,Civil Engineer,10.82,On-Campus,September,Coimbatore
+ENG1046,Female,Chemical Engineering,2026,87.59,93.92,6.03,0,Yes,2,0,Placed,Cognizant,Business Analyst,13.79,Off-Campus,September,Delhi NCR
+ENG1047,Male,Chemical Engineering,2026,81.14,68.47,7.06,1,No,0,2,Not Placed,,,0.0,,,
+ENG1048,Male,Mechanical Engineering,2026,91.78,71.58,7.4,1,Yes,0,1,Placed,Indian Oil,Graduate Engineer Trainee,5.86,On-Campus,November,Pune
+ENG1049,Male,Chemical Engineering,2026,73.33,89.36,7.12,0,No,2,2,Placed,DLF,Software Engineer,21.57,On-Campus,November,Kolkata
+ENG1050,Male,Computer Science & Engineering,2026,83.7,71.59,7.24,0,No,6,3,Not Placed,,,0.0,,,
+ENG1051,Male,Mechanical Engineering,2026,66.31,84.16,6.25,2,No,0,2,Not Placed,,,0.0,,,
+ENG1052,Female,Electrical Engineering,2026,90.31,85.91,7.41,0,No,2,1,Placed,TCS,Civil Engineer,5.05,Off-Campus,November,Noida
+ENG1053,Male,Information Technology,2026,84.07,70.07,5.87,0,Yes,2,3,Placed,Cognizant,QA Engineer,25.9,Off-Campus,September,Bengaluru
+ENG1054,Male,Computer Science & Engineering,2026,78.36,85.22,6.55,1,Yes,2,1,Placed,Atlassian,Business Analyst,9.38,On-Campus,December,Chennai
+ENG1055,Male,Mechanical Engineering,2026,77.08,81.0,6.37,1,Yes,6,2,Placed,Infosys,Graduate Engineer Trainee,5.16,On-Campus,February,Kolkata
+ENG1056,Female,Computer Science & Engineering,2026,79.25,86.7,9.4,0,No,4,0,Placed,Infosys,Graduate Engineer Trainee,7.68,On-Campus,August,Ahmedabad
+ENG1057,Female,Computer Science & Engineering,2026,80.75,64.28,7.38,2,No,2,2,Placed,Capgemini,Civil Engineer,4.65,On-Campus,February,Delhi NCR
+ENG1058,Female,Electronics & Communication Engineering,2026,79.56,79.23,8.66,1,No,3,4,Not Placed,,,0.0,,,
+ENG1059,Female,Electronics & Communication Engineering,2026,87.67,92.25,7.6,0,Yes,2,0,Placed,Tata Power,QA Engineer,9.74,Off-Campus,September,Mumbai
+ENG1060,Male,Computer Science & Engineering,2026,74.84,73.52,6.97,0,No,0,1,Placed,Cognizant,Graduate Engineer Trainee,7.85,Off-Campus,August,Pune
+ENG1061,Male,Information Technology,2026,83.89,79.38,8.99,1,Yes,0,1,Placed,Bosch,DevOps Engineer,19.05,Pool Campus,December,Pune
+ENG1062,Male,Electronics & Communication Engineering,2026,76.94,97.77,6.31,1,No,3,1,Placed,Shapoorji Pallonji,Data Engineer,8.04,Pool Campus,January,Mumbai
+ENG1063,Male,Information Technology,2026,85.77,74.39,7.13,0,No,0,4,Not Placed,,,0.0,,,
+ENG1064,Male,Civil Engineering,2026,86.45,73.99,6.86,1,No,5,1,Placed,Cognizant,Data Analyst,12.02,Off-Campus,December,Mumbai
+ENG1065,Female,Electronics & Communication Engineering,2026,81.3,84.23,7.44,0,Yes,2,1,Placed,Capgemini,Electrical Engineer,6.36,Pool Campus,November,Pune
+ENG1066,Male,Computer Science & Engineering,2026,85.47,82.97,8.52,1,Yes,1,6,Placed,Wipro,Graduate Engineer Trainee,5.87,Off-Campus,November,Hyderabad
+ENG1067,Male,Mechanical Engineering,2026,71.26,75.86,5.89,0,Yes,2,3,Placed,Schneider Electric,DevOps Engineer,7.11,Pool Campus,October,Mumbai
+ENG1068,Female,Chemical Engineering,2026,76.84,78.38,7.44,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1069,Female,Information Technology,2026,71.45,85.8,7.86,2,Yes,1,1,Placed,Cognizant,Mechanical Engineer,6.37,On-Campus,December,Bengaluru
+ENG1070,Female,Electronics & Communication Engineering,2026,76.27,100.0,8.33,0,No,1,1,Not Placed,,,0.0,,,
+ENG1071,Male,Computer Science & Engineering,2026,72.7,88.83,7.43,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1072,Male,Architecture,2026,82.12,74.07,7.25,0,Yes,1,1,Placed,Cognizant,Data Analyst,4.94,Off-Campus,September,Kolkata
+ENG1073,Male,Civil Engineering,2026,69.91,90.35,7.56,0,No,3,1,Placed,Siemens,Graduate Engineer Trainee,24.65,Off-Campus,December,Noida
+ENG1074,Male,Electronics & Communication Engineering,2026,79.95,70.18,6.24,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1075,Male,Chemical Engineering,2026,71.78,63.94,8.74,1,No,3,1,Placed,Wipro,Data Analyst,8.08,On-Campus,September,Bengaluru
+ENG1076,Female,Electrical Engineering,2026,95.28,80.25,7.22,0,Yes,1,0,Placed,Schneider Electric,Civil Engineer,7.16,On-Campus,March,Noida
+ENG1077,Male,Information Technology,2026,85.68,85.99,7.21,0,No,3,1,Placed,Google,DevOps Engineer,9.73,Pool Campus,November,Kolkata
+ENG1078,Male,Chemical Engineering,2026,86.84,77.31,6.43,0,No,3,1,Not Placed,,,0.0,,,
+ENG1079,Female,Information Technology,2026,86.39,85.18,5.67,0,Yes,3,1,Not Placed,,,0.0,,,
+ENG1080,Male,Computer Science & Engineering,2026,87.85,88.53,7.21,1,No,0,1,Placed,L&T,Business Analyst,4.09,Off-Campus,October,Bengaluru
+ENG1081,Male,Mechanical Engineering,2026,93.02,93.73,5.84,1,Yes,3,3,Not Placed,,,0.0,,,
+ENG1082,Male,Mechanical Engineering,2026,74.79,93.93,7.04,0,Yes,1,1,Placed,Siemens,Data Analyst,25.53,On-Campus,December,Chennai
+ENG1083,Male,Electrical Engineering,2026,72.32,79.31,6.47,2,Yes,1,1,Placed,Infosys,Graduate Engineer Trainee,5.03,Off-Campus,August,Ahmedabad
+ENG1084,Male,Information Technology,2026,86.17,82.56,7.3,1,Yes,0,4,Placed,Capgemini,Business Analyst,10.47,On-Campus,September,Ahmedabad
+ENG1085,Male,Information Technology,2026,88.59,60.15,6.26,0,Yes,2,1,Placed,Microsoft,Civil Engineer,12.05,Pool Campus,February,Kolkata
+ENG1086,Female,Information Technology,2026,77.09,99.25,7.2,0,No,3,5,Placed,Bosch,Business Analyst,7.46,Off-Campus,December,Hyderabad
+ENG1087,Female,Computer Science & Engineering,2026,85.51,77.04,7.53,0,No,2,0,Placed,Cognizant,Business Analyst,25.85,On-Campus,January,Chennai
+ENG1088,Male,Electrical Engineering,2026,84.08,87.26,7.2,0,No,0,2,Placed,Capgemini,Data Analyst,5.79,Off-Campus,March,Kolkata
+ENG1089,Male,Mechanical Engineering,2026,82.75,93.65,7.21,0,Yes,1,4,Placed,Tata Motors,Graduate Engineer Trainee,6.72,On-Campus,January,Noida
+ENG1090,Male,Computer Science & Engineering,2026,88.94,62.24,7.97,1,No,5,3,Not Placed,,,0.0,,,
+ENG1091,Female,Architecture,2026,96.29,85.74,7.36,0,Yes,5,2,Placed,Mahindra & Mahindra,Business Analyst,8.4,Off-Campus,February,Coimbatore
+ENG1092,Male,Computer Science & Engineering,2026,77.68,80.79,5.94,0,No,2,1,Placed,Shapoorji Pallonji,Data Analyst,8.51,On-Campus,September,Coimbatore
+ENG1093,Male,Computer Science & Engineering,2026,76.32,68.4,8.12,0,No,0,1,Placed,Accenture,Graduate Engineer Trainee,8.11,Off-Campus,January,Hyderabad
+ENG1094,Female,Computer Science & Engineering,2026,85.55,83.52,8.93,0,Yes,0,0,Placed,Mahindra & Mahindra,Electrical Engineer,5.53,On-Campus,January,Bengaluru
+ENG1095,Female,Electronics & Communication Engineering,2026,83.83,98.93,6.1,1,Yes,3,1,Placed,Cognizant,DevOps Engineer,11.86,On-Campus,January,Kolkata
+ENG1096,Male,Architecture,2026,84.08,83.85,5.77,1,No,5,0,Placed,Google,Business Analyst,11.38,Off-Campus,November,Delhi NCR
+ENG1097,Male,Information Technology,2026,85.13,76.42,6.53,1,No,0,0,Placed,Microsoft,DevOps Engineer,6.68,On-Campus,September,Coimbatore
+ENG1098,Male,Mechanical Engineering,2026,87.33,74.39,6.12,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1099,Female,Electronics & Communication Engineering,2026,86.33,83.64,6.75,0,No,4,1,Placed,Accenture,Graduate Engineer Trainee,7.36,On-Campus,October,Mumbai
+ENG1100,Male,Mechanical Engineering,2026,88.23,96.55,7.62,1,Yes,0,1,Placed,Tata Motors,Business Analyst,25.5,On-Campus,February,Bengaluru
+ENG1101,Male,Computer Science & Engineering,2026,89.68,74.18,6.33,2,Yes,1,0,Placed,Microsoft,Graduate Engineer Trainee,6.86,On-Campus,December,Delhi NCR
+ENG1102,Male,Electrical Engineering,2026,87.36,83.79,5.97,1,Yes,2,1,Placed,ABB,QA Engineer,12.08,Off-Campus,August,Ahmedabad
+ENG1103,Female,Information Technology,2026,72.27,92.43,7.18,1,Yes,1,1,Not Placed,,,0.0,,,
+ENG1104,Male,Civil Engineering,2026,94.38,93.67,6.91,0,Yes,1,0,Placed,Cognizant,Data Analyst,5.58,On-Campus,October,Kolkata
+ENG1105,Male,Electrical Engineering,2026,76.36,76.78,6.88,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1106,Male,Chemical Engineering,2026,82.45,77.44,6.88,0,Yes,5,0,Not Placed,,,0.0,,,
+ENG1107,Male,Computer Science & Engineering,2026,82.97,97.16,5.14,1,Yes,0,1,Placed,L&T,Architect,25.36,Off-Campus,November,Bengaluru
+ENG1108,Male,Computer Science & Engineering,2026,82.79,88.7,5.92,0,Yes,2,1,Placed,Siemens,Data Engineer,10.0,On-Campus,January,Delhi NCR
+ENG1109,Male,Mechanical Engineering,2026,92.23,72.37,8.6,0,Yes,1,1,Placed,NBCC,QA Engineer,7.63,Off-Campus,January,Pune
+ENG1110,Female,Computer Science & Engineering,2026,68.56,85.55,7.91,2,No,0,1,Not Placed,,,0.0,,,
+ENG1111,Female,Electrical Engineering,2026,83.71,75.64,8.67,0,No,5,1,Placed,Bosch,Graduate Engineer Trainee,7.7,On-Campus,November,Kolkata
+ENG1112,Female,Electrical Engineering,2026,75.22,66.53,7.78,1,Yes,0,1,Placed,Shapoorji Pallonji,Data Analyst,5.05,On-Campus,August,Chennai
+ENG1113,Female,Information Technology,2026,67.83,73.77,5.67,0,Yes,8,3,Not Placed,,,0.0,,,
+ENG1114,Male,Information Technology,2026,70.86,80.46,7.75,1,No,1,0,Placed,Accenture,DevOps Engineer,8.67,On-Campus,March,Kolkata
+ENG1115,Male,Information Technology,2026,84.81,70.55,7.22,0,Yes,6,0,Placed,L&T,Data Engineer,6.18,On-Campus,December,Delhi NCR
+ENG1116,Male,Information Technology,2026,89.45,59.86,5.98,0,No,3,3,Placed,DLF,Data Analyst,7.76,On-Campus,January,Kolkata
+ENG1117,Male,Mechanical Engineering,2026,79.57,88.55,6.76,0,No,1,1,Placed,Wipro,Software Engineer,7.03,On-Campus,November,Hyderabad
+ENG1118,Male,Architecture,2026,83.34,74.12,7.16,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1119,Male,Information Technology,2026,79.25,80.04,5.69,1,Yes,2,2,Placed,Cognizant,Business Analyst,7.1,Off-Campus,November,Kolkata
+ENG1120,Female,Civil Engineering,2026,83.61,83.73,8.0,2,No,0,0,Placed,Accenture,Data Engineer,6.14,On-Campus,December,Coimbatore
+ENG1121,Male,Architecture,2026,81.73,74.87,7.86,1,Yes,4,1,Not Placed,,,0.0,,,
+ENG1122,Male,Computer Science & Engineering,2026,76.15,68.53,7.12,0,Yes,7,1,Placed,NBCC,Mechanical Engineer,30.01,On-Campus,December,Chennai
+ENG1123,Male,Chemical Engineering,2026,94.19,84.01,6.63,0,No,0,1,Placed,Infosys,Data Engineer,8.55,On-Campus,February,Bengaluru
+ENG1124,Female,Information Technology,2026,80.93,68.48,7.84,0,No,1,0,Placed,PhonePe,Data Analyst,23.35,On-Campus,November,Mumbai
+ENG1125,Male,Computer Science & Engineering,2026,85.35,93.57,6.0,1,Yes,1,2,Placed,Tiger Analytics,Data Analyst,7.75,On-Campus,December,Delhi NCR
+ENG1126,Male,Electrical Engineering,2026,81.35,74.25,5.95,1,No,3,3,Placed,Mahindra & Mahindra,Mechanical Engineer,9.97,On-Campus,October,Pune
+ENG1127,Male,Mechanical Engineering,2026,87.39,99.41,7.78,0,No,1,1,Placed,Nokia,Data Analyst,5.05,Off-Campus,September,Ahmedabad
+ENG1128,Female,Mechanical Engineering,2026,91.51,85.44,6.78,0,Yes,0,2,Placed,Tiger Analytics,Mechanical Engineer,6.28,On-Campus,August,Pune
+ENG1129,Male,Electronics & Communication Engineering,2026,78.64,67.34,7.56,0,No,0,2,Placed,DLF,Graduate Engineer Trainee,9.52,Off-Campus,December,Noida
+ENG1130,Male,Chemical Engineering,2026,86.43,85.53,6.96,0,Yes,3,1,Placed,BASF,Business Analyst,6.49,On-Campus,January,Coimbatore
+ENG1131,Male,Electrical Engineering,2026,81.11,80.81,5.84,0,No,1,2,Placed,L&T,Business Analyst,9.48,On-Campus,January,Ahmedabad
+ENG1132,Male,Electronics & Communication Engineering,2026,78.34,81.67,5.09,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1133,Male,Computer Science & Engineering,2026,94.72,76.52,7.39,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1134,Male,Computer Science & Engineering,2026,80.92,73.31,7.17,0,No,0,1,Placed,Shapoorji Pallonji,Software Engineer,14.65,On-Campus,October,Chennai
+ENG1135,Female,Electrical Engineering,2026,89.84,77.15,7.08,1,Yes,4,2,Placed,Bosch,Business Analyst,9.58,On-Campus,October,Pune
+ENG1136,Female,Information Technology,2026,74.56,89.71,7.88,1,Yes,1,1,Placed,Wipro,Business Analyst,7.09,Pool Campus,September,Coimbatore
+ENG1137,Female,Computer Science & Engineering,2026,79.58,75.98,7.2,0,No,0,3,Placed,Schneider Electric,DevOps Engineer,8.28,Off-Campus,January,Kolkata
+ENG1138,Female,Electronics & Communication Engineering,2026,81.07,94.39,7.57,0,No,4,2,Placed,Siemens,Architect,11.62,Off-Campus,December,Noida
+ENG1139,Male,Civil Engineering,2026,68.18,90.31,7.45,0,No,1,0,Not Placed,,,0.0,,,
+ENG1140,Male,Computer Science & Engineering,2026,74.47,67.99,7.37,1,Yes,1,4,Placed,Cognizant,Business Analyst,8.52,Off-Campus,March,Noida
+ENG1141,Male,Computer Science & Engineering,2026,75.38,93.3,6.82,0,No,2,2,Placed,TCS,Graduate Engineer Trainee,3.96,On-Campus,March,Kolkata
+ENG1142,Female,Electronics & Communication Engineering,2026,81.77,99.45,7.27,0,Yes,2,3,Placed,Accenture,Business Analyst,6.35,On-Campus,October,Coimbatore
+ENG1143,Male,Electrical Engineering,2026,80.89,83.56,5.77,0,Yes,2,1,Placed,Mahindra & Mahindra,Data Engineer,6.98,On-Campus,February,Bengaluru
+ENG1144,Female,Computer Science & Engineering,2026,77.22,79.71,7.54,1,Yes,2,2,Placed,Siemens,Graduate Engineer Trainee,10.68,Pool Campus,November,Ahmedabad
+ENG1145,Female,Civil Engineering,2026,78.85,99.09,6.34,1,No,1,1,Placed,DLF,Software Engineer,11.02,Off-Campus,March,Noida
+ENG1146,Male,Computer Science & Engineering,2026,77.19,73.82,6.09,0,No,1,0,Placed,Capgemini,Data Analyst,5.5,On-Campus,December,Chennai
+ENG1147,Male,Mechanical Engineering,2026,72.76,87.81,8.09,1,Yes,2,1,Placed,L&T,QA Engineer,12.54,Off-Campus,December,Pune
+ENG1148,Male,Information Technology,2026,84.25,81.81,7.3,1,Yes,0,1,Placed,Fractal,Civil Engineer,5.88,Pool Campus,September,Kolkata
+ENG1149,Male,Electronics & Communication Engineering,2026,66.65,76.32,7.37,0,Yes,2,2,Placed,Capgemini,Graduate Engineer Trainee,5.72,Off-Campus,January,Noida
+ENG1150,Male,Chemical Engineering,2026,89.92,97.44,6.96,1,No,4,3,Placed,Tata Power,Software Engineer,11.43,On-Campus,November,Ahmedabad
+ENG1151,Female,Information Technology,2026,83.13,83.32,7.32,1,Yes,0,1,Not Placed,,,0.0,,,
+ENG1152,Male,Electronics & Communication Engineering,2026,73.79,75.92,6.86,1,Yes,2,1,Placed,PhonePe,Mechanical Engineer,6.31,Off-Campus,January,Pune
+ENG1153,Female,Computer Science & Engineering,2026,66.97,89.24,8.01,1,No,0,1,Not Placed,,,0.0,,,
+ENG1154,Male,Chemical Engineering,2026,69.87,80.24,7.06,0,Yes,3,2,Not Placed,,,0.0,,,
+ENG1155,Female,Chemical Engineering,2026,79.13,88.83,7.99,0,No,6,0,Placed,ONGC,Graduate Engineer Trainee,6.86,On-Campus,November,Bengaluru
+ENG1156,Male,Information Technology,2026,79.92,84.64,7.05,0,Yes,3,2,Placed,Siemens,Electrical Engineer,9.98,On-Campus,August,Mumbai
+ENG1157,Female,Information Technology,2026,71.48,85.55,7.08,0,Yes,3,0,Placed,Shapoorji Pallonji,Civil Engineer,7.09,Pool Campus,September,Mumbai
+ENG1158,Male,Electrical Engineering,2026,86.4,85.57,5.98,1,Yes,0,2,Not Placed,,,0.0,,,
+ENG1159,Female,Electrical Engineering,2026,81.49,71.04,5.86,2,No,3,4,Not Placed,,,0.0,,,
+ENG1160,Female,Electronics & Communication Engineering,2026,81.1,81.23,6.15,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1161,Female,Mechanical Engineering,2026,91.94,99.67,7.2,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1162,Male,Computer Science & Engineering,2026,91.04,94.93,7.35,0,Yes,3,3,Placed,Tiger Analytics,Graduate Engineer Trainee,6.83,On-Campus,September,Ahmedabad
+ENG1163,Male,Electronics & Communication Engineering,2026,95.7,82.84,6.96,1,Yes,3,1,Not Placed,,,0.0,,,
+ENG1164,Female,Computer Science & Engineering,2026,81.83,83.2,6.1,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1165,Female,Information Technology,2026,69.36,73.15,6.89,1,No,0,2,Placed,Wipro,Graduate Engineer Trainee,12.69,Off-Campus,December,Pune
+ENG1166,Female,Information Technology,2026,88.42,89.19,5.77,0,Yes,5,2,Placed,Wipro,Mechanical Engineer,7.36,On-Campus,October,Coimbatore
+ENG1167,Male,Computer Science & Engineering,2026,78.83,81.35,5.96,0,No,1,1,Placed,Ashok Leyland,Data Analyst,6.55,Off-Campus,February,Ahmedabad
+ENG1168,Female,Computer Science & Engineering,2026,78.61,94.36,7.82,1,No,0,2,Placed,Tiger Analytics,Graduate Engineer Trainee,8.52,Off-Campus,November,Hyderabad
+ENG1169,Male,Computer Science & Engineering,2026,89.48,84.39,7.68,0,Yes,1,5,Placed,Cognizant,Graduate Engineer Trainee,7.11,Off-Campus,January,Kolkata
+ENG1170,Male,Information Technology,2026,86.86,76.28,6.82,0,No,3,1,Not Placed,,,0.0,,,
+ENG1171,Female,Computer Science & Engineering,2026,69.83,84.33,7.29,0,No,1,0,Placed,Mahindra & Mahindra,Graduate Engineer Trainee,8.28,Pool Campus,October,Pune
+ENG1172,Male,Mechanical Engineering,2026,76.72,89.41,7.15,0,Yes,3,2,Placed,Accenture,Software Engineer,13.91,Off-Campus,January,Ahmedabad
+ENG1173,Male,Civil Engineering,2026,80.35,79.13,8.28,0,No,1,0,Placed,Atlassian,Mechanical Engineer,24.3,On-Campus,February,Hyderabad
+ENG1174,Male,Chemical Engineering,2026,81.91,86.05,5.68,0,No,5,1,Placed,Infosys,Electrical Engineer,5.22,On-Campus,August,Ahmedabad
+ENG1175,Male,Electronics & Communication Engineering,2026,66.67,86.22,7.71,0,Yes,6,3,Not Placed,,,0.0,,,
+ENG1176,Male,Chemical Engineering,2026,73.27,85.3,7.94,0,No,1,1,Placed,Tata Projects,Data Analyst,5.69,On-Campus,September,Bengaluru
+ENG1177,Male,Electronics & Communication Engineering,2026,78.65,94.51,6.92,1,Yes,6,0,Placed,Adobe,Civil Engineer,25.5,Off-Campus,February,Coimbatore
+ENG1178,Male,Mechanical Engineering,2026,93.69,83.77,7.93,0,Yes,5,3,Placed,Shapoorji Pallonji,Civil Engineer,6.18,On-Campus,December,Hyderabad
+ENG1179,Female,Information Technology,2026,86.59,89.19,7.67,0,No,3,0,Placed,Cognizant,Data Analyst,4.93,Off-Campus,September,Noida
+ENG1180,Female,Electrical Engineering,2026,73.24,89.38,6.78,1,No,1,0,Not Placed,,,0.0,,,
+ENG1181,Male,Electrical Engineering,2026,82.65,84.36,5.69,0,Yes,2,4,Not Placed,,,0.0,,,
+ENG1182,Male,Computer Science & Engineering,2026,84.59,89.82,5.92,0,No,5,0,Placed,Shapoorji Pallonji,Software Engineer,29.59,Off-Campus,September,Bengaluru
+ENG1183,Male,Mechanical Engineering,2026,93.38,74.87,7.77,1,No,1,1,Not Placed,,,0.0,,,
+ENG1184,Male,Computer Science & Engineering,2026,90.99,80.22,6.99,0,Yes,1,1,Placed,Infosys,Data Analyst,8.61,Off-Campus,August,Pune
+ENG1185,Male,Civil Engineering,2026,80.79,61.16,7.51,1,No,2,2,Placed,Wipro,QA Engineer,13.88,Off-Campus,December,Hyderabad
+ENG1186,Female,Computer Science & Engineering,2026,89.21,75.12,5.83,0,No,2,1,Not Placed,,,0.0,,,
+ENG1187,Male,Architecture,2026,85.72,80.1,6.03,1,No,1,0,Not Placed,,,0.0,,,
+ENG1188,Female,Information Technology,2026,83.22,69.4,6.41,0,No,1,2,Placed,Intel,Software Engineer,8.74,On-Campus,December,Noida
+ENG1189,Female,Information Technology,2026,89.1,83.19,7.22,1,Yes,3,1,Placed,Infosys,Graduate Engineer Trainee,6.45,On-Campus,October,Bengaluru
+ENG1190,Male,Electrical Engineering,2026,81.67,73.42,7.0,1,Yes,3,3,Not Placed,,,0.0,,,
+ENG1191,Male,Mechanical Engineering,2026,84.88,78.56,6.17,1,No,0,2,Not Placed,,,0.0,,,
+ENG1192,Female,Electronics & Communication Engineering,2026,81.09,83.38,5.74,1,No,1,3,Placed,Capgemini,Business Analyst,7.08,Pool Campus,December,Hyderabad
+ENG1193,Female,Mechanical Engineering,2026,89.2,78.43,8.78,0,No,1,3,Placed,TCS,Business Analyst,8.1,On-Campus,October,Kolkata
+ENG1194,Male,Architecture,2026,88.81,72.24,8.36,0,Yes,5,0,Not Placed,,,0.0,,,
+ENG1195,Male,Computer Science & Engineering,2026,73.75,89.49,7.8,4,Yes,4,4,Placed,Wipro,Data Analyst,6.85,On-Campus,February,Pune
+ENG1196,Male,Civil Engineering,2026,88.18,75.35,7.26,3,Yes,0,0,Not Placed,,,0.0,,,
+ENG1197,Male,Electrical Engineering,2026,99.67,94.79,6.68,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1198,Male,Architecture,2026,72.82,93.03,8.73,0,No,1,0,Not Placed,,,0.0,,,
+ENG1199,Male,Mechanical Engineering,2026,81.75,82.14,6.93,0,No,1,2,Placed,Shapoorji Pallonji,QA Engineer,6.73,Off-Campus,November,Noida
+ENG1200,Female,Information Technology,2026,76.3,70.76,6.72,1,No,0,1,Not Placed,,,0.0,,,
+ENG1201,Female,Civil Engineering,2026,76.26,63.33,8.7,0,No,4,1,Not Placed,,,0.0,,,
+ENG1202,Male,Chemical Engineering,2026,95.09,70.66,8.04,1,No,1,0,Not Placed,,,0.0,,,
+ENG1203,Female,Mechanical Engineering,2026,65.14,80.24,8.14,0,Yes,0,3,Placed,Havells,Mechanical Engineer,10.19,Off-Campus,October,Delhi NCR
+ENG1204,Male,Architecture,2026,70.09,90.66,7.79,1,No,1,1,Placed,L&T,Electrical Engineer,5.04,On-Campus,September,Kolkata
+ENG1205,Male,Chemical Engineering,2026,82.38,94.96,6.86,0,Yes,0,2,Placed,Mu Sigma,Architect,10.65,Pool Campus,December,Noida
+ENG1206,Female,Civil Engineering,2026,70.98,88.6,7.67,1,No,3,1,Placed,DLF,Software Engineer,6.8,Off-Campus,December,Kolkata
+ENG1207,Male,Computer Science & Engineering,2026,87.17,76.27,5.95,2,Yes,2,2,Not Placed,,,0.0,,,
+ENG1208,Male,Computer Science & Engineering,2026,91.73,73.3,6.53,1,Yes,0,1,Placed,Infosys,Data Engineer,8.74,On-Campus,February,Kolkata
+ENG1209,Male,Architecture,2026,86.85,95.33,8.23,1,No,3,1,Placed,PhonePe,Data Analyst,21.63,Off-Campus,March,Hyderabad
+ENG1210,Female,Electronics & Communication Engineering,2026,94.0,78.28,7.83,0,No,2,2,Placed,Amazon,Electrical Engineer,9.93,Off-Campus,August,Delhi NCR
+ENG1211,Male,Computer Science & Engineering,2026,91.27,74.4,7.43,0,No,3,0,Placed,Tiger Analytics,Software Engineer,6.37,On-Campus,August,Chennai
+ENG1212,Female,Civil Engineering,2026,73.55,65.63,8.09,0,Yes,2,2,Placed,Microsoft,Software Engineer,5.83,On-Campus,March,Ahmedabad
+ENG1213,Male,Chemical Engineering,2026,71.87,80.07,8.07,0,No,4,0,Not Placed,,,0.0,,,
+ENG1214,Male,Electronics & Communication Engineering,2026,79.45,98.42,7.76,0,No,0,1,Placed,Schneider Electric,Business Analyst,6.82,On-Campus,October,Bengaluru
+ENG1215,Female,Chemical Engineering,2026,84.25,93.45,8.39,1,No,1,2,Placed,Tata Projects,Mechanical Engineer,9.93,On-Campus,November,Noida
+ENG1216,Female,Architecture,2026,62.55,79.74,5.09,0,Yes,3,1,Placed,ZS Associates,QA Engineer,6.54,On-Campus,November,Bengaluru
+ENG1217,Male,Electrical Engineering,2026,78.02,96.18,7.15,0,No,2,2,Not Placed,,,0.0,,,
+ENG1218,Female,Architecture,2026,77.82,96.53,9.15,0,Yes,1,1,Placed,Reliance Industries,DevOps Engineer,5.33,On-Campus,January,Mumbai
+ENG1219,Male,Computer Science & Engineering,2026,85.86,83.01,6.73,2,No,4,0,Not Placed,,,0.0,,,
+ENG1220,Female,Computer Science & Engineering,2026,71.92,86.59,5.95,1,No,0,1,Placed,Texas Instruments,Mechanical Engineer,15.27,Pool Campus,August,Hyderabad
+ENG1221,Male,Civil Engineering,2026,89.41,79.3,6.96,0,No,3,3,Placed,Tata Power,DevOps Engineer,5.79,On-Campus,September,Noida
+ENG1222,Male,Civil Engineering,2026,95.51,82.35,8.21,0,No,2,4,Not Placed,,,0.0,,,
+ENG1223,Female,Electronics & Communication Engineering,2026,77.38,83.59,6.9,0,Yes,3,4,Placed,ABB,Data Analyst,8.07,On-Campus,September,Noida
+ENG1224,Female,Computer Science & Engineering,2026,82.18,78.58,7.41,2,Yes,1,3,Not Placed,,,0.0,,,
+ENG1225,Female,Chemical Engineering,2026,83.16,86.66,6.49,1,No,2,2,Placed,PhonePe,Data Analyst,3.69,On-Campus,December,Hyderabad
+ENG1226,Male,Electronics & Communication Engineering,2026,80.89,86.79,6.48,0,Yes,4,2,Placed,Shapoorji Pallonji,Data Analyst,11.09,On-Campus,December,Coimbatore
+ENG1227,Male,Civil Engineering,2026,86.6,79.45,6.72,2,No,3,1,Not Placed,,,0.0,,,
+ENG1228,Male,Computer Science & Engineering,2026,69.51,76.98,6.89,1,Yes,0,0,Not Placed,,,0.0,,,
+ENG1229,Male,Information Technology,2026,89.45,72.41,7.74,0,No,5,1,Placed,Reliance Industries,DevOps Engineer,11.54,On-Campus,October,Hyderabad
+ENG1230,Male,Electronics & Communication Engineering,2026,87.47,72.81,6.4,2,Yes,0,2,Not Placed,,,0.0,,,
+ENG1231,Female,Information Technology,2026,93.53,79.27,7.06,0,Yes,2,3,Not Placed,,,0.0,,,
+ENG1232,Female,Computer Science & Engineering,2026,79.4,80.2,7.7,0,Yes,3,0,Placed,Tata Power,QA Engineer,8.1,On-Campus,December,Bengaluru
+ENG1233,Male,Electrical Engineering,2026,92.94,78.12,8.7,0,No,1,0,Placed,Amazon,Data Analyst,24.3,On-Campus,September,Mumbai
+ENG1234,Female,Computer Science & Engineering,2026,93.67,87.06,7.55,0,No,3,1,Placed,EXL,Graduate Engineer Trainee,6.62,On-Campus,December,Chennai
+ENG1235,Male,Mechanical Engineering,2026,80.82,93.87,5.56,0,No,2,2,Not Placed,,,0.0,,,
+ENG1236,Male,Electrical Engineering,2026,72.9,74.91,6.57,2,No,0,2,Placed,ABB,Business Analyst,6.32,Pool Campus,October,Delhi NCR
+ENG1237,Male,Civil Engineering,2026,82.58,93.37,8.43,0,No,5,1,Not Placed,,,0.0,,,
+ENG1238,Male,Information Technology,2026,82.6,99.56,5.42,3,No,0,2,Not Placed,,,0.0,,,
+ENG1239,Female,Electronics & Communication Engineering,2026,88.65,74.04,7.98,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1240,Female,Computer Science & Engineering,2026,81.36,82.63,8.99,0,Yes,1,0,Placed,Accenture,Software Engineer,7.92,On-Campus,February,Coimbatore
+ENG1241,Female,Electrical Engineering,2026,91.78,72.5,9.01,1,No,0,0,Placed,Wipro,Graduate Engineer Trainee,5.37,Off-Campus,January,Hyderabad
+ENG1242,Male,Electronics & Communication Engineering,2026,77.38,85.87,7.03,2,No,2,2,Placed,L&T,Data Engineer,25.53,Off-Campus,September,Kolkata
+ENG1243,Female,Computer Science & Engineering,2026,67.22,78.35,6.19,2,Yes,3,1,Placed,Wipro,Civil Engineer,5.23,Off-Campus,February,Mumbai
+ENG1244,Female,Mechanical Engineering,2026,70.64,81.61,6.32,1,No,2,1,Placed,TCS,DevOps Engineer,12.76,Off-Campus,February,Bengaluru
+ENG1245,Female,Architecture,2026,89.06,78.4,6.66,1,Yes,2,6,Placed,Capgemini,Architect,5.18,On-Campus,October,Mumbai
+ENG1246,Male,Mechanical Engineering,2026,90.65,78.7,9.57,2,Yes,0,3,Not Placed,,,0.0,,,
+ENG1247,Female,Architecture,2026,76.53,78.43,7.36,0,No,0,0,Not Placed,,,0.0,,,
+ENG1248,Male,Electronics & Communication Engineering,2026,83.73,59.66,7.73,0,No,1,3,Placed,NBCC,Business Analyst,7.75,Off-Campus,August,Chennai
+ENG1249,Female,Computer Science & Engineering,2026,78.78,93.02,7.34,0,Yes,0,3,Not Placed,,,0.0,,,
+ENG1250,Male,Computer Science & Engineering,2026,82.48,77.25,6.25,0,Yes,2,0,Not Placed,,,0.0,,,
+ENG1251,Male,Mechanical Engineering,2026,88.73,90.82,6.11,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1252,Male,Information Technology,2026,72.68,87.41,5.49,1,Yes,0,2,Not Placed,,,0.0,,,
+ENG1253,Female,Mechanical Engineering,2026,96.55,67.59,5.5,1,Yes,0,0,Placed,Mahindra & Mahindra,QA Engineer,10.72,On-Campus,January,Bengaluru
+ENG1254,Male,Architecture,2026,78.62,75.19,8.34,2,No,2,1,Placed,Amazon,Data Analyst,8.82,On-Campus,March,Delhi NCR
+ENG1255,Male,Chemical Engineering,2026,88.38,78.94,8.01,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1256,Female,Information Technology,2026,76.35,78.23,7.82,0,Yes,0,0,Placed,Wipro,DevOps Engineer,7.09,Pool Campus,November,Chennai
+ENG1257,Female,Architecture,2026,83.18,93.95,7.89,1,Yes,0,0,Not Placed,,,0.0,,,
+ENG1258,Female,Electrical Engineering,2026,96.28,81.15,8.61,0,No,6,2,Not Placed,,,0.0,,,
+ENG1259,Male,Electrical Engineering,2026,71.09,59.99,6.88,1,Yes,1,1,Placed,Shapoorji Pallonji,Data Analyst,12.79,Off-Campus,January,Mumbai
+ENG1260,Female,Mechanical Engineering,2026,91.58,70.56,7.6,0,No,3,1,Placed,BASF,Software Engineer,4.82,Pool Campus,December,Coimbatore
+ENG1261,Male,Computer Science & Engineering,2026,88.39,80.7,7.99,0,No,1,4,Placed,Indian Oil,Graduate Engineer Trainee,7.67,On-Campus,February,Pune
+ENG1262,Male,Architecture,2026,88.71,69.44,8.15,1,Yes,3,3,Placed,ONGC,Business Analyst,24.3,On-Campus,October,Kolkata
+ENG1263,Female,Computer Science & Engineering,2026,79.33,82.34,7.11,0,Yes,0,3,Placed,Wipro,Electrical Engineer,23.97,On-Campus,November,Chennai
+ENG1264,Male,Electrical Engineering,2026,77.22,93.27,7.36,0,No,3,2,Not Placed,,,0.0,,,
+ENG1265,Male,Computer Science & Engineering,2026,86.42,79.94,6.74,0,Yes,1,5,Placed,Accenture,Graduate Engineer Trainee,7.36,Off-Campus,August,Coimbatore
+ENG1266,Male,Computer Science & Engineering,2026,91.24,77.31,5.74,0,No,0,1,Not Placed,,,0.0,,,
+ENG1267,Male,Mechanical Engineering,2026,71.55,70.27,6.76,1,No,2,2,Placed,Tiger Analytics,Civil Engineer,6.88,Pool Campus,January,Mumbai
+ENG1268,Male,Electrical Engineering,2026,81.66,77.52,6.56,0,No,0,2,Placed,BASF,Business Analyst,25.5,On-Campus,February,Pune
+ENG1269,Male,Mechanical Engineering,2026,78.8,82.56,9.11,0,Yes,2,1,Placed,Shapoorji Pallonji,Graduate Engineer Trainee,5.59,On-Campus,October,Hyderabad
+ENG1270,Female,Electronics & Communication Engineering,2026,80.73,87.62,6.03,0,No,3,0,Placed,Infosys,Electrical Engineer,9.92,Pool Campus,October,Mumbai
+ENG1271,Male,Computer Science & Engineering,2026,65.95,88.5,7.46,1,Yes,2,2,Not Placed,,,0.0,,,
+ENG1272,Female,Computer Science & Engineering,2026,74.17,70.65,6.05,1,No,4,3,Placed,EXL,Graduate Engineer Trainee,10.41,Pool Campus,October,Mumbai
+ENG1273,Male,Architecture,2026,84.57,79.69,7.07,1,No,5,0,Placed,Siemens,Data Engineer,11.57,Off-Campus,January,Noida
+ENG1274,Female,Civil Engineering,2026,77.22,67.35,7.94,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1275,Male,Architecture,2026,80.8,74.68,8.54,0,Yes,3,2,Placed,PhonePe,Mechanical Engineer,9.6,On-Campus,December,Pune
+ENG1276,Male,Electrical Engineering,2026,80.4,72.14,7.44,0,No,3,0,Not Placed,,,0.0,,,
+ENG1277,Female,Computer Science & Engineering,2026,67.79,87.56,7.41,0,No,0,1,Placed,NBCC,Graduate Engineer Trainee,9.21,Off-Campus,November,Delhi NCR
+ENG1278,Male,Mechanical Engineering,2026,85.09,74.79,7.44,0,Yes,3,0,Placed,NBCC,Software Engineer,7.41,On-Campus,February,Delhi NCR
+ENG1279,Male,Information Technology,2026,89.44,77.68,8.16,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1280,Male,Civil Engineering,2026,84.79,79.2,6.77,0,Yes,1,1,Placed,L&T,Graduate Engineer Trainee,14.85,Off-Campus,January,Ahmedabad
+ENG1281,Female,Chemical Engineering,2026,80.71,64.26,7.84,1,Yes,2,2,Not Placed,,,0.0,,,
+ENG1282,Female,Computer Science & Engineering,2026,66.64,79.84,6.93,0,No,1,3,Not Placed,,,0.0,,,
+ENG1283,Female,Electronics & Communication Engineering,2026,76.91,79.39,5.88,0,Yes,1,2,Placed,Cognizant,QA Engineer,7.38,Pool Campus,October,Bengaluru
+ENG1284,Male,Electronics & Communication Engineering,2026,72.48,69.82,7.22,0,No,2,4,Placed,Wipro,Software Engineer,5.79,On-Campus,November,Bengaluru
+ENG1285,Male,Civil Engineering,2026,77.47,84.39,7.24,1,Yes,1,2,Placed,Fractal,Mechanical Engineer,9.87,On-Campus,December,Ahmedabad
+ENG1286,Male,Mechanical Engineering,2026,82.01,97.94,7.58,4,Yes,2,2,Not Placed,,,0.0,,,
+ENG1287,Male,Electronics & Communication Engineering,2026,80.21,89.83,6.54,0,Yes,2,0,Not Placed,,,0.0,,,
+ENG1288,Female,Mechanical Engineering,2026,70.45,86.39,7.85,1,Yes,2,0,Placed,DLF,Graduate Engineer Trainee,5.69,Pool Campus,February,Chennai
+ENG1289,Male,Mechanical Engineering,2026,81.84,86.27,8.25,0,Yes,5,2,Not Placed,,,0.0,,,
+ENG1290,Female,Computer Science & Engineering,2026,84.91,71.07,5.42,1,Yes,0,2,Not Placed,,,0.0,,,
+ENG1291,Male,Computer Science & Engineering,2026,73.82,74.65,7.78,0,No,1,2,Placed,BHEL,Software Engineer,27.11,Off-Campus,February,Noida
+ENG1292,Male,Information Technology,2026,84.74,87.44,6.68,0,Yes,3,2,Placed,Amazon,Electrical Engineer,5.95,On-Campus,March,Bengaluru
+ENG1293,Female,Civil Engineering,2026,85.28,81.36,7.72,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1294,Male,Civil Engineering,2026,86.71,80.68,9.62,1,Yes,1,0,Placed,EXL,Graduate Engineer Trainee,8.5,Off-Campus,January,Ahmedabad
+ENG1295,Female,Computer Science & Engineering,2026,75.9,72.12,7.08,0,No,3,0,Placed,Mahindra & Mahindra,DevOps Engineer,3.57,Off-Campus,January,Hyderabad
+ENG1296,Female,Chemical Engineering,2026,88.12,88.73,8.1,0,No,2,2,Placed,Amazon,Data Analyst,7.54,On-Campus,December,Bengaluru
+ENG1297,Male,Computer Science & Engineering,2026,87.01,71.39,6.71,0,Yes,1,2,Placed,Tiger Analytics,Data Analyst,21.42,On-Campus,December,Hyderabad
+ENG1298,Female,Mechanical Engineering,2026,79.77,69.25,5.61,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1299,Male,Computer Science & Engineering,2026,78.91,79.4,5.94,0,No,2,2,Placed,PhonePe,Business Analyst,32.15,Off-Campus,November,Hyderabad
+ENG1300,Female,Information Technology,2026,76.3,94.78,5.72,1,No,3,5,Placed,PhonePe,Civil Engineer,12.96,On-Campus,February,Bengaluru
+ENG1301,Female,Computer Science & Engineering,2026,75.88,80.46,7.74,0,Yes,2,3,Placed,Google,Data Analyst,21.62,On-Campus,December,Ahmedabad
+ENG1302,Male,Architecture,2026,88.01,81.64,6.06,0,No,1,0,Placed,Nokia,DevOps Engineer,6.58,On-Campus,February,Pune
+ENG1303,Male,Architecture,2026,85.02,64.36,8.89,0,No,0,2,Placed,Infosys,DevOps Engineer,7.3,On-Campus,October,Pune
+ENG1304,Male,Chemical Engineering,2026,77.92,91.36,6.96,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1305,Male,Information Technology,2026,92.55,83.99,8.53,3,Yes,3,1,Not Placed,,,0.0,,,
+ENG1306,Male,Electrical Engineering,2026,81.67,69.93,6.86,2,No,1,1,Placed,Google,Software Engineer,8.67,On-Campus,December,Ahmedabad
+ENG1307,Female,Computer Science & Engineering,2026,77.87,67.79,8.57,2,No,7,2,Placed,Adobe,Data Analyst,24.65,On-Campus,March,Mumbai
+ENG1308,Female,Computer Science & Engineering,2026,87.06,89.29,8.56,1,Yes,0,0,Not Placed,,,0.0,,,
+ENG1309,Female,Information Technology,2026,86.13,74.06,7.01,0,Yes,0,0,Placed,Tata Projects,Graduate Engineer Trainee,7.76,Off-Campus,February,Ahmedabad
+ENG1310,Male,Electronics & Communication Engineering,2026,77.54,85.02,7.35,2,No,7,2,Not Placed,,,0.0,,,
+ENG1311,Female,Information Technology,2026,85.64,67.86,6.33,0,No,3,1,Placed,Accenture,Data Analyst,8.0,On-Campus,August,Chennai
+ENG1312,Male,Architecture,2026,77.76,79.56,6.9,0,Yes,1,1,Placed,Google,Software Engineer,7.13,On-Campus,October,Noida
+ENG1313,Male,Electrical Engineering,2026,83.96,83.02,6.08,0,Yes,3,0,Placed,Capgemini,Graduate Engineer Trainee,7.56,Off-Campus,August,Pune
+ENG1314,Female,Computer Science & Engineering,2026,70.49,76.86,6.59,0,No,0,2,Not Placed,,,0.0,,,
+ENG1315,Male,Electronics & Communication Engineering,2026,78.31,68.62,8.86,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1316,Male,Computer Science & Engineering,2026,75.21,77.9,7.32,0,No,4,0,Placed,Infosys,Data Engineer,5.91,Pool Campus,January,Noida
+ENG1317,Male,Information Technology,2026,88.06,83.0,7.02,0,No,3,1,Placed,EXL,Software Engineer,8.1,On-Campus,October,Hyderabad
+ENG1318,Male,Computer Science & Engineering,2026,73.93,95.83,8.86,1,Yes,3,2,Placed,Wipro,Business Analyst,3.54,Off-Campus,March,Noida
+ENG1319,Female,Electrical Engineering,2026,84.13,77.87,6.45,0,No,0,1,Placed,Fractal,Software Engineer,5.8,On-Campus,October,Mumbai
+ENG1320,Female,Electronics & Communication Engineering,2026,87.39,86.35,5.92,1,No,0,1,Not Placed,,,0.0,,,
+ENG1321,Male,Architecture,2026,90.6,73.01,6.15,0,No,2,1,Not Placed,,,0.0,,,
+ENG1322,Female,Computer Science & Engineering,2026,74.32,73.11,8.44,1,Yes,0,0,Placed,PhonePe,Graduate Engineer Trainee,10.08,On-Campus,December,Hyderabad
+ENG1323,Female,Electronics & Communication Engineering,2026,94.47,97.46,8.12,1,No,0,1,Placed,ONGC,Software Engineer,5.27,On-Campus,January,Ahmedabad
+ENG1324,Female,Mechanical Engineering,2026,93.62,76.12,8.47,0,Yes,2,1,Placed,Tiger Analytics,Software Engineer,17.67,On-Campus,November,Mumbai
+ENG1325,Male,Mechanical Engineering,2026,68.75,82.48,7.28,0,Yes,1,4,Not Placed,,,0.0,,,
+ENG1326,Male,Electronics & Communication Engineering,2026,74.37,75.97,7.55,0,No,1,1,Not Placed,,,0.0,,,
+ENG1327,Male,Computer Science & Engineering,2026,86.5,68.09,8.03,0,No,5,1,Not Placed,,,0.0,,,
+ENG1328,Female,Computer Science & Engineering,2026,76.7,81.68,6.7,1,No,0,0,Placed,Texas Instruments,DevOps Engineer,7.05,Pool Campus,March,Kolkata
+ENG1329,Female,Electronics & Communication Engineering,2026,68.37,76.2,6.86,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1330,Male,Information Technology,2026,85.92,75.78,7.95,0,Yes,3,1,Placed,Amazon,Data Analyst,8.74,On-Campus,August,Kolkata
+ENG1331,Female,Mechanical Engineering,2026,75.31,77.38,9.02,0,Yes,3,3,Placed,Capgemini,Graduate Engineer Trainee,8.62,On-Campus,August,Coimbatore
+ENG1332,Male,Electrical Engineering,2026,82.15,92.8,7.86,2,Yes,3,0,Not Placed,,,0.0,,,
+ENG1333,Female,Mechanical Engineering,2026,75.8,78.16,5.57,1,No,1,0,Placed,Tata Motors,Business Analyst,12.07,On-Campus,November,Bengaluru
+ENG1334,Female,Electronics & Communication Engineering,2026,80.66,92.3,8.53,1,Yes,1,1,Not Placed,,,0.0,,,
+ENG1335,Male,Electronics & Communication Engineering,2026,83.64,69.98,6.36,1,No,2,1,Placed,Tiger Analytics,Graduate Engineer Trainee,7.79,Off-Campus,February,Delhi NCR
+ENG1336,Male,Electronics & Communication Engineering,2026,95.18,96.93,6.73,2,Yes,3,0,Not Placed,,,0.0,,,
+ENG1337,Male,Chemical Engineering,2026,72.49,85.34,7.99,0,No,1,5,Not Placed,,,0.0,,,
+ENG1338,Male,Mechanical Engineering,2026,84.92,71.87,8.15,0,No,7,4,Placed,Tiger Analytics,Data Analyst,31.64,On-Campus,February,Ahmedabad
+ENG1339,Female,Electronics & Communication Engineering,2026,85.86,87.28,8.08,0,Yes,1,3,Placed,BHEL,Civil Engineer,8.65,On-Campus,February,Delhi NCR
+ENG1340,Male,Computer Science & Engineering,2026,85.82,95.64,8.12,0,Yes,2,3,Not Placed,,,0.0,,,
+ENG1341,Male,Mechanical Engineering,2026,84.08,79.39,7.22,1,Yes,1,3,Placed,NBCC,Graduate Engineer Trainee,5.51,On-Campus,January,Mumbai
+ENG1342,Male,Chemical Engineering,2026,75.4,85.16,7.06,0,Yes,3,3,Placed,Ashok Leyland,Mechanical Engineer,6.7,Pool Campus,January,Noida
+ENG1343,Male,Electronics & Communication Engineering,2026,81.57,76.33,8.28,2,No,0,0,Placed,Reliance Industries,Mechanical Engineer,31.64,On-Campus,November,Hyderabad
+ENG1344,Female,Electronics & Communication Engineering,2026,90.21,89.04,8.46,1,Yes,1,3,Not Placed,,,0.0,,,
+ENG1345,Male,Chemical Engineering,2026,88.11,81.62,7.85,1,Yes,1,0,Not Placed,,,0.0,,,
+ENG1346,Female,Electronics & Communication Engineering,2026,79.81,97.93,8.65,1,Yes,5,3,Placed,Wipro,Graduate Engineer Trainee,7.88,On-Campus,February,Bengaluru
+ENG1347,Male,Information Technology,2026,89.44,72.16,8.23,0,No,3,0,Placed,ONGC,Graduate Engineer Trainee,6.55,On-Campus,February,Pune
+ENG1348,Male,Mechanical Engineering,2026,96.35,95.21,7.57,1,Yes,3,2,Placed,BASF,Electrical Engineer,11.11,On-Campus,March,Coimbatore
+ENG1349,Male,Mechanical Engineering,2026,78.04,74.81,8.78,0,Yes,3,1,Placed,Infosys,Software Engineer,10.68,Pool Campus,October,Kolkata
+ENG1350,Male,Mechanical Engineering,2026,84.19,78.2,7.3,0,Yes,3,1,Placed,Deloitte,DevOps Engineer,4.22,On-Campus,March,Noida
+ENG1351,Male,Computer Science & Engineering,2026,98.82,78.38,6.9,0,No,2,3,Not Placed,,,0.0,,,
+ENG1352,Male,Electronics & Communication Engineering,2026,69.93,75.31,7.56,0,No,2,3,Not Placed,,,0.0,,,
+ENG1353,Male,Electronics & Communication Engineering,2026,98.39,94.1,6.98,2,Yes,0,1,Placed,BASF,Graduate Engineer Trainee,12.39,Off-Campus,March,Pune
+ENG1354,Male,Electronics & Communication Engineering,2026,87.35,86.04,6.28,1,Yes,0,1,Placed,Google,DevOps Engineer,6.93,Off-Campus,January,Ahmedabad
+ENG1355,Female,Computer Science & Engineering,2026,88.09,67.54,7.59,0,No,3,2,Placed,Siemens,Business Analyst,11.67,On-Campus,December,Noida
+ENG1356,Male,Computer Science & Engineering,2026,76.94,77.12,6.41,1,Yes,1,2,Not Placed,,,0.0,,,
+ENG1357,Male,Civil Engineering,2026,97.1,77.57,7.57,0,No,2,1,Not Placed,,,0.0,,,
+ENG1358,Male,Civil Engineering,2026,79.95,84.2,7.69,0,No,2,2,Not Placed,,,0.0,,,
+ENG1359,Male,Architecture,2026,74.76,71.85,7.0,0,Yes,0,5,Not Placed,,,0.0,,,
+ENG1360,Female,Civil Engineering,2026,70.8,67.62,7.58,1,No,3,1,Not Placed,,,0.0,,,
+ENG1361,Male,Mechanical Engineering,2026,79.53,69.94,7.51,2,No,3,2,Placed,Shapoorji Pallonji,DevOps Engineer,23.96,Off-Campus,March,Bengaluru
+ENG1362,Female,Computer Science & Engineering,2026,75.01,79.96,7.19,1,Yes,0,6,Not Placed,,,0.0,,,
+ENG1363,Male,Information Technology,2026,85.49,91.15,8.9,1,Yes,5,3,Placed,L&T,Graduate Engineer Trainee,28.43,On-Campus,January,Pune
+ENG1364,Female,Mechanical Engineering,2026,88.93,80.45,7.61,1,No,3,2,Placed,Amazon,Software Engineer,8.48,On-Campus,January,Mumbai
+ENG1365,Male,Electronics & Communication Engineering,2026,88.22,74.02,7.81,1,No,2,0,Placed,Microsoft,Graduate Engineer Trainee,7.79,Off-Campus,September,Hyderabad
+ENG1366,Female,Information Technology,2026,73.66,77.43,6.42,0,Yes,0,1,Placed,Reliance Industries,Software Engineer,12.99,On-Campus,March,Delhi NCR
+ENG1367,Male,Computer Science & Engineering,2026,88.6,87.96,5.63,2,Yes,3,0,Placed,Mahindra & Mahindra,Graduate Engineer Trainee,6.45,Pool Campus,October,Ahmedabad
+ENG1368,Male,Electronics & Communication Engineering,2026,79.83,89.24,7.79,1,Yes,0,1,Not Placed,,,0.0,,,
+ENG1369,Male,Computer Science & Engineering,2026,92.09,87.78,7.63,1,Yes,1,0,Not Placed,,,0.0,,,
+ENG1370,Male,Information Technology,2026,78.7,72.35,7.15,1,No,1,0,Placed,Microsoft,DevOps Engineer,14.08,On-Campus,December,Mumbai
+ENG1371,Male,Civil Engineering,2026,74.25,74.27,8.22,1,No,3,1,Placed,Siemens,Business Analyst,8.1,On-Campus,February,Bengaluru
+ENG1372,Male,Computer Science & Engineering,2026,85.0,74.01,7.17,1,No,5,1,Not Placed,,,0.0,,,
+ENG1373,Female,Civil Engineering,2026,87.76,86.44,6.78,1,No,4,2,Not Placed,,,0.0,,,
+ENG1374,Male,Civil Engineering,2026,72.05,63.71,7.67,1,Yes,0,2,Not Placed,,,0.0,,,
+ENG1375,Male,Information Technology,2026,71.78,73.69,7.29,0,No,5,6,Not Placed,,,0.0,,,
+ENG1376,Male,Electronics & Communication Engineering,2026,85.22,85.09,6.27,0,Yes,3,4,Not Placed,,,0.0,,,
+ENG1377,Female,Civil Engineering,2026,84.9,62.57,7.49,0,No,7,1,Placed,Atlassian,QA Engineer,6.83,On-Campus,August,Hyderabad
+ENG1378,Male,Computer Science & Engineering,2026,88.57,73.04,7.23,0,No,1,5,Placed,Siemens,Software Engineer,7.52,On-Campus,August,Pune
+ENG1379,Male,Mechanical Engineering,2026,79.25,84.39,6.95,2,No,2,1,Not Placed,,,0.0,,,
+ENG1380,Female,Computer Science & Engineering,2026,80.04,76.8,8.36,1,Yes,1,1,Placed,Siemens,Data Analyst,22.64,On-Campus,November,Ahmedabad
+ENG1381,Male,Architecture,2026,81.53,80.39,6.42,0,No,2,3,Placed,Accenture,Data Analyst,9.24,On-Campus,August,Pune
+ENG1382,Male,Civil Engineering,2026,82.25,66.9,7.15,1,No,1,3,Not Placed,,,0.0,,,
+ENG1383,Male,Mechanical Engineering,2026,91.9,75.6,7.27,0,No,1,3,Placed,Siemens,Graduate Engineer Trainee,5.7,On-Campus,March,Pune
+ENG1384,Female,Computer Science & Engineering,2026,88.03,70.1,8.72,1,Yes,4,1,Placed,Accenture,Graduate Engineer Trainee,5.76,Pool Campus,January,Coimbatore
+ENG1385,Female,Mechanical Engineering,2026,84.09,84.47,7.79,1,No,2,2,Placed,TCS,Business Analyst,6.02,Off-Campus,November,Ahmedabad
+ENG1386,Male,Electronics & Communication Engineering,2026,78.23,80.93,5.79,1,No,2,1,Not Placed,,,0.0,,,
+ENG1387,Female,Computer Science & Engineering,2026,87.11,67.02,8.81,2,No,0,6,Placed,Indian Oil,Mechanical Engineer,5.84,On-Campus,January,Noida
+ENG1388,Female,Computer Science & Engineering,2026,80.0,97.72,6.68,0,Yes,5,0,Placed,Tata Projects,Architect,9.07,On-Campus,August,Noida
+ENG1389,Male,Information Technology,2026,78.23,89.66,7.89,1,No,1,2,Placed,Accenture,Mechanical Engineer,8.62,On-Campus,August,Bengaluru
+ENG1390,Female,Chemical Engineering,2026,98.96,81.43,7.57,1,Yes,2,0,Not Placed,,,0.0,,,
+ENG1391,Male,Mechanical Engineering,2026,78.68,76.64,7.56,0,No,0,1,Not Placed,,,0.0,,,
+ENG1392,Male,Computer Science & Engineering,2026,77.71,97.5,8.15,0,Yes,2,2,Placed,Ashok Leyland,QA Engineer,7.87,On-Campus,November,Ahmedabad
+ENG1393,Female,Mechanical Engineering,2026,87.49,76.54,6.1,0,Yes,0,1,Placed,L&T,DevOps Engineer,11.95,Off-Campus,December,Pune
+ENG1394,Male,Chemical Engineering,2026,87.1,82.01,7.42,0,No,2,1,Not Placed,,,0.0,,,
+ENG1395,Female,Chemical Engineering,2026,76.62,82.78,6.25,1,No,1,0,Placed,PhonePe,Graduate Engineer Trainee,24.86,Off-Campus,January,Chennai
+ENG1396,Male,Electronics & Communication Engineering,2026,83.45,81.99,4.94,2,Yes,1,6,Not Placed,,,0.0,,,
+ENG1397,Female,Chemical Engineering,2026,72.23,87.81,6.31,0,Yes,1,5,Placed,Cognizant,Graduate Engineer Trainee,6.56,On-Campus,August,Bengaluru
+ENG1398,Male,Electronics & Communication Engineering,2026,93.53,83.16,6.2,1,No,4,2,Not Placed,,,0.0,,,
+ENG1399,Male,Computer Science & Engineering,2026,73.56,93.57,6.96,0,Yes,3,3,Placed,ABB,Software Engineer,6.31,On-Campus,February,Delhi NCR
+ENG1400,Male,Information Technology,2026,83.19,88.89,4.94,1,Yes,1,1,Placed,PhonePe,Data Engineer,12.38,Off-Campus,March,Bengaluru
+ENG1401,Male,Electronics & Communication Engineering,2026,76.81,70.94,6.99,1,Yes,1,1,Not Placed,,,0.0,,,
+ENG1402,Male,Electronics & Communication Engineering,2026,60.6,85.32,7.24,2,Yes,2,1,Placed,PhonePe,Software Engineer,7.43,Off-Campus,January,Kolkata
+ENG1403,Male,Computer Science & Engineering,2026,79.25,75.02,7.59,0,Yes,0,3,Not Placed,,,0.0,,,
+ENG1404,Male,Mechanical Engineering,2026,100.0,80.47,6.64,1,Yes,1,0,Not Placed,,,0.0,,,
+ENG1405,Female,Electronics & Communication Engineering,2026,64.66,68.3,8.28,1,Yes,3,2,Placed,ONGC,Business Analyst,9.93,On-Campus,October,Coimbatore
+ENG1406,Female,Information Technology,2026,75.9,75.95,6.69,0,No,2,0,Placed,L&T,Electrical Engineer,8.07,On-Campus,October,Coimbatore
+ENG1407,Female,Architecture,2026,70.89,72.58,8.8,1,No,1,2,Placed,EXL,Graduate Engineer Trainee,10.57,On-Campus,September,Noida
+ENG1408,Male,Mechanical Engineering,2026,92.46,88.12,6.59,3,Yes,0,0,Not Placed,,,0.0,,,
+ENG1409,Female,Computer Science & Engineering,2026,90.65,81.02,7.3,0,Yes,7,0,Not Placed,,,0.0,,,
+ENG1410,Male,Electronics & Communication Engineering,2026,87.81,68.05,7.09,0,No,6,1,Placed,Deloitte,Data Analyst,6.26,Off-Campus,February,Mumbai
+ENG1411,Male,Electrical Engineering,2026,76.25,86.54,7.99,0,Yes,2,2,Placed,Infosys,Graduate Engineer Trainee,5.89,On-Campus,October,Noida
+ENG1412,Male,Computer Science & Engineering,2026,84.92,80.06,6.87,0,Yes,0,2,Placed,Wipro,Mechanical Engineer,4.93,On-Campus,December,Noida
+ENG1413,Male,Architecture,2026,74.9,63.12,7.16,0,No,2,0,Placed,Microsoft,Software Engineer,8.4,On-Campus,September,Delhi NCR
+ENG1414,Male,Mechanical Engineering,2026,85.11,75.39,7.84,0,No,3,1,Placed,TCS,Electrical Engineer,12.24,On-Campus,December,Ahmedabad
+ENG1415,Male,Electrical Engineering,2026,78.74,74.78,7.06,1,No,2,2,Not Placed,,,0.0,,,
+ENG1416,Male,Electronics & Communication Engineering,2026,82.27,98.5,7.7,1,Yes,3,1,Placed,Wipro,Electrical Engineer,9.93,On-Campus,October,Pune
+ENG1417,Male,Chemical Engineering,2026,88.86,83.73,8.08,0,No,1,0,Placed,Cognizant,Graduate Engineer Trainee,6.54,Off-Campus,March,Pune
+ENG1418,Male,Computer Science & Engineering,2026,72.24,80.16,7.69,1,No,0,1,Placed,Cognizant,Graduate Engineer Trainee,9.83,Pool Campus,August,Pune
+ENG1419,Female,Civil Engineering,2026,91.15,82.7,6.83,0,No,1,3,Placed,BHEL,Civil Engineer,6.31,Pool Campus,November,Hyderabad
+ENG1420,Female,Computer Science & Engineering,2026,85.83,98.13,7.74,1,No,0,4,Placed,Wipro,Graduate Engineer Trainee,6.73,Pool Campus,November,Delhi NCR
+ENG1421,Male,Civil Engineering,2026,95.56,98.1,7.73,0,Yes,4,2,Not Placed,,,0.0,,,
+ENG1422,Male,Civil Engineering,2026,86.49,79.15,8.28,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1423,Female,Mechanical Engineering,2026,77.86,87.87,7.85,1,No,7,0,Placed,DLF,Data Analyst,8.04,On-Campus,September,Bengaluru
+ENG1424,Female,Computer Science & Engineering,2026,68.93,76.87,6.81,2,Yes,4,1,Not Placed,,,0.0,,,
+ENG1425,Male,Computer Science & Engineering,2026,82.54,75.59,6.57,2,Yes,2,1,Not Placed,,,0.0,,,
+ENG1426,Female,Information Technology,2026,80.1,95.34,8.21,1,Yes,1,2,Placed,Accenture,Software Engineer,32.15,On-Campus,December,Bengaluru
+ENG1427,Male,Electronics & Communication Engineering,2026,87.23,72.64,7.82,0,No,4,3,Placed,Tata Motors,QA Engineer,11.47,On-Campus,December,Kolkata
+ENG1428,Male,Civil Engineering,2026,88.52,75.66,6.68,0,Yes,2,2,Placed,Cognizant,Software Engineer,15.27,On-Campus,February,Ahmedabad
+ENG1429,Female,Chemical Engineering,2026,84.51,96.21,6.96,0,No,3,2,Placed,ZS Associates,Data Engineer,13.16,On-Campus,August,Pune
+ENG1430,Male,Computer Science & Engineering,2026,84.54,86.34,7.42,0,Yes,0,1,Placed,NBCC,Software Engineer,7.64,On-Campus,December,Delhi NCR
+ENG1431,Male,Mechanical Engineering,2026,84.41,71.56,7.89,0,Yes,2,1,Placed,Shapoorji Pallonji,Data Analyst,6.86,On-Campus,August,Hyderabad
+ENG1432,Male,Information Technology,2026,82.83,79.77,6.09,3,Yes,2,0,Not Placed,,,0.0,,,
+ENG1433,Female,Electronics & Communication Engineering,2026,82.05,72.23,6.18,0,Yes,2,0,Placed,Mahindra & Mahindra,QA Engineer,10.58,On-Campus,December,Ahmedabad
+ENG1434,Male,Electronics & Communication Engineering,2026,98.84,91.04,7.74,0,Yes,6,1,Placed,DLF,QA Engineer,8.1,On-Campus,January,Hyderabad
+ENG1435,Female,Computer Science & Engineering,2026,77.74,96.5,9.17,1,No,3,0,Placed,NBCC,Graduate Engineer Trainee,7.7,On-Campus,December,Hyderabad
+ENG1436,Male,Mechanical Engineering,2026,83.89,91.76,6.12,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1437,Male,Computer Science & Engineering,2026,88.0,93.94,6.15,0,No,1,1,Not Placed,,,0.0,,,
+ENG1438,Female,Information Technology,2026,88.91,73.72,6.23,0,No,0,2,Placed,Tata Projects,Graduate Engineer Trainee,23.02,On-Campus,February,Coimbatore
+ENG1439,Male,Computer Science & Engineering,2026,74.7,81.32,7.57,0,Yes,2,2,Placed,Cognizant,Data Analyst,8.82,On-Campus,September,Bengaluru
+ENG1440,Male,Civil Engineering,2026,76.95,81.0,6.69,0,No,0,1,Placed,DLF,Graduate Engineer Trainee,6.45,On-Campus,November,Bengaluru
+ENG1441,Male,Chemical Engineering,2026,59.38,85.54,7.97,1,No,0,0,Placed,PhonePe,Graduate Engineer Trainee,6.49,On-Campus,December,Kolkata
+ENG1442,Male,Electronics & Communication Engineering,2026,98.94,77.7,7.54,0,No,1,3,Not Placed,,,0.0,,,
+ENG1443,Male,Electrical Engineering,2026,75.99,70.8,7.61,2,Yes,4,1,Not Placed,,,0.0,,,
+ENG1444,Female,Computer Science & Engineering,2026,72.45,84.37,6.33,0,No,2,1,Placed,Mu Sigma,Graduate Engineer Trainee,8.82,Off-Campus,February,Pune
+ENG1445,Male,Computer Science & Engineering,2026,95.05,95.45,5.97,3,Yes,3,1,Placed,PhonePe,Architect,8.51,On-Campus,February,Bengaluru
+ENG1446,Male,Electronics & Communication Engineering,2026,83.86,81.62,7.76,0,Yes,3,0,Not Placed,,,0.0,,,
+ENG1447,Male,Computer Science & Engineering,2026,83.78,80.48,6.48,0,Yes,0,4,Placed,ONGC,Electrical Engineer,11.48,On-Campus,November,Bengaluru
+ENG1448,Male,Architecture,2026,68.36,58.73,7.97,0,Yes,2,1,Placed,EXL,Civil Engineer,8.04,Off-Campus,January,Coimbatore
+ENG1449,Male,Chemical Engineering,2026,77.72,81.51,9.58,0,Yes,3,1,Placed,Accenture,Software Engineer,8.06,On-Campus,February,Mumbai
+ENG1450,Male,Information Technology,2026,79.65,96.04,7.12,0,Yes,3,0,Not Placed,,,0.0,,,
+ENG1451,Male,Electronics & Communication Engineering,2026,69.74,83.18,6.31,1,Yes,6,1,Placed,Siemens,Graduate Engineer Trainee,4.62,On-Campus,February,Hyderabad
+ENG1452,Female,Information Technology,2026,90.26,69.12,9.36,0,Yes,2,2,Placed,Tata Motors,Electrical Engineer,5.47,On-Campus,August,Delhi NCR
+ENG1453,Male,Architecture,2026,81.89,80.79,8.06,0,Yes,5,0,Placed,Reliance Industries,Software Engineer,6.45,On-Campus,November,Kolkata
+ENG1454,Male,Electrical Engineering,2026,71.53,84.8,8.49,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1455,Male,Chemical Engineering,2026,87.51,92.59,7.19,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1456,Male,Chemical Engineering,2026,72.83,76.51,8.22,1,Yes,3,2,Placed,Wipro,QA Engineer,12.07,On-Campus,January,Mumbai
+ENG1457,Male,Computer Science & Engineering,2026,83.07,71.6,8.99,0,No,2,3,Placed,Bosch,Graduate Engineer Trainee,10.56,Off-Campus,August,Noida
+ENG1458,Female,Computer Science & Engineering,2026,83.53,65.63,7.09,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1459,Male,Electrical Engineering,2026,66.08,72.58,6.46,0,No,1,2,Not Placed,,,0.0,,,
+ENG1460,Male,Civil Engineering,2026,93.31,92.1,8.03,0,No,3,5,Placed,Mu Sigma,Graduate Engineer Trainee,11.6,On-Campus,November,Mumbai
+ENG1461,Female,Civil Engineering,2026,91.17,97.08,6.96,0,No,2,1,Placed,Accenture,Mechanical Engineer,5.5,On-Campus,November,Delhi NCR
+ENG1462,Male,Architecture,2026,87.59,82.73,6.11,0,Yes,3,5,Not Placed,,,0.0,,,
+ENG1463,Male,Civil Engineering,2026,74.27,82.31,5.0,0,Yes,0,1,Not Placed,,,0.0,,,
+ENG1464,Male,Civil Engineering,2026,80.19,69.5,7.14,2,Yes,1,2,Placed,L&T,Graduate Engineer Trainee,7.8,On-Campus,March,Bengaluru
+ENG1465,Male,Computer Science & Engineering,2026,86.38,71.57,7.24,0,Yes,4,2,Placed,Wipro,Business Analyst,6.07,On-Campus,March,Ahmedabad
+ENG1466,Male,Electronics & Communication Engineering,2026,90.22,77.92,6.0,1,Yes,3,1,Not Placed,,,0.0,,,
+ENG1467,Male,Electrical Engineering,2026,80.88,63.07,6.6,1,No,0,1,Not Placed,,,0.0,,,
+ENG1468,Male,Computer Science & Engineering,2026,77.54,82.02,7.97,2,No,0,2,Placed,BHEL,Business Analyst,8.74,Off-Campus,November,Bengaluru
+ENG1469,Female,Electronics & Communication Engineering,2026,76.98,75.14,7.24,1,Yes,2,0,Placed,Google,Civil Engineer,8.83,On-Campus,December,Mumbai
+ENG1470,Female,Computer Science & Engineering,2026,79.0,77.89,6.9,0,Yes,4,0,Placed,Infosys,Graduate Engineer Trainee,8.89,On-Campus,November,Delhi NCR
+ENG1471,Female,Information Technology,2026,91.91,84.72,7.19,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1472,Female,Computer Science & Engineering,2026,75.58,70.23,8.7,1,Yes,2,0,Not Placed,,,0.0,,,
+ENG1473,Male,Computer Science & Engineering,2026,91.67,62.72,7.13,1,Yes,2,1,Placed,Adobe,Electrical Engineer,23.27,On-Campus,January,Kolkata
+ENG1474,Male,Mechanical Engineering,2026,88.95,77.89,7.44,0,Yes,3,1,Placed,Cognizant,Business Analyst,11.76,Pool Campus,November,Mumbai
+ENG1475,Male,Electrical Engineering,2026,81.43,85.49,8.29,0,No,0,2,Placed,Asian Paints,Software Engineer,6.56,Pool Campus,December,Coimbatore
+ENG1476,Male,Electronics & Communication Engineering,2026,75.39,68.61,7.71,0,No,1,0,Placed,TCS,Graduate Engineer Trainee,4.63,On-Campus,March,Pune
+ENG1477,Male,Electrical Engineering,2026,78.52,78.21,5.86,0,Yes,4,2,Placed,EXL,QA Engineer,7.11,Off-Campus,February,Pune
+ENG1478,Male,Mechanical Engineering,2026,70.21,95.29,7.97,3,Yes,3,1,Not Placed,,,0.0,,,
+ENG1479,Male,Architecture,2026,81.98,79.89,5.73,0,No,3,0,Placed,TCS,Graduate Engineer Trainee,6.66,On-Campus,October,Ahmedabad
+ENG1480,Male,Architecture,2026,83.12,82.7,6.85,0,No,2,6,Placed,Accenture,Graduate Engineer Trainee,8.65,On-Campus,December,Mumbai
+ENG1481,Female,Electronics & Communication Engineering,2026,72.31,84.16,6.27,0,Yes,3,4,Placed,Infosys,Graduate Engineer Trainee,24.86,Pool Campus,December,Delhi NCR
+ENG1482,Female,Electronics & Communication Engineering,2026,94.46,69.54,7.77,0,No,3,0,Placed,Accenture,QA Engineer,9.46,Pool Campus,December,Kolkata
+ENG1483,Female,Mechanical Engineering,2026,69.83,70.25,6.26,0,Yes,2,1,Placed,Google,Data Engineer,28.43,On-Campus,August,Noida
+ENG1484,Female,Civil Engineering,2026,81.71,75.6,6.15,1,No,1,2,Placed,Mahindra & Mahindra,Graduate Engineer Trainee,7.38,On-Campus,November,Pune
+ENG1485,Male,Electrical Engineering,2026,89.7,82.13,6.22,0,No,2,3,Placed,L&T,QA Engineer,4.85,On-Campus,November,Pune
+ENG1486,Male,Computer Science & Engineering,2026,82.69,84.2,6.33,0,Yes,1,3,Placed,EXL,Architect,5.7,Pool Campus,March,Noida
+ENG1487,Male,Chemical Engineering,2026,90.97,77.21,5.55,1,Yes,0,1,Not Placed,,,0.0,,,
+ENG1488,Male,Computer Science & Engineering,2026,81.49,85.42,7.61,1,No,8,3,Placed,Tata Motors,Software Engineer,5.03,On-Campus,August,Chennai
+ENG1489,Female,Electronics & Communication Engineering,2026,90.41,72.84,6.87,0,No,3,0,Placed,Cognizant,Business Analyst,6.36,Pool Campus,February,Noida
+ENG1490,Female,Information Technology,2026,72.3,80.23,6.01,1,Yes,7,0,Placed,Tata Projects,Business Analyst,7.23,On-Campus,November,Coimbatore
+ENG1491,Male,Electronics & Communication Engineering,2026,88.46,75.02,7.89,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1492,Male,Information Technology,2026,81.63,80.08,7.65,0,Yes,0,1,Not Placed,,,0.0,,,
+ENG1493,Male,Architecture,2026,72.54,75.56,7.75,0,No,2,5,Not Placed,,,0.0,,,
+ENG1494,Male,Information Technology,2026,76.32,77.61,7.45,0,Yes,0,1,Not Placed,,,0.0,,,
+ENG1495,Male,Mechanical Engineering,2026,94.27,72.89,7.33,1,No,1,0,Not Placed,,,0.0,,,
+ENG1496,Male,Computer Science & Engineering,2026,84.16,85.6,6.59,0,No,0,1,Not Placed,,,0.0,,,
+ENG1497,Female,Computer Science & Engineering,2026,79.55,98.32,6.71,1,Yes,3,3,Placed,TCS,Graduate Engineer Trainee,5.36,Off-Campus,August,Chennai
+ENG1498,Female,Information Technology,2026,100.0,71.99,8.83,2,Yes,7,2,Not Placed,,,0.0,,,
+ENG1499,Female,Mechanical Engineering,2026,76.97,78.92,6.63,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1500,Male,Electronics & Communication Engineering,2026,71.32,85.34,7.51,0,No,1,1,Not Placed,,,0.0,,,
+ENG1501,Female,Information Technology,2026,81.54,81.0,8.85,0,Yes,2,2,Placed,L&T,QA Engineer,28.43,On-Campus,September,Delhi NCR
+ENG1502,Male,Electronics & Communication Engineering,2026,70.12,72.52,6.3,1,No,3,3,Placed,Capgemini,Business Analyst,6.98,On-Campus,November,Chennai
+ENG1503,Female,Civil Engineering,2026,84.79,82.52,7.8,0,Yes,3,1,Not Placed,,,0.0,,,
+ENG1504,Female,Mechanical Engineering,2026,88.5,98.52,7.58,2,Yes,5,1,Placed,Schneider Electric,QA Engineer,5.7,Pool Campus,November,Ahmedabad
+ENG1505,Female,Electronics & Communication Engineering,2026,90.32,77.06,9.0,0,Yes,2,1,Placed,PhonePe,Data Analyst,7.83,Pool Campus,September,Kolkata
+ENG1506,Male,Computer Science & Engineering,2026,80.61,74.78,6.3,0,Yes,3,0,Placed,Amazon,Graduate Engineer Trainee,12.77,Off-Campus,January,Kolkata
+ENG1507,Male,Mechanical Engineering,2026,88.52,68.56,5.11,1,No,1,1,Not Placed,,,0.0,,,
+ENG1508,Female,Mechanical Engineering,2026,70.3,83.97,8.47,0,Yes,5,1,Not Placed,,,0.0,,,
+ENG1509,Female,Information Technology,2026,96.39,73.97,6.65,1,No,3,3,Placed,Tiger Analytics,Mechanical Engineer,7.18,Off-Campus,February,Mumbai
+ENG1510,Female,Chemical Engineering,2026,73.3,72.25,5.03,1,Yes,5,1,Not Placed,,,0.0,,,
+ENG1511,Male,Electronics & Communication Engineering,2026,97.39,96.69,8.23,1,Yes,0,0,Placed,Nokia,QA Engineer,6.66,Pool Campus,February,Delhi NCR
+ENG1512,Male,Computer Science & Engineering,2026,91.48,80.16,7.07,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1513,Female,Computer Science & Engineering,2026,75.19,81.47,7.58,0,No,1,0,Placed,Tata Motors,Data Engineer,22.39,Pool Campus,February,Delhi NCR
+ENG1514,Male,Electronics & Communication Engineering,2026,83.73,74.62,8.44,0,No,2,2,Placed,Reliance Industries,Data Analyst,7.88,On-Campus,October,Noida
+ENG1515,Male,Information Technology,2026,75.1,75.94,8.42,0,Yes,4,6,Placed,Schneider Electric,DevOps Engineer,8.59,On-Campus,October,Coimbatore
+ENG1516,Female,Computer Science & Engineering,2026,82.1,68.61,5.91,0,Yes,4,2,Placed,Bosch,Architect,6.03,On-Campus,November,Pune
+ENG1517,Female,Computer Science & Engineering,2026,79.42,88.71,6.51,1,No,3,3,Not Placed,,,0.0,,,
+ENG1518,Female,Electronics & Communication Engineering,2026,79.7,71.9,6.12,1,Yes,2,1,Not Placed,,,0.0,,,
+ENG1519,Male,Mechanical Engineering,2026,80.38,83.15,7.52,0,No,3,2,Not Placed,,,0.0,,,
+ENG1520,Male,Information Technology,2026,82.78,98.24,6.7,1,No,1,1,Placed,Tata Projects,Software Engineer,5.09,On-Campus,December,Delhi NCR
+ENG1521,Male,Electronics & Communication Engineering,2026,83.09,86.31,7.86,0,No,1,2,Placed,Tata Projects,Business Analyst,24.2,Pool Campus,February,Noida
+ENG1522,Male,Civil Engineering,2026,86.0,84.22,7.08,1,No,6,2,Placed,Atlassian,Graduate Engineer Trainee,5.79,On-Campus,October,Bengaluru
+ENG1523,Male,Computer Science & Engineering,2026,67.62,75.26,6.04,1,No,1,0,Not Placed,,,0.0,,,
+ENG1524,Female,Information Technology,2026,93.0,79.8,6.53,0,No,7,5,Not Placed,,,0.0,,,
+ENG1525,Male,Chemical Engineering,2026,96.3,80.55,5.36,0,Yes,1,2,Placed,L&T,Data Analyst,6.37,On-Campus,November,Delhi NCR
+ENG1526,Female,Electronics & Communication Engineering,2026,73.23,75.7,7.54,1,Yes,4,2,Not Placed,,,0.0,,,
+ENG1527,Female,Computer Science & Engineering,2026,70.8,86.77,8.24,0,No,2,0,Not Placed,,,0.0,,,
+ENG1528,Male,Information Technology,2026,75.23,86.56,6.93,1,Yes,1,0,Placed,Capgemini,Business Analyst,11.53,On-Campus,March,Hyderabad
+ENG1529,Male,Architecture,2026,80.33,84.04,7.26,1,Yes,0,1,Placed,Mahindra & Mahindra,Graduate Engineer Trainee,7.46,On-Campus,January,Mumbai
+ENG1530,Male,Civil Engineering,2026,72.62,82.31,8.7,0,Yes,7,0,Not Placed,,,0.0,,,
+ENG1531,Male,Electrical Engineering,2026,85.96,93.28,7.59,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1532,Male,Computer Science & Engineering,2026,92.15,72.86,7.5,1,No,0,0,Placed,PhonePe,Graduate Engineer Trainee,4.6,Off-Campus,December,Mumbai
+ENG1533,Male,Computer Science & Engineering,2026,93.59,89.79,7.44,0,Yes,0,0,Placed,Reliance Industries,Architect,10.02,On-Campus,February,Pune
+ENG1534,Male,Electronics & Communication Engineering,2026,72.31,71.05,8.17,1,Yes,0,1,Placed,NBCC,Civil Engineer,6.82,On-Campus,October,Coimbatore
+ENG1535,Female,Electronics & Communication Engineering,2026,76.87,87.49,6.78,1,Yes,1,0,Placed,Capgemini,Software Engineer,12.77,Off-Campus,February,Coimbatore
+ENG1536,Male,Information Technology,2026,70.82,78.72,6.77,1,Yes,0,2,Placed,Indian Oil,Mechanical Engineer,6.04,On-Campus,August,Kolkata
+ENG1537,Male,Chemical Engineering,2026,86.37,75.94,7.31,2,Yes,1,2,Not Placed,,,0.0,,,
+ENG1538,Female,Computer Science & Engineering,2026,72.57,83.72,6.79,0,No,1,1,Placed,Amazon,Business Analyst,6.29,On-Campus,March,Pune
+ENG1539,Male,Computer Science & Engineering,2026,71.37,99.52,5.16,0,Yes,1,0,Placed,Schneider Electric,Business Analyst,3.57,On-Campus,November,Coimbatore
+ENG1540,Male,Electronics & Communication Engineering,2026,79.79,88.87,8.22,0,No,5,3,Placed,PhonePe,Graduate Engineer Trainee,6.06,Pool Campus,August,Noida
+ENG1541,Female,Computer Science & Engineering,2026,79.85,81.3,6.42,1,No,5,0,Placed,DLF,Graduate Engineer Trainee,9.92,On-Campus,October,Noida
+ENG1542,Female,Civil Engineering,2026,80.56,98.68,7.01,0,Yes,2,3,Not Placed,,,0.0,,,
+ENG1543,Male,Chemical Engineering,2026,76.0,85.52,7.04,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1544,Female,Civil Engineering,2026,81.76,79.26,6.78,2,No,1,2,Placed,Siemens,Graduate Engineer Trainee,24.39,On-Campus,December,Bengaluru
+ENG1545,Female,Architecture,2026,79.81,81.46,7.79,0,No,1,0,Placed,Accenture,Graduate Engineer Trainee,25.85,Off-Campus,December,Delhi NCR
+ENG1546,Female,Computer Science & Engineering,2026,88.12,93.01,8.71,0,Yes,3,1,Placed,Infosys,QA Engineer,10.41,Pool Campus,February,Mumbai
+ENG1547,Female,Mechanical Engineering,2026,77.39,69.59,7.04,0,No,4,0,Not Placed,,,0.0,,,
+ENG1548,Male,Civil Engineering,2026,81.13,79.69,6.65,0,No,2,0,Not Placed,,,0.0,,,
+ENG1549,Male,Electronics & Communication Engineering,2026,73.47,97.69,6.81,0,Yes,3,1,Placed,BHEL,Electrical Engineer,8.1,Off-Campus,September,Coimbatore
+ENG1550,Female,Civil Engineering,2026,82.85,61.44,9.19,0,Yes,7,1,Placed,Tata Power,DevOps Engineer,12.2,Off-Campus,January,Hyderabad
+ENG1551,Male,Electronics & Communication Engineering,2026,72.87,73.71,7.71,0,No,3,3,Placed,Infosys,Data Analyst,5.88,Off-Campus,November,Kolkata
+ENG1552,Male,Electronics & Communication Engineering,2026,71.3,74.1,7.85,2,Yes,1,1,Placed,TCS,QA Engineer,7.39,On-Campus,March,Kolkata
+ENG1553,Female,Computer Science & Engineering,2026,82.08,73.31,6.03,0,No,0,4,Placed,Infosys,Software Engineer,8.55,Off-Campus,September,Coimbatore
+ENG1554,Male,Electronics & Communication Engineering,2026,95.37,70.22,6.48,0,No,2,0,Placed,Texas Instruments,Software Engineer,7.13,On-Campus,January,Pune
+ENG1555,Male,Computer Science & Engineering,2026,89.26,82.13,6.64,0,Yes,1,0,Placed,DLF,Civil Engineer,8.62,On-Campus,October,Hyderabad
+ENG1556,Male,Computer Science & Engineering,2026,89.89,69.12,6.78,0,No,2,0,Not Placed,,,0.0,,,
+ENG1557,Female,Chemical Engineering,2026,83.18,68.03,6.92,2,Yes,3,2,Placed,EXL,QA Engineer,10.57,On-Campus,December,Ahmedabad
+ENG1558,Female,Information Technology,2026,87.35,87.87,6.33,0,No,6,0,Not Placed,,,0.0,,,
+ENG1559,Female,Mechanical Engineering,2026,90.46,61.74,6.96,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1560,Female,Electrical Engineering,2026,70.98,76.53,6.65,0,No,1,3,Not Placed,,,0.0,,,
+ENG1561,Male,Electrical Engineering,2026,95.96,87.41,6.41,2,No,2,3,Not Placed,,,0.0,,,
+ENG1562,Male,Computer Science & Engineering,2026,71.48,87.42,8.66,1,Yes,2,2,Placed,PhonePe,Graduate Engineer Trainee,7.14,On-Campus,November,Ahmedabad
+ENG1563,Male,Information Technology,2026,98.23,78.24,6.6,2,Yes,1,3,Not Placed,,,0.0,,,
+ENG1564,Female,Information Technology,2026,76.0,80.6,9.53,0,No,1,0,Placed,Microsoft,Graduate Engineer Trainee,22.08,Off-Campus,October,Ahmedabad
+ENG1565,Female,Information Technology,2026,81.52,72.66,6.54,1,Yes,4,3,Not Placed,,,0.0,,,
+ENG1566,Male,Mechanical Engineering,2026,88.94,83.8,7.44,0,No,2,0,Not Placed,,,0.0,,,
+ENG1567,Male,Electronics & Communication Engineering,2026,78.12,70.04,8.94,0,Yes,2,3,Placed,TCS,Business Analyst,12.39,On-Campus,November,Bengaluru
+ENG1568,Female,Computer Science & Engineering,2026,79.37,83.08,7.02,0,No,0,2,Not Placed,,,0.0,,,
+ENG1569,Male,Computer Science & Engineering,2026,94.54,57.98,5.34,1,Yes,0,3,Not Placed,,,0.0,,,
+ENG1570,Male,Chemical Engineering,2026,74.68,81.12,7.5,0,Yes,6,2,Placed,Infosys,Data Engineer,6.49,Off-Campus,January,Hyderabad
+ENG1571,Male,Information Technology,2026,80.69,73.72,6.85,0,No,0,1,Placed,Siemens,DevOps Engineer,25.67,Pool Campus,September,Ahmedabad
+ENG1572,Female,Computer Science & Engineering,2026,91.52,78.8,6.93,0,No,0,2,Placed,PhonePe,Civil Engineer,7.64,On-Campus,February,Hyderabad
+ENG1573,Male,Information Technology,2026,75.13,95.99,7.95,0,No,3,1,Not Placed,,,0.0,,,
+ENG1574,Male,Civil Engineering,2026,78.65,97.24,7.44,0,No,4,0,Not Placed,,,0.0,,,
+ENG1575,Female,Computer Science & Engineering,2026,82.61,82.23,7.58,1,Yes,3,1,Not Placed,,,0.0,,,
+ENG1576,Female,Computer Science & Engineering,2026,88.07,64.92,5.98,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1577,Male,Computer Science & Engineering,2026,90.42,95.76,7.71,0,No,0,1,Placed,Cognizant,Data Engineer,9.97,Off-Campus,December,Ahmedabad
+ENG1578,Female,Civil Engineering,2026,90.96,74.4,7.3,0,No,1,5,Not Placed,,,0.0,,,
+ENG1579,Female,Electronics & Communication Engineering,2026,85.59,82.98,6.96,0,No,6,1,Not Placed,,,0.0,,,
+ENG1580,Female,Information Technology,2026,85.34,91.38,7.61,0,No,3,0,Not Placed,,,0.0,,,
+ENG1581,Male,Mechanical Engineering,2026,85.51,69.48,6.98,0,No,2,2,Not Placed,,,0.0,,,
+ENG1582,Female,Civil Engineering,2026,89.25,82.75,7.15,0,Yes,2,1,Placed,Mu Sigma,Graduate Engineer Trainee,10.02,On-Campus,October,Chennai
+ENG1583,Male,Information Technology,2026,89.07,82.98,9.52,0,No,0,0,Placed,Schneider Electric,Software Engineer,7.78,Off-Campus,October,Ahmedabad
+ENG1584,Male,Electrical Engineering,2026,79.38,81.12,8.64,1,No,3,3,Placed,Atlassian,Graduate Engineer Trainee,4.62,On-Campus,March,Bengaluru
+ENG1585,Female,Computer Science & Engineering,2026,74.0,74.65,7.52,1,Yes,2,0,Placed,Google,Software Engineer,6.53,On-Campus,October,Coimbatore
+ENG1586,Male,Computer Science & Engineering,2026,73.88,74.8,7.36,1,Yes,0,3,Placed,Infosys,QA Engineer,8.4,Off-Campus,October,Chennai
+ENG1587,Male,Civil Engineering,2026,63.86,83.41,6.38,0,Yes,1,0,Placed,TCS,Graduate Engineer Trainee,9.6,On-Campus,December,Pune
+ENG1588,Male,Mechanical Engineering,2026,83.95,76.67,6.16,1,No,2,0,Not Placed,,,0.0,,,
+ENG1589,Male,Information Technology,2026,85.04,72.86,7.84,3,Yes,1,2,Not Placed,,,0.0,,,
+ENG1590,Male,Electronics & Communication Engineering,2026,85.81,86.09,6.99,0,No,3,1,Placed,DLF,Data Engineer,4.68,On-Campus,January,Ahmedabad
+ENG1591,Female,Civil Engineering,2026,69.93,89.87,7.77,0,No,6,1,Placed,DLF,Data Analyst,13.91,On-Campus,November,Pune
+ENG1592,Female,Electronics & Communication Engineering,2026,81.29,84.23,7.63,0,Yes,8,3,Placed,Mahindra & Mahindra,Civil Engineer,9.61,Off-Campus,February,Bengaluru
+ENG1593,Male,Electrical Engineering,2026,84.85,73.81,7.58,1,Yes,4,1,Placed,Google,Software Engineer,11.86,Pool Campus,August,Delhi NCR
+ENG1594,Male,Computer Science & Engineering,2026,87.51,75.51,8.19,0,Yes,3,3,Not Placed,,,0.0,,,
+ENG1595,Female,Computer Science & Engineering,2026,86.23,75.07,6.33,0,Yes,1,0,Placed,Infosys,Graduate Engineer Trainee,4.82,On-Campus,December,Hyderabad
+ENG1596,Male,Electronics & Communication Engineering,2026,80.08,73.01,7.28,0,No,5,0,Not Placed,,,0.0,,,
+ENG1597,Male,Civil Engineering,2026,72.5,75.55,6.74,1,Yes,0,0,Placed,L&T,Business Analyst,5.61,On-Campus,September,Coimbatore
+ENG1598,Female,Mechanical Engineering,2026,79.54,68.31,7.67,0,No,4,1,Placed,Infosys,QA Engineer,19.05,On-Campus,March,Delhi NCR
+ENG1599,Male,Computer Science & Engineering,2026,99.27,96.87,7.39,0,Yes,2,0,Placed,Wipro,Data Analyst,7.52,On-Campus,January,Ahmedabad
+ENG1600,Male,Mechanical Engineering,2026,75.28,84.81,6.55,3,Yes,2,0,Placed,Mahindra & Mahindra,Graduate Engineer Trainee,5.5,Off-Campus,November,Bengaluru
+ENG1601,Male,Mechanical Engineering,2026,67.38,85.76,8.01,1,No,4,0,Not Placed,,,0.0,,,
+ENG1602,Female,Computer Science & Engineering,2026,79.62,63.77,7.56,0,No,2,0,Placed,Accenture,Architect,5.33,On-Campus,December,Ahmedabad
+ENG1603,Male,Electronics & Communication Engineering,2026,78.26,87.49,6.75,1,Yes,1,1,Placed,PhonePe,Electrical Engineer,9.69,Pool Campus,March,Ahmedabad
+ENG1604,Male,Architecture,2026,69.75,82.56,8.39,1,Yes,3,2,Placed,Bosch,Software Engineer,7.07,Off-Campus,November,Delhi NCR
+ENG1605,Male,Civil Engineering,2026,74.97,90.86,7.92,1,Yes,3,1,Not Placed,,,0.0,,,
+ENG1606,Male,Electronics & Communication Engineering,2026,87.31,94.71,5.87,0,No,0,1,Placed,Deloitte,Graduate Engineer Trainee,8.71,Off-Campus,September,Coimbatore
+ENG1607,Male,Chemical Engineering,2026,78.63,80.37,7.38,0,No,2,3,Placed,Accenture,Data Analyst,10.02,Off-Campus,February,Kolkata
+ENG1608,Male,Civil Engineering,2026,76.23,82.98,7.73,0,No,3,2,Not Placed,,,0.0,,,
+ENG1609,Female,Electrical Engineering,2026,85.76,72.9,7.49,0,Yes,4,1,Placed,Bosch,QA Engineer,8.79,Pool Campus,March,Delhi NCR
+ENG1610,Male,Electronics & Communication Engineering,2026,88.23,82.05,8.45,0,Yes,4,1,Placed,Bosch,Graduate Engineer Trainee,9.43,On-Campus,January,Coimbatore
+ENG1611,Male,Computer Science & Engineering,2026,89.34,85.09,7.44,1,No,1,2,Placed,Tata Power,Software Engineer,5.87,Pool Campus,October,Kolkata
+ENG1612,Male,Mechanical Engineering,2026,81.24,72.94,7.55,2,Yes,0,1,Placed,Capgemini,Data Analyst,7.76,Pool Campus,January,Bengaluru
+ENG1613,Female,Electronics & Communication Engineering,2026,98.9,82.59,8.16,3,No,1,2,Placed,NBCC,Graduate Engineer Trainee,6.88,On-Campus,August,Coimbatore
+ENG1614,Male,Computer Science & Engineering,2026,79.16,90.6,7.04,1,Yes,1,0,Placed,Schneider Electric,Mechanical Engineer,11.6,Off-Campus,December,Pune
+ENG1615,Male,Electronics & Communication Engineering,2026,86.03,87.37,8.13,2,Yes,4,1,Not Placed,,,0.0,,,
+ENG1616,Male,Computer Science & Engineering,2026,72.22,59.7,6.78,1,Yes,2,2,Placed,Bosch,QA Engineer,11.53,On-Campus,January,Hyderabad
+ENG1617,Female,Electronics & Communication Engineering,2026,85.1,80.01,8.0,3,Yes,1,0,Placed,Infosys,Architect,11.01,On-Campus,December,Coimbatore
+ENG1618,Female,Computer Science & Engineering,2026,84.11,68.78,8.34,2,No,7,3,Not Placed,,,0.0,,,
+ENG1619,Male,Information Technology,2026,91.67,71.66,8.3,0,No,3,0,Not Placed,,,0.0,,,
+ENG1620,Male,Electronics & Communication Engineering,2026,81.33,79.3,8.51,2,No,0,1,Placed,Accenture,Graduate Engineer Trainee,11.95,On-Campus,March,Pune
+ENG1621,Female,Electrical Engineering,2026,75.75,80.78,7.93,1,No,7,3,Not Placed,,,0.0,,,
+ENG1622,Female,Computer Science & Engineering,2026,83.46,77.88,5.99,0,Yes,0,2,Placed,Tiger Analytics,Graduate Engineer Trainee,5.99,On-Campus,January,Delhi NCR
+ENG1623,Male,Electrical Engineering,2026,80.6,75.25,5.66,1,No,2,2,Placed,Mahindra & Mahindra,Electrical Engineer,10.0,Off-Campus,January,Kolkata
+ENG1624,Female,Computer Science & Engineering,2026,78.6,73.82,7.95,2,No,1,2,Not Placed,,,0.0,,,
+ENG1625,Male,Mechanical Engineering,2026,78.64,86.2,7.59,0,No,0,2,Placed,L&T,Business Analyst,5.88,On-Campus,December,Kolkata
+ENG1626,Male,Electronics & Communication Engineering,2026,71.98,77.05,8.26,2,Yes,1,0,Placed,Atlassian,Civil Engineer,9.99,On-Campus,March,Bengaluru
+ENG1627,Male,Electrical Engineering,2026,90.81,78.91,6.33,1,Yes,6,0,Placed,ZS Associates,Software Engineer,6.56,On-Campus,February,Ahmedabad
+ENG1628,Female,Electronics & Communication Engineering,2026,80.7,74.47,6.6,0,No,4,1,Not Placed,,,0.0,,,
+ENG1629,Male,Civil Engineering,2026,75.22,91.59,7.81,0,No,0,2,Placed,Wipro,Software Engineer,21.84,On-Campus,October,Hyderabad
+ENG1630,Female,Information Technology,2026,77.6,93.37,8.19,0,Yes,1,1,Placed,L&T,Graduate Engineer Trainee,7.95,On-Campus,September,Chennai
+ENG1631,Male,Computer Science & Engineering,2026,71.8,75.61,7.74,0,No,5,0,Placed,PhonePe,Software Engineer,5.58,On-Campus,January,Kolkata
+ENG1632,Male,Computer Science & Engineering,2026,88.15,66.91,8.27,1,Yes,4,1,Placed,Wipro,Electrical Engineer,5.89,Pool Campus,October,Bengaluru
+ENG1633,Female,Computer Science & Engineering,2026,91.26,95.93,8.22,0,Yes,1,4,Not Placed,,,0.0,,,
+ENG1634,Female,Electrical Engineering,2026,98.98,88.2,8.16,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1635,Male,Electronics & Communication Engineering,2026,69.04,81.25,7.02,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1636,Male,Civil Engineering,2026,75.99,68.22,7.56,0,No,1,2,Placed,Infosys,QA Engineer,7.38,Off-Campus,March,Ahmedabad
+ENG1637,Female,Electronics & Communication Engineering,2026,80.06,86.67,7.76,1,No,1,1,Not Placed,,,0.0,,,
+ENG1638,Male,Computer Science & Engineering,2026,77.43,82.0,7.02,0,No,0,3,Placed,Tata Power,Graduate Engineer Trainee,5.35,Pool Campus,October,Coimbatore
+ENG1639,Male,Information Technology,2026,77.62,67.08,6.12,0,Yes,3,3,Not Placed,,,0.0,,,
+ENG1640,Male,Electronics & Communication Engineering,2026,84.9,83.28,7.65,0,No,0,1,Placed,Ashok Leyland,Graduate Engineer Trainee,5.23,On-Campus,October,Delhi NCR
+ENG1641,Female,Computer Science & Engineering,2026,82.12,82.98,7.43,1,Yes,0,2,Placed,Cognizant,Graduate Engineer Trainee,10.68,On-Campus,September,Mumbai
+ENG1642,Male,Computer Science & Engineering,2026,68.1,67.73,6.88,0,Yes,2,0,Placed,Shapoorji Pallonji,Graduate Engineer Trainee,8.04,Off-Campus,December,Hyderabad
+ENG1643,Female,Information Technology,2026,89.1,69.51,7.13,1,No,1,1,Not Placed,,,0.0,,,
+ENG1644,Male,Information Technology,2026,83.67,89.48,6.5,0,Yes,1,1,Placed,Ashok Leyland,Business Analyst,11.6,Off-Campus,March,Noida
+ENG1645,Male,Information Technology,2026,76.79,65.15,6.6,0,No,1,1,Placed,BASF,Data Analyst,10.41,Off-Campus,January,Chennai
+ENG1646,Male,Information Technology,2026,86.13,90.91,6.04,0,Yes,0,1,Placed,Tata Motors,QA Engineer,12.36,Off-Campus,January,Chennai
+ENG1647,Male,Electrical Engineering,2026,75.82,73.76,7.37,1,Yes,3,0,Placed,NBCC,Data Engineer,7.12,On-Campus,January,Ahmedabad
+ENG1648,Female,Computer Science & Engineering,2026,76.2,72.11,8.15,0,No,1,2,Placed,L&T,Graduate Engineer Trainee,7.76,Off-Campus,September,Ahmedabad
+ENG1649,Male,Chemical Engineering,2026,99.34,69.16,6.79,0,Yes,4,2,Placed,Tata Projects,Data Engineer,5.31,Off-Campus,November,Ahmedabad
+ENG1650,Male,Civil Engineering,2026,87.45,80.85,8.34,0,No,4,1,Placed,Capgemini,Data Analyst,7.32,Off-Campus,February,Bengaluru
+ENG1651,Female,Chemical Engineering,2026,77.3,90.76,6.24,0,Yes,1,1,Placed,Tata Power,Software Engineer,6.69,On-Campus,March,Bengaluru
+ENG1652,Male,Computer Science & Engineering,2026,72.27,64.3,6.05,2,Yes,1,6,Not Placed,,,0.0,,,
+ENG1653,Female,Electronics & Communication Engineering,2026,82.86,66.98,7.2,0,Yes,5,2,Placed,DLF,Graduate Engineer Trainee,10.79,On-Campus,December,Mumbai
+ENG1654,Male,Electronics & Communication Engineering,2026,78.98,79.29,8.56,0,Yes,3,1,Not Placed,,,0.0,,,
+ENG1655,Male,Mechanical Engineering,2026,76.04,70.79,7.65,0,No,0,2,Placed,Bosch,Software Engineer,4.22,On-Campus,March,Ahmedabad
+ENG1656,Male,Chemical Engineering,2026,71.5,69.11,7.68,0,No,4,2,Placed,Accenture,Graduate Engineer Trainee,12.41,Pool Campus,January,Chennai
+ENG1657,Male,Information Technology,2026,80.84,81.85,6.63,0,Yes,4,3,Not Placed,,,0.0,,,
+ENG1658,Female,Civil Engineering,2026,87.29,78.31,6.44,2,No,1,0,Not Placed,,,0.0,,,
+ENG1659,Female,Electrical Engineering,2026,74.29,65.55,7.24,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1660,Female,Electronics & Communication Engineering,2026,77.41,93.84,8.21,0,No,3,1,Not Placed,,,0.0,,,
+ENG1661,Female,Civil Engineering,2026,76.17,93.12,7.59,1,No,4,0,Not Placed,,,0.0,,,
+ENG1662,Female,Electrical Engineering,2026,78.33,84.79,8.45,0,Yes,0,1,Placed,Capgemini,Graduate Engineer Trainee,10.26,Off-Campus,October,Ahmedabad
+ENG1663,Male,Electronics & Communication Engineering,2026,71.3,94.23,8.41,0,Yes,2,1,Placed,Schneider Electric,Software Engineer,26.15,Off-Campus,September,Ahmedabad
+ENG1664,Female,Architecture,2026,95.42,85.91,7.83,2,No,1,2,Placed,Accenture,Business Analyst,8.0,On-Campus,January,Hyderabad
+ENG1665,Male,Electronics & Communication Engineering,2026,82.18,88.76,6.7,0,No,5,0,Not Placed,,,0.0,,,
+ENG1666,Female,Electronics & Communication Engineering,2026,84.23,77.07,8.52,1,Yes,1,1,Not Placed,,,0.0,,,
+ENG1667,Male,Computer Science & Engineering,2026,83.2,89.66,7.64,0,No,2,1,Placed,Cognizant,Graduate Engineer Trainee,10.11,On-Campus,January,Hyderabad
+ENG1668,Male,Civil Engineering,2026,78.21,80.49,8.62,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1669,Male,Information Technology,2026,90.45,84.61,7.43,2,No,2,2,Placed,Havells,QA Engineer,6.83,Off-Campus,October,Delhi NCR
+ENG1670,Female,Computer Science & Engineering,2026,85.24,76.21,6.96,0,Yes,0,0,Placed,Siemens,Civil Engineer,23.02,On-Campus,September,Hyderabad
+ENG1671,Male,Information Technology,2026,71.17,64.11,7.02,0,Yes,0,1,Not Placed,,,0.0,,,
+ENG1672,Female,Computer Science & Engineering,2026,99.75,87.26,7.24,1,Yes,3,3,Placed,Accenture,Architect,5.76,On-Campus,October,Pune
+ENG1673,Female,Computer Science & Engineering,2026,82.17,66.74,5.9,0,No,4,1,Not Placed,,,0.0,,,
+ENG1674,Female,Information Technology,2026,78.72,85.22,6.32,0,No,5,1,Placed,Tata Projects,QA Engineer,12.96,On-Campus,January,Hyderabad
+ENG1675,Female,Electronics & Communication Engineering,2026,73.25,86.27,7.3,1,Yes,3,1,Placed,Texas Instruments,Mechanical Engineer,10.79,On-Campus,December,Coimbatore
+ENG1676,Male,Mechanical Engineering,2026,68.21,85.29,6.88,0,No,4,2,Placed,L&T,Software Engineer,10.0,Off-Campus,September,Pune
+ENG1677,Female,Computer Science & Engineering,2026,82.56,79.52,6.25,0,Yes,0,2,Placed,DLF,DevOps Engineer,6.06,Pool Campus,December,Pune
+ENG1678,Female,Civil Engineering,2026,78.41,82.58,5.5,3,Yes,0,4,Not Placed,,,0.0,,,
+ENG1679,Female,Chemical Engineering,2026,91.24,90.84,7.47,1,Yes,8,0,Placed,Indian Oil,Graduate Engineer Trainee,14.66,Off-Campus,October,Pune
+ENG1680,Male,Electronics & Communication Engineering,2026,68.79,81.04,7.42,0,Yes,2,1,Placed,Tiger Analytics,Graduate Engineer Trainee,8.81,Off-Campus,December,Bengaluru
+ENG1681,Male,Computer Science & Engineering,2026,81.53,82.64,7.18,2,No,0,1,Placed,Shapoorji Pallonji,Graduate Engineer Trainee,7.17,On-Campus,January,Hyderabad
+ENG1682,Male,Electronics & Communication Engineering,2026,85.62,76.35,6.77,0,Yes,1,5,Not Placed,,,0.0,,,
+ENG1683,Male,Computer Science & Engineering,2026,73.44,76.79,7.17,1,Yes,1,2,Not Placed,,,0.0,,,
+ENG1684,Female,Information Technology,2026,82.24,73.21,8.14,0,No,1,2,Not Placed,,,0.0,,,
+ENG1685,Female,Electronics & Communication Engineering,2026,81.94,82.84,8.12,2,Yes,2,2,Not Placed,,,0.0,,,
+ENG1686,Male,Computer Science & Engineering,2026,93.92,84.79,6.68,0,No,2,1,Not Placed,,,0.0,,,
+ENG1687,Male,Computer Science & Engineering,2026,71.29,84.49,6.04,0,Yes,2,4,Placed,Infosys,Architect,13.68,Off-Campus,November,Chennai
+ENG1688,Female,Information Technology,2026,79.29,73.56,6.48,0,No,3,1,Not Placed,,,0.0,,,
+ENG1689,Female,Information Technology,2026,69.49,77.57,7.49,0,Yes,2,5,Placed,Cognizant,Software Engineer,12.05,On-Campus,December,Kolkata
+ENG1690,Female,Electrical Engineering,2026,95.08,78.32,8.06,0,Yes,0,0,Placed,Havells,Mechanical Engineer,6.44,On-Campus,October,Ahmedabad
+ENG1691,Male,Electrical Engineering,2026,73.11,92.36,5.52,1,No,3,2,Not Placed,,,0.0,,,
+ENG1692,Female,Information Technology,2026,70.39,87.51,7.72,0,Yes,4,4,Placed,Bosch,Data Engineer,9.8,Off-Campus,October,Ahmedabad
+ENG1693,Male,Information Technology,2026,85.48,85.62,7.16,0,Yes,2,0,Placed,Accenture,Graduate Engineer Trainee,10.02,Off-Campus,November,Ahmedabad
+ENG1694,Male,Electronics & Communication Engineering,2026,84.55,72.08,7.86,0,No,2,4,Placed,L&T,DevOps Engineer,8.59,On-Campus,August,Ahmedabad
+ENG1695,Male,Electronics & Communication Engineering,2026,81.21,84.87,7.58,0,Yes,4,0,Placed,NBCC,Data Engineer,4.94,On-Campus,November,Bengaluru
+ENG1696,Male,Chemical Engineering,2026,95.2,95.59,6.67,0,Yes,3,0,Placed,Capgemini,QA Engineer,4.72,On-Campus,October,Chennai
+ENG1697,Male,Chemical Engineering,2026,89.64,96.83,7.79,1,No,2,0,Not Placed,,,0.0,,,
+ENG1698,Male,Civil Engineering,2026,84.44,69.88,7.82,0,Yes,3,3,Placed,Bosch,DevOps Engineer,21.42,On-Campus,March,Kolkata
+ENG1699,Male,Electrical Engineering,2026,76.98,75.69,7.49,1,Yes,4,2,Not Placed,,,0.0,,,
+ENG1700,Male,Computer Science & Engineering,2026,78.22,74.16,7.0,1,No,2,5,Placed,DLF,Graduate Engineer Trainee,5.88,Off-Campus,January,Noida
+ENG1701,Female,Electrical Engineering,2026,84.72,70.12,8.61,0,No,1,5,Not Placed,,,0.0,,,
+ENG1702,Female,Mechanical Engineering,2026,83.58,72.6,6.89,0,Yes,4,2,Placed,Accenture,Data Engineer,6.28,Off-Campus,January,Noida
+ENG1703,Female,Computer Science & Engineering,2026,75.87,74.44,7.18,1,Yes,3,1,Not Placed,,,0.0,,,
+ENG1704,Male,Electrical Engineering,2026,77.84,69.28,7.19,1,No,3,1,Not Placed,,,0.0,,,
+ENG1705,Female,Civil Engineering,2026,79.51,96.85,8.52,1,Yes,2,6,Not Placed,,,0.0,,,
+ENG1706,Male,Computer Science & Engineering,2026,85.26,67.62,6.76,1,Yes,3,3,Placed,Fractal,Data Analyst,6.44,On-Campus,February,Bengaluru
+ENG1707,Male,Computer Science & Engineering,2026,69.2,90.57,6.19,1,Yes,1,1,Placed,PhonePe,Graduate Engineer Trainee,5.47,Off-Campus,October,Ahmedabad
+ENG1708,Male,Information Technology,2026,81.45,79.66,8.44,1,Yes,2,2,Placed,Tata Power,Graduate Engineer Trainee,9.21,On-Campus,January,Chennai
+ENG1709,Male,Chemical Engineering,2026,86.33,67.52,6.47,0,No,0,0,Placed,Infosys,Civil Engineer,7.23,On-Campus,February,Delhi NCR
+ENG1710,Male,Electronics & Communication Engineering,2026,85.69,78.77,7.12,0,No,1,4,Not Placed,,,0.0,,,
+ENG1711,Male,Computer Science & Engineering,2026,69.49,74.61,8.38,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1712,Male,Computer Science & Engineering,2026,86.35,69.77,6.78,0,Yes,2,5,Placed,Fractal,Data Analyst,8.37,On-Campus,August,Coimbatore
+ENG1713,Male,Electronics & Communication Engineering,2026,75.95,78.98,7.31,0,No,1,0,Placed,Accenture,QA Engineer,5.51,On-Campus,December,Chennai
+ENG1714,Male,Computer Science & Engineering,2026,77.32,91.75,8.43,0,No,6,2,Placed,Capgemini,QA Engineer,11.85,On-Campus,January,Chennai
+ENG1715,Female,Electronics & Communication Engineering,2026,73.12,88.76,7.92,0,Yes,0,0,Placed,Google,DevOps Engineer,11.09,Pool Campus,December,Kolkata
+ENG1716,Male,Electronics & Communication Engineering,2026,84.92,69.81,7.04,0,No,4,2,Placed,TCS,Electrical Engineer,23.02,On-Campus,October,Chennai
+ENG1717,Female,Electronics & Communication Engineering,2026,82.33,69.72,7.73,0,No,1,0,Placed,Infosys,DevOps Engineer,7.09,On-Campus,November,Bengaluru
+ENG1718,Male,Computer Science & Engineering,2026,60.94,81.76,7.89,0,No,1,0,Placed,Capgemini,Software Engineer,4.68,On-Campus,October,Delhi NCR
+ENG1719,Male,Electrical Engineering,2026,78.38,82.34,6.67,0,Yes,0,0,Placed,L&T,Electrical Engineer,5.33,Off-Campus,March,Bengaluru
+ENG1720,Female,Architecture,2026,82.81,81.75,9.12,2,No,2,2,Placed,L&T,Architect,9.8,On-Campus,November,Pune
+ENG1721,Male,Information Technology,2026,94.85,81.87,7.81,0,Yes,0,0,Placed,Tata Power,QA Engineer,13.88,On-Campus,December,Noida
+ENG1722,Male,Electrical Engineering,2026,92.83,78.63,7.36,1,Yes,1,1,Placed,NBCC,Mechanical Engineer,5.5,On-Campus,January,Hyderabad
+ENG1723,Male,Chemical Engineering,2026,67.2,74.48,7.2,0,No,1,0,Not Placed,,,0.0,,,
+ENG1724,Male,Electrical Engineering,2026,98.43,84.1,7.71,0,Yes,5,2,Placed,Wipro,Graduate Engineer Trainee,6.66,On-Campus,March,Delhi NCR
+ENG1725,Male,Computer Science & Engineering,2026,82.33,81.94,7.63,0,No,5,6,Placed,Tata Motors,QA Engineer,9.99,On-Campus,January,Delhi NCR
+ENG1726,Female,Information Technology,2026,87.6,79.09,8.61,0,No,5,3,Not Placed,,,0.0,,,
+ENG1727,Male,Electrical Engineering,2026,88.24,77.48,6.45,1,No,0,1,Not Placed,,,0.0,,,
+ENG1728,Male,Civil Engineering,2026,76.06,92.55,6.6,0,No,4,0,Not Placed,,,0.0,,,
+ENG1729,Male,Electronics & Communication Engineering,2026,86.12,78.02,7.28,1,Yes,3,2,Not Placed,,,0.0,,,
+ENG1730,Female,Computer Science & Engineering,2026,76.48,86.62,7.39,2,Yes,2,0,Not Placed,,,0.0,,,
+ENG1731,Male,Computer Science & Engineering,2026,83.75,84.7,5.48,2,No,4,1,Placed,Shapoorji Pallonji,Architect,7.38,Off-Campus,September,Kolkata
+ENG1732,Female,Computer Science & Engineering,2026,74.05,97.61,8.79,1,No,1,2,Placed,Google,Business Analyst,15.27,On-Campus,September,Delhi NCR
+ENG1733,Female,Civil Engineering,2026,83.58,78.99,5.53,0,Yes,1,1,Placed,Adobe,Graduate Engineer Trainee,11.53,On-Campus,March,Kolkata
+ENG1734,Female,Electrical Engineering,2026,89.21,78.17,7.09,0,Yes,2,4,Placed,Ashok Leyland,Software Engineer,7.75,On-Campus,October,Coimbatore
+ENG1735,Male,Mechanical Engineering,2026,88.46,93.55,8.34,1,No,1,3,Not Placed,,,0.0,,,
+ENG1736,Male,Computer Science & Engineering,2026,87.09,98.68,7.97,1,Yes,5,2,Not Placed,,,0.0,,,
+ENG1737,Male,Electronics & Communication Engineering,2026,95.35,75.84,8.14,0,Yes,4,1,Placed,Cognizant,Graduate Engineer Trainee,31.67,Off-Campus,September,Bengaluru
+ENG1738,Male,Electronics & Communication Engineering,2026,79.44,79.67,7.46,0,Yes,5,0,Placed,Microsoft,Business Analyst,10.59,Off-Campus,February,Hyderabad
+ENG1739,Female,Chemical Engineering,2026,80.64,83.24,7.88,1,No,2,1,Not Placed,,,0.0,,,
+ENG1740,Female,Electronics & Communication Engineering,2026,72.1,77.15,6.23,0,No,1,2,Placed,Infosys,QA Engineer,6.68,Pool Campus,February,Bengaluru
+ENG1741,Male,Computer Science & Engineering,2026,89.2,83.11,6.74,0,Yes,0,1,Placed,EXL,Data Analyst,7.82,On-Campus,January,Noida
+ENG1742,Male,Information Technology,2026,73.4,76.89,8.61,1,No,6,0,Placed,TCS,Graduate Engineer Trainee,5.58,On-Campus,November,Ahmedabad
+ENG1743,Male,Electrical Engineering,2026,84.38,90.65,7.37,0,No,5,4,Placed,DLF,Graduate Engineer Trainee,4.5,On-Campus,November,Hyderabad
+ENG1744,Male,Electronics & Communication Engineering,2026,78.44,74.85,9.05,0,No,5,2,Not Placed,,,0.0,,,
+ENG1745,Male,Electronics & Communication Engineering,2026,84.37,78.01,8.4,1,Yes,3,0,Not Placed,,,0.0,,,
+ENG1746,Female,Electronics & Communication Engineering,2026,78.81,78.69,8.58,0,Yes,1,5,Not Placed,,,0.0,,,
+ENG1747,Male,Civil Engineering,2026,82.03,82.53,7.83,0,No,2,0,Placed,Infosys,Data Engineer,5.8,On-Campus,September,Kolkata
+ENG1748,Male,Computer Science & Engineering,2026,79.72,96.1,6.72,0,No,4,2,Placed,Siemens,Data Engineer,11.69,On-Campus,October,Pune
+ENG1749,Male,Electrical Engineering,2026,79.17,90.02,6.09,0,Yes,0,1,Not Placed,,,0.0,,,
+ENG1750,Female,Electronics & Communication Engineering,2026,88.84,78.86,5.89,0,Yes,1,0,Placed,Tata Projects,Architect,12.0,Off-Campus,January,Delhi NCR
+ENG1751,Female,Information Technology,2026,93.03,87.81,7.65,0,Yes,6,3,Placed,Fractal,Data Analyst,5.04,On-Campus,October,Pune
+ENG1752,Male,Computer Science & Engineering,2026,70.36,75.99,6.86,1,No,1,2,Not Placed,,,0.0,,,
+ENG1753,Male,Architecture,2026,82.2,73.54,5.7,0,No,0,0,Placed,EXL,Graduate Engineer Trainee,3.96,Off-Campus,September,Delhi NCR
+ENG1754,Male,Information Technology,2026,78.85,79.05,6.83,0,Yes,0,1,Placed,EXL,Data Analyst,31.64,On-Campus,August,Kolkata
+ENG1755,Male,Computer Science & Engineering,2026,82.66,80.42,7.77,0,No,2,3,Placed,EXL,Data Analyst,4.62,Pool Campus,November,Bengaluru
+ENG1756,Male,Information Technology,2026,92.76,69.75,8.17,0,No,1,2,Placed,NBCC,Graduate Engineer Trainee,10.49,On-Campus,March,Chennai
+ENG1757,Male,Computer Science & Engineering,2026,70.62,80.35,5.59,0,Yes,1,0,Placed,Capgemini,Software Engineer,8.07,On-Campus,August,Bengaluru
+ENG1758,Male,Computer Science & Engineering,2026,95.35,83.72,7.29,0,No,0,1,Placed,Accenture,Data Engineer,6.94,On-Campus,September,Ahmedabad
+ENG1759,Male,Architecture,2026,75.45,99.43,6.71,0,No,0,0,Placed,Tata Power,Graduate Engineer Trainee,6.88,Pool Campus,August,Chennai
+ENG1760,Male,Electronics & Communication Engineering,2026,83.03,71.87,7.93,0,No,2,0,Not Placed,,,0.0,,,
+ENG1761,Male,Computer Science & Engineering,2026,74.95,83.22,9.13,0,Yes,3,3,Placed,Shapoorji Pallonji,Electrical Engineer,8.06,On-Campus,September,Ahmedabad
+ENG1762,Female,Electronics & Communication Engineering,2026,78.28,88.06,6.96,0,Yes,3,2,Not Placed,,,0.0,,,
+ENG1763,Female,Computer Science & Engineering,2026,90.1,80.18,7.11,1,Yes,2,2,Placed,Tiger Analytics,Software Engineer,9.93,Pool Campus,March,Ahmedabad
+ENG1764,Male,Electronics & Communication Engineering,2026,81.22,74.82,7.47,2,Yes,8,1,Placed,Capgemini,Data Analyst,7.16,On-Campus,January,Hyderabad
+ENG1765,Male,Mechanical Engineering,2026,92.07,75.73,7.78,4,Yes,3,1,Placed,Tata Motors,DevOps Engineer,23.52,On-Campus,November,Ahmedabad
+ENG1766,Male,Computer Science & Engineering,2026,77.13,76.85,7.21,0,No,1,0,Not Placed,,,0.0,,,
+ENG1767,Female,Information Technology,2026,67.48,89.29,7.37,0,Yes,1,2,Placed,Siemens,Data Analyst,5.53,On-Campus,November,Noida
+ENG1768,Male,Chemical Engineering,2026,84.28,72.97,7.59,1,Yes,2,1,Not Placed,,,0.0,,,
+ENG1769,Female,Mechanical Engineering,2026,78.39,80.27,6.23,1,No,4,3,Not Placed,,,0.0,,,
+ENG1770,Male,Computer Science & Engineering,2026,89.0,83.33,8.6,1,No,3,1,Not Placed,,,0.0,,,
+ENG1771,Female,Electronics & Communication Engineering,2026,75.61,88.83,6.91,0,No,0,3,Not Placed,,,0.0,,,
+ENG1772,Male,Electrical Engineering,2026,92.27,94.6,8.56,0,Yes,4,0,Placed,Infosys,Data Analyst,11.73,On-Campus,January,Delhi NCR
+ENG1773,Female,Computer Science & Engineering,2026,81.96,83.56,8.94,0,No,1,2,Not Placed,,,0.0,,,
+ENG1774,Female,Information Technology,2026,85.94,81.48,6.92,0,No,0,0,Not Placed,,,0.0,,,
+ENG1775,Female,Electronics & Communication Engineering,2026,82.53,86.11,7.17,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1776,Female,Mechanical Engineering,2026,66.11,83.51,8.26,1,Yes,2,1,Placed,EXL,Electrical Engineer,6.54,On-Campus,September,Coimbatore
+ENG1777,Male,Electronics & Communication Engineering,2026,89.97,78.77,6.83,0,Yes,1,6,Not Placed,,,0.0,,,
+ENG1778,Male,Computer Science & Engineering,2026,76.36,94.13,7.49,0,Yes,0,1,Placed,ABB,Software Engineer,5.7,Off-Campus,December,Coimbatore
+ENG1779,Male,Information Technology,2026,94.91,86.8,7.06,0,No,0,1,Not Placed,,,0.0,,,
+ENG1780,Female,Mechanical Engineering,2026,81.99,80.75,7.67,0,Yes,2,0,Not Placed,,,0.0,,,
+ENG1781,Female,Architecture,2026,74.87,73.72,7.39,0,No,1,2,Not Placed,,,0.0,,,
+ENG1782,Male,Electronics & Communication Engineering,2026,82.88,71.94,7.9,1,Yes,0,2,Not Placed,,,0.0,,,
+ENG1783,Male,Mechanical Engineering,2026,97.85,87.17,6.5,1,Yes,4,2,Not Placed,,,0.0,,,
+ENG1784,Male,Computer Science & Engineering,2026,78.5,79.9,7.25,0,No,3,1,Not Placed,,,0.0,,,
+ENG1785,Female,Mechanical Engineering,2026,87.6,72.89,7.14,1,Yes,1,0,Not Placed,,,0.0,,,
+ENG1786,Male,Civil Engineering,2026,77.52,93.67,5.93,0,Yes,3,1,Placed,TCS,Data Analyst,4.61,Pool Campus,October,Hyderabad
+ENG1787,Female,Civil Engineering,2026,71.46,78.06,6.96,0,Yes,1,3,Placed,TCS,Software Engineer,13.3,Off-Campus,February,Bengaluru
+ENG1788,Male,Electronics & Communication Engineering,2026,89.78,89.07,8.64,0,No,3,0,Placed,EXL,Graduate Engineer Trainee,9.74,Off-Campus,January,Ahmedabad
+ENG1789,Male,Computer Science & Engineering,2026,82.89,84.78,7.52,1,Yes,3,2,Placed,Capgemini,QA Engineer,9.98,On-Campus,August,Pune
+ENG1790,Female,Computer Science & Engineering,2026,81.57,86.76,7.67,0,Yes,0,2,Placed,Cognizant,Business Analyst,6.73,On-Campus,March,Bengaluru
+ENG1791,Female,Computer Science & Engineering,2026,98.99,97.89,7.0,2,No,4,0,Not Placed,,,0.0,,,
+ENG1792,Male,Chemical Engineering,2026,80.62,88.47,6.25,0,Yes,4,2,Placed,Amazon,Software Engineer,6.06,On-Campus,December,Pune
+ENG1793,Male,Mechanical Engineering,2026,94.63,89.73,7.77,0,Yes,3,1,Not Placed,,,0.0,,,
+ENG1794,Female,Electronics & Communication Engineering,2026,73.08,97.25,7.91,0,Yes,0,0,Placed,Bosch,Data Analyst,8.7,Off-Campus,October,Chennai
+ENG1795,Male,Mechanical Engineering,2026,82.09,79.49,7.05,0,No,4,3,Placed,Siemens,Electrical Engineer,4.94,On-Campus,December,Ahmedabad
+ENG1796,Female,Electrical Engineering,2026,78.13,82.63,8.04,0,Yes,2,3,Placed,Capgemini,Data Analyst,7.88,On-Campus,February,Kolkata
+ENG1797,Female,Chemical Engineering,2026,69.24,77.87,6.75,0,Yes,3,2,Placed,Infosys,QA Engineer,5.76,Off-Campus,November,Coimbatore
+ENG1798,Male,Civil Engineering,2026,87.15,86.44,7.67,1,No,1,4,Placed,L&T,Graduate Engineer Trainee,11.43,On-Campus,October,Kolkata
+ENG1799,Male,Electronics & Communication Engineering,2026,86.8,86.89,7.01,0,Yes,3,1,Placed,Havells,Mechanical Engineer,8.04,On-Campus,September,Hyderabad
+ENG1800,Male,Computer Science & Engineering,2026,89.37,85.16,7.85,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1801,Female,Information Technology,2026,81.34,84.62,6.74,1,No,0,1,Not Placed,,,0.0,,,
+ENG1802,Male,Mechanical Engineering,2026,77.62,80.11,7.35,1,No,0,0,Placed,Infosys,Graduate Engineer Trainee,10.14,Pool Campus,September,Noida
+ENG1803,Male,Electronics & Communication Engineering,2026,75.12,75.98,7.5,1,No,2,1,Not Placed,,,0.0,,,
+ENG1804,Male,Electronics & Communication Engineering,2026,71.52,85.08,7.39,3,No,1,3,Placed,PhonePe,Data Analyst,6.92,Off-Campus,March,Kolkata
+ENG1805,Male,Computer Science & Engineering,2026,71.07,98.64,6.88,1,Yes,0,4,Placed,TCS,QA Engineer,14.66,On-Campus,December,Pune
+ENG1806,Male,Information Technology,2026,93.55,82.19,5.58,1,Yes,0,1,Placed,Tata Projects,Mechanical Engineer,8.15,On-Campus,November,Hyderabad
+ENG1807,Female,Architecture,2026,83.34,89.39,8.64,0,No,3,1,Not Placed,,,0.0,,,
+ENG1808,Male,Computer Science & Engineering,2026,70.19,73.63,5.91,0,No,1,0,Placed,Tata Power,Civil Engineer,4.82,On-Campus,December,Ahmedabad
+ENG1809,Female,Electrical Engineering,2026,84.09,63.96,7.53,0,No,0,3,Placed,Cognizant,Data Analyst,21.63,Off-Campus,January,Bengaluru
+ENG1810,Male,Computer Science & Engineering,2026,73.21,78.93,7.34,1,No,0,1,Not Placed,,,0.0,,,
+ENG1811,Female,Information Technology,2026,87.84,67.53,7.97,0,Yes,0,3,Placed,TCS,QA Engineer,7.45,Off-Campus,December,Hyderabad
+ENG1812,Female,Information Technology,2026,76.43,88.32,7.41,0,No,2,1,Placed,Tiger Analytics,Civil Engineer,6.66,On-Campus,February,Noida
+ENG1813,Female,Electronics & Communication Engineering,2026,74.71,68.47,7.48,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1814,Female,Computer Science & Engineering,2026,79.59,72.54,7.63,0,Yes,3,3,Not Placed,,,0.0,,,
+ENG1815,Female,Computer Science & Engineering,2026,84.69,97.87,6.42,1,No,0,1,Not Placed,,,0.0,,,
+ENG1816,Male,Computer Science & Engineering,2026,82.92,72.7,6.75,0,No,3,2,Not Placed,,,0.0,,,
+ENG1817,Male,Electronics & Communication Engineering,2026,67.4,76.1,9.41,1,Yes,2,1,Placed,Bosch,Software Engineer,9.61,On-Campus,August,Kolkata
+ENG1818,Male,Computer Science & Engineering,2026,72.1,81.87,6.44,0,No,4,4,Not Placed,,,0.0,,,
+ENG1819,Male,Electronics & Communication Engineering,2026,78.28,82.89,5.38,0,Yes,0,1,Placed,Ashok Leyland,Software Engineer,8.12,On-Campus,August,Mumbai
+ENG1820,Male,Electronics & Communication Engineering,2026,79.96,97.17,7.49,2,Yes,1,1,Placed,Reliance Industries,Graduate Engineer Trainee,8.71,Off-Campus,January,Coimbatore
+ENG1821,Female,Information Technology,2026,92.63,88.72,7.79,1,No,2,2,Placed,L&T,Data Engineer,5.91,On-Campus,November,Bengaluru
+ENG1822,Female,Chemical Engineering,2026,88.01,83.0,6.88,0,Yes,1,1,Placed,Wipro,Data Analyst,8.43,On-Campus,November,Pune
+ENG1823,Female,Computer Science & Engineering,2026,70.8,83.56,7.78,1,No,2,1,Placed,Bosch,QA Engineer,15.32,Pool Campus,January,Noida
+ENG1824,Male,Computer Science & Engineering,2026,97.1,84.08,8.05,0,Yes,1,2,Placed,DLF,Data Analyst,6.56,Off-Campus,August,Hyderabad
+ENG1825,Female,Civil Engineering,2026,83.89,76.86,8.92,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1826,Male,Chemical Engineering,2026,83.39,80.57,5.8,0,Yes,0,0,Placed,Adobe,Business Analyst,6.26,On-Campus,February,Delhi NCR
+ENG1827,Male,Electrical Engineering,2026,74.7,70.69,7.85,0,No,3,0,Placed,Tiger Analytics,Graduate Engineer Trainee,15.76,On-Campus,August,Pune
+ENG1828,Male,Chemical Engineering,2026,86.86,78.05,5.02,0,No,3,3,Placed,Wipro,Graduate Engineer Trainee,10.99,Off-Campus,September,Pune
+ENG1829,Male,Architecture,2026,82.9,60.71,7.74,2,Yes,2,4,Not Placed,,,0.0,,,
+ENG1830,Male,Architecture,2026,95.94,84.92,7.65,0,No,4,1,Placed,TCS,Mechanical Engineer,3.57,On-Campus,September,Kolkata
+ENG1831,Male,Electrical Engineering,2026,75.67,69.43,7.58,1,No,1,1,Placed,Shapoorji Pallonji,Data Engineer,25.5,Off-Campus,March,Noida
+ENG1832,Male,Electrical Engineering,2026,90.25,88.9,7.43,0,No,5,4,Not Placed,,,0.0,,,
+ENG1833,Female,Civil Engineering,2026,73.92,79.99,7.33,0,No,2,0,Placed,Capgemini,Graduate Engineer Trainee,12.41,On-Campus,January,Kolkata
+ENG1834,Male,Computer Science & Engineering,2026,89.3,62.11,6.52,0,Yes,3,2,Placed,Accenture,Business Analyst,7.68,On-Campus,November,Ahmedabad
+ENG1835,Male,Electronics & Communication Engineering,2026,78.06,90.46,7.81,1,Yes,3,0,Not Placed,,,0.0,,,
+ENG1836,Male,Electronics & Communication Engineering,2026,78.69,76.23,7.53,2,No,5,4,Placed,Siemens,Mechanical Engineer,6.66,Off-Campus,February,Coimbatore
+ENG1837,Female,Chemical Engineering,2026,90.16,70.8,8.17,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1838,Male,Electrical Engineering,2026,81.14,96.61,8.0,3,No,2,0,Placed,PhonePe,Architect,8.95,On-Campus,February,Bengaluru
+ENG1839,Male,Computer Science & Engineering,2026,86.62,71.34,7.56,0,Yes,2,0,Not Placed,,,0.0,,,
+ENG1840,Male,Electrical Engineering,2026,70.58,67.52,7.51,0,No,2,2,Placed,Schneider Electric,DevOps Engineer,3.54,Pool Campus,November,Hyderabad
+ENG1841,Male,Computer Science & Engineering,2026,75.45,86.09,6.78,0,No,0,1,Placed,Schneider Electric,Software Engineer,11.14,On-Campus,February,Hyderabad
+ENG1842,Male,Architecture,2026,85.91,82.6,7.04,0,Yes,4,1,Not Placed,,,0.0,,,
+ENG1843,Male,Civil Engineering,2026,75.45,93.23,8.44,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1844,Male,Computer Science & Engineering,2026,90.35,80.67,9.12,1,No,0,0,Placed,Wipro,Graduate Engineer Trainee,11.68,On-Campus,February,Pune
+ENG1845,Male,Electronics & Communication Engineering,2026,71.35,80.51,8.34,1,Yes,1,0,Placed,TCS,QA Engineer,9.8,On-Campus,November,Mumbai
+ENG1846,Male,Information Technology,2026,80.31,83.78,6.81,0,Yes,1,2,Placed,TCS,Architect,22.08,Pool Campus,December,Kolkata
+ENG1847,Male,Computer Science & Engineering,2026,88.63,66.65,8.37,1,No,4,0,Placed,BASF,Graduate Engineer Trainee,12.56,Off-Campus,September,Coimbatore
+ENG1848,Male,Electrical Engineering,2026,77.89,90.3,5.84,1,No,2,2,Placed,Accenture,QA Engineer,8.84,On-Campus,September,Kolkata
+ENG1849,Female,Electronics & Communication Engineering,2026,73.15,93.84,5.68,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1850,Male,Electrical Engineering,2026,85.98,62.48,7.78,0,No,0,1,Not Placed,,,0.0,,,
+ENG1851,Female,Computer Science & Engineering,2026,93.57,69.5,6.33,1,No,5,1,Not Placed,,,0.0,,,
+ENG1852,Male,Computer Science & Engineering,2026,71.19,81.23,6.8,0,No,2,6,Placed,Deloitte,Data Analyst,8.08,On-Campus,October,Hyderabad
+ENG1853,Female,Electronics & Communication Engineering,2026,87.13,93.94,8.62,0,No,1,3,Not Placed,,,0.0,,,
+ENG1854,Female,Computer Science & Engineering,2026,73.8,79.18,8.06,0,Yes,3,3,Placed,Capgemini,Data Engineer,7.14,Off-Campus,November,Coimbatore
+ENG1855,Female,Electronics & Communication Engineering,2026,82.2,82.11,7.44,0,No,4,2,Placed,L&T,Civil Engineer,21.84,On-Campus,March,Chennai
+ENG1856,Female,Electronics & Communication Engineering,2026,75.82,81.39,7.61,0,Yes,4,2,Placed,PhonePe,Data Analyst,11.87,On-Campus,February,Bengaluru
+ENG1857,Male,Architecture,2026,97.99,71.97,7.88,0,Yes,1,6,Not Placed,,,0.0,,,
+ENG1858,Male,Chemical Engineering,2026,74.96,94.23,6.48,0,Yes,1,2,Not Placed,,,0.0,,,
+ENG1859,Male,Computer Science & Engineering,2026,87.6,92.52,7.39,0,Yes,1,2,Placed,Capgemini,Graduate Engineer Trainee,9.8,On-Campus,January,Kolkata
+ENG1860,Female,Electronics & Communication Engineering,2026,69.64,94.85,7.74,0,No,0,2,Not Placed,,,0.0,,,
+ENG1861,Female,Civil Engineering,2026,77.92,62.83,6.32,0,No,1,1,Not Placed,,,0.0,,,
+ENG1862,Female,Electrical Engineering,2026,89.57,72.28,6.77,0,Yes,0,1,Placed,BHEL,Software Engineer,9.24,On-Campus,October,Hyderabad
+ENG1863,Male,Mechanical Engineering,2026,95.57,86.53,8.51,1,Yes,2,5,Not Placed,,,0.0,,,
+ENG1864,Male,Electrical Engineering,2026,90.92,87.46,7.81,1,Yes,2,1,Placed,Indian Oil,Graduate Engineer Trainee,8.62,Off-Campus,December,Kolkata
+ENG1865,Female,Civil Engineering,2026,77.81,94.27,7.74,0,Yes,1,0,Placed,Deloitte,Software Engineer,8.1,On-Campus,December,Kolkata
+ENG1866,Male,Civil Engineering,2026,74.76,71.41,8.73,0,No,1,3,Not Placed,,,0.0,,,
+ENG1867,Female,Computer Science & Engineering,2026,81.49,95.43,6.55,0,No,2,2,Placed,EXL,Business Analyst,6.07,On-Campus,January,Coimbatore
+ENG1868,Female,Computer Science & Engineering,2026,99.1,92.96,7.95,0,No,3,2,Placed,TCS,Graduate Engineer Trainee,5.51,Off-Campus,November,Delhi NCR
+ENG1869,Female,Electronics & Communication Engineering,2026,91.02,76.74,6.59,1,No,1,3,Placed,Microsoft,Software Engineer,11.14,On-Campus,November,Kolkata
+ENG1870,Female,Electronics & Communication Engineering,2026,82.46,70.22,7.54,1,No,1,0,Placed,TCS,Data Analyst,10.59,On-Campus,March,Bengaluru
+ENG1871,Male,Chemical Engineering,2026,81.12,93.02,5.9,1,Yes,3,5,Placed,Siemens,Graduate Engineer Trainee,6.8,On-Campus,October,Ahmedabad
+ENG1872,Male,Computer Science & Engineering,2026,77.5,67.02,7.2,1,No,0,4,Placed,Google,Graduate Engineer Trainee,4.65,Pool Campus,November,Coimbatore
+ENG1873,Male,Mechanical Engineering,2026,68.42,72.47,8.13,1,Yes,1,1,Not Placed,,,0.0,,,
+ENG1874,Female,Chemical Engineering,2026,88.01,83.29,6.86,0,No,4,0,Placed,Wipro,Business Analyst,8.04,On-Campus,November,Noida
+ENG1875,Female,Chemical Engineering,2026,89.62,85.11,7.75,1,Yes,5,1,Placed,Siemens,Graduate Engineer Trainee,6.88,Off-Campus,August,Noida
+ENG1876,Male,Information Technology,2026,90.87,75.11,7.48,0,No,1,6,Placed,Siemens,QA Engineer,6.32,On-Campus,February,Kolkata
+ENG1877,Male,Computer Science & Engineering,2026,81.41,81.81,7.57,0,Yes,2,3,Not Placed,,,0.0,,,
+ENG1878,Male,Computer Science & Engineering,2026,80.31,81.92,6.71,0,No,3,0,Not Placed,,,0.0,,,
+ENG1879,Male,Mechanical Engineering,2026,74.69,98.15,8.27,0,Yes,1,4,Not Placed,,,0.0,,,
+ENG1880,Male,Mechanical Engineering,2026,86.28,78.74,7.2,0,Yes,2,0,Not Placed,,,0.0,,,
+ENG1881,Male,Mechanical Engineering,2026,77.06,74.79,6.37,0,No,1,0,Placed,Shapoorji Pallonji,Electrical Engineer,23.97,Off-Campus,November,Coimbatore
+ENG1882,Female,Civil Engineering,2026,68.28,75.84,5.94,0,Yes,2,3,Not Placed,,,0.0,,,
+ENG1883,Male,Electronics & Communication Engineering,2026,84.07,72.32,7.44,1,Yes,1,1,Not Placed,,,0.0,,,
+ENG1884,Male,Mechanical Engineering,2026,82.45,77.7,8.97,0,No,1,0,Not Placed,,,0.0,,,
+ENG1885,Female,Computer Science & Engineering,2026,74.08,87.96,7.96,1,No,2,0,Not Placed,,,0.0,,,
+ENG1886,Female,Computer Science & Engineering,2026,69.61,78.12,8.1,2,No,2,4,Not Placed,,,0.0,,,
+ENG1887,Female,Mechanical Engineering,2026,72.2,96.99,7.39,2,No,2,1,Placed,Capgemini,Software Engineer,9.33,Pool Campus,August,Hyderabad
+ENG1888,Female,Computer Science & Engineering,2026,91.94,76.5,7.36,2,Yes,6,6,Placed,PhonePe,QA Engineer,6.43,On-Campus,January,Bengaluru
+ENG1889,Male,Civil Engineering,2026,81.61,77.99,6.34,0,Yes,0,0,Placed,Wipro,Graduate Engineer Trainee,7.17,On-Campus,January,Kolkata
+ENG1890,Male,Computer Science & Engineering,2026,80.3,77.6,9.04,0,No,1,0,Placed,Bosch,Software Engineer,10.79,Pool Campus,January,Bengaluru
+ENG1891,Male,Electrical Engineering,2026,89.85,69.68,8.13,0,No,2,4,Placed,Microsoft,Electrical Engineer,25.53,Pool Campus,October,Coimbatore
+ENG1892,Male,Civil Engineering,2026,70.01,71.4,6.53,2,No,5,3,Placed,Cognizant,Graduate Engineer Trainee,7.64,Off-Campus,November,Mumbai
+ENG1893,Male,Electronics & Communication Engineering,2026,80.25,81.31,6.13,0,Yes,3,1,Placed,ZS Associates,Data Engineer,9.92,On-Campus,January,Coimbatore
+ENG1894,Male,Architecture,2026,84.8,88.4,7.7,0,No,1,1,Placed,Mahindra & Mahindra,Mechanical Engineer,7.75,On-Campus,September,Bengaluru
+ENG1895,Female,Computer Science & Engineering,2026,65.92,97.14,6.88,0,Yes,0,2,Placed,DLF,QA Engineer,3.8,On-Campus,September,Pune
+ENG1896,Male,Mechanical Engineering,2026,83.39,79.81,7.88,0,Yes,1,1,Placed,TCS,Graduate Engineer Trainee,6.86,On-Campus,December,Hyderabad
+ENG1897,Male,Information Technology,2026,98.81,77.69,6.97,0,Yes,2,2,Not Placed,,,0.0,,,
+ENG1898,Female,Information Technology,2026,90.21,69.76,6.85,0,No,3,2,Placed,DLF,Software Engineer,7.57,On-Campus,October,Pune
+ENG1899,Male,Information Technology,2026,88.18,80.71,8.46,0,No,5,2,Not Placed,,,0.0,,,
+ENG1900,Male,Computer Science & Engineering,2026,95.41,93.91,6.74,0,No,1,4,Placed,Infosys,Software Engineer,10.42,On-Campus,March,Kolkata
+ENG1901,Male,Computer Science & Engineering,2026,79.79,94.44,9.22,0,No,1,2,Not Placed,,,0.0,,,
+ENG1902,Female,Computer Science & Engineering,2026,83.53,79.13,8.27,0,Yes,4,0,Placed,Ashok Leyland,Business Analyst,5.7,On-Campus,December,Ahmedabad
+ENG1903,Female,Civil Engineering,2026,92.8,77.93,8.55,0,Yes,3,4,Placed,Havells,Business Analyst,6.8,On-Campus,August,Bengaluru
+ENG1904,Female,Chemical Engineering,2026,91.7,89.26,6.9,1,No,3,1,Not Placed,,,0.0,,,
+ENG1905,Male,Chemical Engineering,2026,85.02,91.53,7.19,0,Yes,3,2,Not Placed,,,0.0,,,
+ENG1906,Male,Information Technology,2026,84.61,82.75,7.54,0,No,0,1,Not Placed,,,0.0,,,
+ENG1907,Male,Information Technology,2026,80.64,75.82,7.26,2,No,2,0,Not Placed,,,0.0,,,
+ENG1908,Female,Computer Science & Engineering,2026,77.12,84.36,5.28,1,Yes,2,0,Not Placed,,,0.0,,,
+ENG1909,Male,Mechanical Engineering,2026,97.83,91.01,7.19,3,Yes,1,0,Placed,Capgemini,DevOps Engineer,5.03,On-Campus,January,Mumbai
+ENG1910,Female,Electrical Engineering,2026,84.26,77.2,6.43,0,Yes,0,2,Placed,Tata Power,Business Analyst,11.14,On-Campus,December,Delhi NCR
+ENG1911,Male,Electronics & Communication Engineering,2026,75.58,85.59,5.92,1,No,2,2,Placed,Siemens,Software Engineer,12.69,Off-Campus,November,Kolkata
+ENG1912,Female,Electronics & Communication Engineering,2026,84.73,80.87,7.79,0,Yes,3,1,Placed,Infosys,Data Engineer,10.65,On-Campus,January,Ahmedabad
+ENG1913,Female,Information Technology,2026,77.44,95.18,7.02,1,No,2,2,Placed,Cognizant,Data Analyst,10.0,On-Campus,February,Delhi NCR
+ENG1914,Male,Mechanical Engineering,2026,87.47,68.56,7.83,0,No,1,1,Not Placed,,,0.0,,,
+ENG1915,Male,Electronics & Communication Engineering,2026,80.37,83.51,8.87,0,No,2,2,Placed,BHEL,Graduate Engineer Trainee,8.04,On-Campus,September,Ahmedabad
+ENG1916,Female,Electronics & Communication Engineering,2026,80.8,86.92,7.57,1,No,0,5,Not Placed,,,0.0,,,
+ENG1917,Female,Electrical Engineering,2026,80.3,84.79,7.73,2,No,3,3,Placed,DLF,Data Engineer,7.3,On-Campus,November,Kolkata
+ENG1918,Female,Mechanical Engineering,2026,84.49,92.53,8.07,0,Yes,2,1,Not Placed,,,0.0,,,
+ENG1919,Female,Electronics & Communication Engineering,2026,84.02,73.39,7.05,0,Yes,0,1,Placed,Amazon,Graduate Engineer Trainee,22.64,Off-Campus,November,Bengaluru
+ENG1920,Male,Architecture,2026,77.23,79.97,8.7,0,No,5,1,Placed,L&T,Graduate Engineer Trainee,5.87,Off-Campus,August,Noida
+ENG1921,Female,Electronics & Communication Engineering,2026,72.7,97.29,8.77,2,No,1,0,Placed,Havells,QA Engineer,15.32,Pool Campus,December,Pune
+ENG1922,Female,Electronics & Communication Engineering,2026,72.64,87.93,8.42,0,No,1,3,Not Placed,,,0.0,,,
+ENG1923,Male,Electronics & Communication Engineering,2026,79.25,87.16,7.65,0,No,4,0,Placed,Accenture,Architect,4.68,Pool Campus,March,Kolkata
+ENG1924,Female,Mechanical Engineering,2026,81.74,79.88,6.29,0,Yes,2,1,Placed,ONGC,Graduate Engineer Trainee,6.68,On-Campus,January,Delhi NCR
+ENG1925,Female,Information Technology,2026,77.52,84.99,8.89,0,Yes,5,1,Placed,Infosys,Graduate Engineer Trainee,9.2,On-Campus,February,Coimbatore
+ENG1926,Male,Information Technology,2026,76.1,89.53,5.22,0,Yes,0,3,Placed,Capgemini,Graduate Engineer Trainee,4.93,Off-Campus,November,Chennai
+ENG1927,Male,Computer Science & Engineering,2026,87.83,66.04,7.38,0,Yes,0,2,Not Placed,,,0.0,,,
+ENG1928,Female,Civil Engineering,2026,72.56,87.32,7.52,0,No,4,5,Placed,PhonePe,QA Engineer,6.62,Off-Campus,January,Mumbai
+ENG1929,Female,Electronics & Communication Engineering,2026,79.63,81.24,6.61,0,Yes,2,0,Placed,Amazon,QA Engineer,8.59,Off-Campus,December,Noida
+ENG1930,Male,Mechanical Engineering,2026,72.55,81.68,7.02,0,No,2,0,Placed,Mu Sigma,Graduate Engineer Trainee,5.51,On-Campus,December,Noida
+ENG1931,Female,Mechanical Engineering,2026,86.49,76.1,6.31,1,No,7,3,Placed,Asian Paints,Software Engineer,15.27,Off-Campus,November,Pune
+ENG1932,Male,Electronics & Communication Engineering,2026,67.74,89.05,8.37,0,Yes,1,4,Placed,ONGC,QA Engineer,11.53,Pool Campus,February,Noida
+ENG1933,Male,Civil Engineering,2026,77.06,79.97,6.98,1,Yes,0,0,Placed,Wipro,Civil Engineer,12.27,Off-Campus,January,Mumbai
+ENG1934,Female,Electronics & Communication Engineering,2026,64.87,79.15,8.33,1,Yes,1,2,Placed,Accenture,Graduate Engineer Trainee,5.51,Pool Campus,October,Chennai
+ENG1935,Female,Electronics & Communication Engineering,2026,99.25,82.65,8.3,2,Yes,2,3,Placed,Tata Power,Graduate Engineer Trainee,6.02,On-Campus,December,Delhi NCR
+ENG1936,Male,Electronics & Communication Engineering,2026,90.02,91.44,7.55,1,Yes,1,0,Placed,Capgemini,Electrical Engineer,11.95,Off-Campus,February,Ahmedabad
+ENG1937,Female,Architecture,2026,91.43,78.41,8.58,0,Yes,5,0,Not Placed,,,0.0,,,
+ENG1938,Male,Electronics & Communication Engineering,2026,95.62,92.95,7.33,0,Yes,4,3,Not Placed,,,0.0,,,
+ENG1939,Male,Computer Science & Engineering,2026,81.55,84.91,8.01,2,Yes,1,1,Not Placed,,,0.0,,,
+ENG1940,Male,Chemical Engineering,2026,74.09,83.05,7.38,2,Yes,4,1,Placed,Tiger Analytics,DevOps Engineer,9.69,Off-Campus,February,Kolkata
+ENG1941,Male,Electronics & Communication Engineering,2026,78.58,83.85,7.1,0,Yes,1,5,Placed,L&T,Graduate Engineer Trainee,31.93,On-Campus,December,Chennai
+ENG1942,Female,Mechanical Engineering,2026,82.22,82.24,9.17,0,Yes,0,2,Placed,Infosys,Graduate Engineer Trainee,25.85,On-Campus,March,Pune
+ENG1943,Male,Mechanical Engineering,2026,87.96,83.32,6.2,0,Yes,0,3,Not Placed,,,0.0,,,
+ENG1944,Male,Electrical Engineering,2026,95.83,78.04,8.23,0,No,1,0,Placed,Tata Power,Graduate Engineer Trainee,25.53,Off-Campus,September,Noida
+ENG1945,Female,Information Technology,2026,91.69,73.28,6.38,0,No,3,3,Placed,DLF,QA Engineer,7.56,Off-Campus,November,Ahmedabad
+ENG1946,Male,Electronics & Communication Engineering,2026,72.58,83.13,7.41,0,Yes,2,1,Placed,Capgemini,Civil Engineer,12.36,On-Campus,December,Bengaluru
+ENG1947,Male,Computer Science & Engineering,2026,91.46,81.88,8.23,0,No,6,1,Not Placed,,,0.0,,,
+ENG1948,Male,Electronics & Communication Engineering,2026,61.68,89.66,7.26,2,No,3,2,Placed,Capgemini,Software Engineer,9.74,Off-Campus,January,Delhi NCR
+ENG1949,Male,Information Technology,2026,82.5,69.73,9.01,1,No,1,2,Placed,ABB,Graduate Engineer Trainee,10.5,Off-Campus,February,Coimbatore
+ENG1950,Male,Computer Science & Engineering,2026,79.64,99.01,7.4,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1951,Male,Information Technology,2026,69.71,92.91,8.18,1,No,4,1,Not Placed,,,0.0,,,
+ENG1952,Male,Mechanical Engineering,2026,74.28,90.82,7.51,0,No,5,1,Not Placed,,,0.0,,,
+ENG1953,Male,Civil Engineering,2026,83.59,86.41,6.93,1,Yes,1,2,Not Placed,,,0.0,,,
+ENG1954,Male,Information Technology,2026,98.03,73.29,5.61,1,Yes,1,1,Placed,EXL,Graduate Engineer Trainee,11.41,On-Campus,September,Coimbatore
+ENG1955,Male,Electronics & Communication Engineering,2026,77.97,96.14,6.14,0,Yes,2,1,Placed,BHEL,QA Engineer,31.67,Off-Campus,November,Hyderabad
+ENG1956,Male,Electronics & Communication Engineering,2026,81.48,79.55,7.45,1,No,4,1,Not Placed,,,0.0,,,
+ENG1957,Female,Mechanical Engineering,2026,100.0,74.81,7.33,1,No,3,1,Placed,Capgemini,Business Analyst,10.82,Off-Campus,November,Noida
+ENG1958,Male,Information Technology,2026,83.34,90.84,6.65,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1959,Male,Electrical Engineering,2026,80.91,62.43,7.35,0,No,3,1,Placed,L&T,QA Engineer,6.45,On-Campus,February,Delhi NCR
+ENG1960,Male,Electronics & Communication Engineering,2026,77.19,74.6,7.36,0,No,3,1,Not Placed,,,0.0,,,
+ENG1961,Female,Information Technology,2026,75.2,82.0,7.19,1,No,0,1,Placed,Accenture,Business Analyst,27.11,On-Campus,October,Pune
+ENG1962,Male,Architecture,2026,89.3,98.11,7.27,4,Yes,2,1,Not Placed,,,0.0,,,
+ENG1963,Male,Information Technology,2026,95.38,78.39,5.26,0,Yes,3,2,Placed,Capgemini,Software Engineer,4.44,Off-Campus,October,Pune
+ENG1964,Male,Civil Engineering,2026,88.17,87.68,8.13,0,No,8,0,Placed,Capgemini,Electrical Engineer,5.59,Off-Campus,December,Ahmedabad
+ENG1965,Female,Mechanical Engineering,2026,91.76,81.18,7.85,3,Yes,1,1,Placed,Capgemini,Graduate Engineer Trainee,11.57,On-Campus,January,Ahmedabad
+ENG1966,Male,Information Technology,2026,86.9,81.73,6.79,0,No,4,0,Not Placed,,,0.0,,,
+ENG1967,Male,Civil Engineering,2026,67.42,80.98,7.21,0,No,2,5,Placed,Tata Projects,Architect,11.7,Pool Campus,March,Kolkata
+ENG1968,Female,Information Technology,2026,68.72,82.67,8.26,0,No,1,1,Not Placed,,,0.0,,,
+ENG1969,Male,Chemical Engineering,2026,85.9,78.87,5.95,0,Yes,5,5,Not Placed,,,0.0,,,
+ENG1970,Female,Chemical Engineering,2026,95.08,74.74,7.58,3,Yes,2,3,Placed,Infosys,Architect,10.61,On-Campus,November,Mumbai
+ENG1971,Female,Electrical Engineering,2026,87.77,84.92,7.32,0,No,8,0,Placed,Infosys,Civil Engineer,23.52,Off-Campus,September,Bengaluru
+ENG1972,Male,Computer Science & Engineering,2026,81.71,72.94,9.25,1,Yes,7,0,Placed,Siemens,Software Engineer,4.93,On-Campus,November,Chennai
+ENG1973,Male,Information Technology,2026,89.54,72.51,7.18,0,Yes,3,0,Placed,Amazon,Data Analyst,12.05,Pool Campus,February,Delhi NCR
+ENG1974,Female,Civil Engineering,2026,91.94,69.62,7.27,1,Yes,3,3,Placed,Capgemini,Software Engineer,23.27,On-Campus,November,Hyderabad
+ENG1975,Male,Mechanical Engineering,2026,81.2,70.83,8.05,0,No,2,2,Placed,Cognizant,Graduate Engineer Trainee,12.0,On-Campus,October,Bengaluru
+ENG1976,Male,Civil Engineering,2026,84.22,98.67,8.87,0,Yes,1,0,Not Placed,,,0.0,,,
+ENG1977,Male,Civil Engineering,2026,76.26,80.21,8.52,1,Yes,4,3,Not Placed,,,0.0,,,
+ENG1978,Male,Information Technology,2026,64.48,77.91,6.05,1,Yes,1,2,Not Placed,,,0.0,,,
+ENG1979,Female,Architecture,2026,78.22,82.18,6.5,0,No,5,3,Placed,Havells,QA Engineer,10.1,Off-Campus,March,Bengaluru
+ENG1980,Male,Chemical Engineering,2026,81.16,85.62,8.33,0,No,2,0,Not Placed,,,0.0,,,
+ENG1981,Female,Civil Engineering,2026,88.08,79.24,7.25,0,Yes,0,0,Not Placed,,,0.0,,,
+ENG1982,Female,Computer Science & Engineering,2026,84.01,78.64,7.08,0,Yes,8,0,Not Placed,,,0.0,,,
+ENG1983,Female,Computer Science & Engineering,2026,92.99,94.97,6.37,0,No,0,0,Placed,Tiger Analytics,Mechanical Engineer,4.78,On-Campus,February,Pune
+ENG1984,Male,Information Technology,2026,89.3,90.58,7.83,1,Yes,3,1,Placed,Siemens,Graduate Engineer Trainee,12.4,On-Campus,August,Coimbatore
+ENG1985,Male,Electronics & Communication Engineering,2026,67.79,80.36,7.24,0,No,2,1,Not Placed,,,0.0,,,
+ENG1986,Male,Civil Engineering,2026,78.13,83.68,6.78,0,Yes,1,1,Not Placed,,,0.0,,,
+ENG1987,Male,Computer Science & Engineering,2026,88.13,78.32,7.27,1,Yes,1,0,Placed,Shapoorji Pallonji,Data Analyst,8.79,On-Campus,December,Coimbatore
+ENG1988,Male,Mechanical Engineering,2026,79.1,83.3,6.92,0,Yes,3,3,Placed,Microsoft,Data Analyst,6.32,Off-Campus,October,Ahmedabad
+ENG1989,Female,Electrical Engineering,2026,87.33,91.23,7.84,0,No,1,2,Placed,Microsoft,Business Analyst,10.19,On-Campus,January,Bengaluru
+ENG1990,Male,Chemical Engineering,2026,76.22,67.15,6.71,1,No,6,3,Placed,Bosch,Graduate Engineer Trainee,13.16,On-Campus,March,Chennai
+ENG1991,Male,Civil Engineering,2026,71.95,67.4,6.11,1,Yes,1,2,Placed,Tata Motors,Graduate Engineer Trainee,10.1,Off-Campus,September,Noida
+ENG1992,Female,Electronics & Communication Engineering,2026,69.0,82.42,5.12,0,No,1,3,Not Placed,,,0.0,,,
+ENG1993,Female,Mechanical Engineering,2026,94.98,100.0,5.12,1,No,3,5,Placed,L&T,Graduate Engineer Trainee,11.95,Pool Campus,November,Kolkata
+ENG1994,Female,Computer Science & Engineering,2026,79.48,84.59,7.56,1,No,7,3,Placed,Capgemini,Mechanical Engineer,6.35,On-Campus,February,Delhi NCR
+ENG1995,Male,Chemical Engineering,2026,80.99,69.97,7.86,2,No,3,3,Placed,L&T,Graduate Engineer Trainee,7.38,On-Campus,December,Mumbai
+ENG1996,Male,Electronics & Communication Engineering,2026,71.48,86.61,5.65,1,No,0,0,Placed,ONGC,Data Engineer,12.79,Off-Campus,February,Pune
+ENG1997,Male,Chemical Engineering,2026,81.8,74.16,6.33,0,No,3,1,Not Placed,,,0.0,,,
+ENG1998,Male,Electronics & Communication Engineering,2026,87.4,59.49,7.78,0,Yes,2,0,Placed,Cognizant,Data Analyst,3.54,On-Campus,February,Kolkata
+ENG1999,Male,Electronics & Communication Engineering,2026,77.18,93.68,6.24,0,Yes,2,1,Placed,DLF,Graduate Engineer Trainee,4.82,On-Campus,November,Coimbatore
+ENG2000,Female,Electronics & Communication Engineering,2026,88.17,80.44,7.3,1,No,2,0,Not Placed,,,0.0,,,

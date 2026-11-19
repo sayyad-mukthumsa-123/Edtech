@@ -1,0 +1,36 @@
+.venv/
+.venv-backend/
+venv/
+env/
+ENV/
+
+# JavaScript dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+
+# Python caches and test/coverage output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Notebook and editor-generated files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
