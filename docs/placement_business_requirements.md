@@ -35,6 +35,9 @@ workflows:
    are not automatically run by the API or notebooks.
 5. `powerbi/Placements.pbix` exists, but its connection configuration,
    measures, and refresh behavior have not been verified.
+6. The implemented React frontend under `frontend/` reads from FastAPI. It
+   provides dashboard, cohort, readiness, employer, compensation, student-list,
+   and student-detail views; it does not create or edit records.
 
 The MySQL table's actual schema, contents, and constraints must be checked in
 the target environment. The API's database name and credentials are configured
@@ -78,8 +81,8 @@ documented in the [KPI dictionary](placement_kpi_dictionary.md).
 The primary CSV currently contains 1,000 records and 18 columns. Its recorded
 statuses are 625 `Placed` and 375 `Not Placed`. It contains graduation years
 2021 through 2025. The separate synthetic CSV currently contains 1,000 records
-for 2026. These are file observations, not a guarantee about the live MySQL
-table or future data.
+for 2026, with 622 `Placed` and 378 `Not Placed` records. These are file
+observations, not a guarantee about the live MySQL table or future data.
 
 The source has no eligibility field. Company, role, placement type, season,
 and location can be missing for unplaced records. Zero package values on

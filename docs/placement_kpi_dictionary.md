@@ -18,8 +18,9 @@ importing any file into MySQL or including it in Power BI.
 
 Current observed file profile: 1,000 rows, 18 columns, 1,000 unique student
 IDs, 625 `Placed`, 375 `Not Placed`, and graduation years 2021–2025. The
-synthetic file currently has 1,000 rows for 2026. These are current file
-profiles; they do not describe the live MySQL table.
+  synthetic file currently has 1,000 rows for 2026, with 622 `Placed` and 378
+  `Not Placed` records. These are current file profiles; they do not describe
+  the live MySQL table.
 
 ## Shared terms and rules
 

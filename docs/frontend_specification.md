@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-This document defines the proposed React frontend for the Engineering
+This document describes the implemented React frontend for the Engineering
 Placement Analytics project: its pages, routes, page components, shared
 components, data behavior, visual conventions, technology choices, and
 deployment expectations.
@@ -51,7 +51,7 @@ where appropriate.
 | Charts | Chart.js | Render analytics charts. |
 | HTTP requests | Browser `fetch` only | Make all API calls through a shared frontend API module. Do not add or use Axios. |
 | API data and caching | Manual React state | Manage request, loading, error, and result state with React state and effects. No query/cache library is planned. |
-| Forms and validation | React Hook Form and Zod | Manage and validate record-entry forms before submission. |
+| Forms and validation | Native React controls | The current frontend has filter and search controls only; it has no record-entry form. |
 | Tables | Basic HTML tables | Display placement records and tabular breakdowns. |
 | Icons | Font Awesome | Supply navigation and action icons with accessible labels. |
 | End-to-end testing | Playwright | Test critical user flows in a browser. |
@@ -129,9 +129,10 @@ available through the frontend or API.
 - **LoadingState:** indicate that data is being requested.
 - **ErrorState:** explain that the request failed and provide a retry action.
 - **EmptyState:** explain when the successful response contains no values.
-- **FormField:** label, input, help text, and field-level validation message.
-- **ConfirmDialog/Alert:** use for consequential actions or clear request
-  feedback; no destructive record action is currently planned.
+- **Panel/PanelState:** shared panel framing plus loading, empty, and error
+  states with retry actions.
+- **TablePagination/TableScrollRegion:** client-side pagination and accessible
+  horizontally scrollable table regions.
 - **IconButton:** pair Font Awesome icons with accessible names and tooltips.
 
 All shared components should support keyboard navigation, visible focus,
@@ -480,8 +481,6 @@ backend enhancement recommended before production use.
   field details; otherwise show a useful form-level message.
 - On `404` for a student detail, show a not-found state with a route back to
   records.
-- On `409` during creation, explain that the Student ID already exists and
-  preserve the form contents.
 - On other non-success responses, show an explicit failure message. Do not
   present a success confirmation unless the API confirms success.
 - Avoid exposing stack traces, SQL details, credentials, or sensitive server
@@ -491,16 +490,14 @@ backend enhancement recommended before production use.
 
 Use Playwright for browser-level tests of the most important flows:
 
-1. Application navigation opens each primary route.
+1. Application navigation opens each implemented primary route.
 2. Dashboard and analytics pages show loading, data, empty, and error states.
 3. Year/branch filters are sent to analytics requests and update displayed
    results.
 4. Student ID search filters the loaded records.
 5. Opening a record displays the API response and handles a missing ID.
-6. The add-record form validates required and constrained fields.
-7. Successful creation displays confirmation; duplicate and failed requests
-   display errors without discarding user input.
-8. Mobile layout keeps navigation and page content usable.
+6. Student detail handles a missing ID and API errors.
+7. Mobile layout keeps navigation and page content usable.
 
 Tests should use a controlled API/test environment or mocked responses; do not
 depend on production student data. Configure ESLint for JavaScript and React,
@@ -551,20 +548,19 @@ work would improve reliability and scale:
 These are recommendations, not assumptions that the current API already
 supports the behavior.
 
-## 14. Suggested implementation order
+## 14. Current implementation status
 
-1. Create the React JavaScript application with Webpack 5 and Babel, and
-   configure npm, Tailwind CSS, ESLint, and React Router.
-2. Implement the application shell, shared loading/error/empty components,
-   and shared `fetch` API helper.
-3. Build the Dashboard and Cohort Comparison pages with analytics filters.
-4. Build Employers & Opportunities, Student Readiness, and Compensation.
-5. Build Student Records, record detail, and add-record form.
-6. Add responsive/accessibility refinements and Playwright coverage.
-7. Configure self-hosted static serving, API routing/CORS, HTTPS, and
-   environment-specific public API URL.
-8. Validate calculations and data provenance against the KPI definitions and
-   the configured database before release.
+The current frontend implements the application shell and all routes listed in
+Section 4. It uses React 18, React Router 7, Webpack 5, Babel, Tailwind CSS,
+Material UI, Chart.js, Font Awesome, browser `fetch`, and manual React state.
+The current npm scripts are `dev`, `build`, `lint`, `test:unit`, and
+`test:e2e`; there is no record-creation workflow.
+
+Remaining work is operational: validate the configured MySQL data, run the
+frontend and backend checks, configure production reverse proxy/CORS policy,
+and verify the Power BI source and refresh process separately. The backend
+pagination, filter-options, authentication, and database-readiness items in
+Section 13 remain recommendations, not current capabilities.
 
 ## 15. Related project documentation
 

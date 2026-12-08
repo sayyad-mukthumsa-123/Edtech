@@ -14,14 +14,19 @@ todos:
 isProject: false
 ---
 
-# Multiple linear regression for Package_LPA (updated)
+# Multiple linear regression for Package_LPA (planned)
+
+> Status: planning document only. `python/03_package_mlr.ipynb` does not
+> currently exist in this repository. The implemented notebooks are
+> `01_data_cleaning.ipynb` and `02_exploratory_analysis.ipynb`.
 
 ## Decisions locked in
 
 - **Task:** predict salary only (`Package_LPA`). Do not classify placed vs not placed.
 - **Model:** ordinary multiple linear regression only (`statsmodels.OLS`). No other learners.
 - **Scaling:** none. Keep CGPA, backlogs, projects, certifications, and LPA in original units.
-- **Deliverable:** [`python/03_package_mlr.ipynb`](../python/03_package_mlr.ipynb) only. No FastAPI, UI, or MySQL changes.
+- **Planned deliverable:** `python/03_package_mlr.ipynb` only. No FastAPI, UI,
+  or MySQL changes. This notebook has not yet been created.
 - **Data:** [`data/raw/Engineering_Placement_Final.csv`](../data/raw/Engineering_Placement_Final.csv). Do not mix in the 2026 synthetic file.
 
 ## Features and encoding (strict)

@@ -12,6 +12,7 @@ pipeline.
 
 ```text
 data/
+  README.md
   raw/
     Engineering_Placement_Final.csv
     Engineering_Placement_2026_Synthetic.csv
@@ -23,25 +24,36 @@ sql/
   Insert_2026_data.sql
 powerbi/
   Placements.pbix
+frontend/
+  src/
+  tests/
+  unit-tests/
+  package.json
 backend/
   main.py
   schemas.py
   database.py
-  requirements.txt
 docs/
   placement_business_requirements.md
   placement_kpi_dictionary.md
   placement_project_flow.md
   fastapi_pydantic_api_plan.md
+  frontend_specification.md
+  mlr_package_notebook.md
 requirements.txt
 .gitignore
 ```
 
-The root `requirements.txt` contains the notebook dependencies
-(`ipykernel`, pandas, matplotlib, and seaborn). `backend/requirements.txt`
-contains the FastAPI/Pydantic, Uvicorn, SQLAlchemy, MySQL driver, and dotenv
-dependencies. The `.gitignore` excludes local virtual environments, caches,
-notebook checkpoints, and `.env` files.
+The root `requirements.txt` contains both the notebook dependencies
+(`ipykernel`, pandas, matplotlib, and seaborn) and the FastAPI/Pydantic,
+Uvicorn, SQLAlchemy, MySQL driver, HTTPX, and dotenv backend dependencies. The
+`.gitignore` excludes local virtual environments, caches, notebook checkpoints,
+and `.env` files.
+
+The `frontend/` directory contains the implemented React application. It is
+built with Webpack and served during development on port 3000. Its API calls
+use the FastAPI service through the development proxy by default. The frontend
+does not create or update placement records.
 
 ## Data sources and verified file profile
 
@@ -50,8 +62,8 @@ notebook checkpoints, and `.env` files.
   IDs, 625 `Placed`, and 375 `Not Placed` records across graduation years
   2021–2025.
 - `Engineering_Placement_2026_Synthetic.csv` currently has 1,000 records for
-  graduation year 2026 and is explicitly synthetic. Neither current notebook
-  reads it.
+  graduation year 2026, with 622 `Placed` and 378 `Not Placed` records. It is
+  explicitly synthetic, and neither current notebook reads it.
 - The source fields are student ID, gender, branch, graduation year, Class 10
   and Class 12 percentages, CGPA, active backlogs, internship, projects,
   certifications, placement status, company, job role, package in LPA,
@@ -128,6 +140,15 @@ connects to the current MySQL table or that it uses the KPI definitions in
 this repository. If it uses Import mode, refresh is required to retrieve later
 database changes unless a separate refresh process is configured.
 
+### React frontend
+
+The frontend is implemented under `frontend/src/` with routes for the
+dashboard, cohort comparison, readiness, employers, compensation, student
+records, and student-record detail. It reads analytics and records from
+FastAPI only. Student ID search and 30-record table pagination are client-side
+because `GET /placements` currently returns all rows. There is no add, edit, or
+delete UI.
+
 ## Recommended analysis workflow
 
 1. **Agree on questions and measures.** Use
@@ -143,7 +164,7 @@ database changes unless a separate refresh process is configured.
    a `placement` table with the fields in `backend/schemas.py`.
 5. **Use SQL cautiously.** Review the analysis formulas and staging import
    before executing them. Back up the database before data changes.
-6. **Run the API.** Install `backend/requirements.txt`, configure environment
+6. **Run the API.** Install the root `requirements.txt`, configure environment
    variables, and start Uvicorn from the project root.
 7. **Validate report consistency.** Compare results only when source, data
    grain, filters, status denominator, and package rules match across tools.
@@ -166,7 +187,7 @@ Create and install a separate backend environment:
 ```powershell
 py -m venv .venv-backend
 .\.venv-backend\Scripts\Activate.ps1
-python -m pip install -r backend\requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Configure MySQL environment variables before starting the API:
@@ -185,6 +206,18 @@ Start the backend from the project root:
 python -m uvicorn main:app --app-dir backend --reload
 ```
 
+Start the frontend in a second PowerShell terminal:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend is available at `http://127.0.0.1:3000`. Run its checks from
+`frontend/` with `npm run lint`, `npm run build`, `npm run test:unit`, and
+`npm run test:e2e`.
+
 Use `/docs` for interactive API documentation and `/health` to check that the
 API process responds. `/health` does not check MySQL connectivity.
 
@@ -193,13 +226,14 @@ API process responds. `/health` does not check MySQL connectivity.
 | Area | Current evidence | Limitation/status |
 |---|---|---|
 | Raw data | Two CSV files exist under `data/raw/`. | Only the primary CSV is read by the current notebooks; synthetic file is separate. |
-| Python analysis | Cleaning and EDA notebooks exist. | Results are in notebook state; rerun the notebooks to refresh them. |
+| Python analysis | Cleaning and EDA notebooks exist. | Results are in notebook state; rerun the notebooks to refresh them. The proposed MLR notebook is not present. |
 | KPI definitions | Business and KPI documents exist. | SQL and Power BI implementations need alignment/verification. |
 | MySQL | Backend and SQL scripts target a `placement` table. | Actual live database schema, keys, constraints, and population are not verified by these files. |
 | FastAPI | Routes, Pydantic schemas, and environment-based DB setup exist. | API runtime still depends on a valid MySQL configuration and matching table. |
 | SQL import | A staging-to-placement script exists. | CSV import step and safe, repeatable transaction workflow are not established in the script. |
 | Power BI | `Placements.pbix` exists. | Its source, measures, pages, and refresh configuration are unverified. |
-| Automated backend tests | No persistent backend test module is currently present. | Prior in-memory mocked endpoint checks do not replace committed automated tests or live-database validation. |
+| React frontend | Implemented pages, API module, unit tests, and Playwright tests exist under `frontend/`. | Production hosting, API routing/CORS, and live-database validation remain deployment work. |
+| Automated backend tests | No persistent backend test module is currently present. | Frontend tests do not replace live-database validation. |
 
 ## Interpretation limits
 

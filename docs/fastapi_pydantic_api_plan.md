@@ -129,7 +129,7 @@ From the project root on Windows PowerShell:
 ```powershell
 py -m venv .venv-backend
 .\.venv-backend\Scripts\Activate.ps1
-python -m pip install -r backend\requirements.txt
+python -m pip install -r requirements.txt
 python -m uvicorn main:app --app-dir backend --reload
 ```
 
@@ -148,4 +148,4 @@ development environment.
 - [KPI dictionary](placement_kpi_dictionary.md)
 - [Project flow](placement_project_flow.md)
 - [Backend README](../backend/README.md)
-- [Backend dependency list](../backend/requirements.txt)
+- [Shared Python dependency list](../requirements.txt)
