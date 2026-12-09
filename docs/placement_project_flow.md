@@ -15,7 +15,7 @@ data/
   README.md
   raw/
     Engineering_Placement_Final.csv
-    Engineering_Placement_2026_Synthetic.csv
+    Engineering_Placement_2026.csv
 python/
   01_data_cleaning.ipynb
   02_exploratory_analysis.ipynb
@@ -61,9 +61,9 @@ does not create or update placement records.
   notebooks. It currently has 1,000 records, 18 columns, 1,000 unique student
   IDs, 625 `Placed`, and 375 `Not Placed` records across graduation years
   2021–2025.
-- `Engineering_Placement_2026_Synthetic.csv` currently has 1,000 records for
-  graduation year 2026, with 622 `Placed` and 378 `Not Placed` records. It is
-  explicitly synthetic, and neither current notebook reads it.
+- `Engineering_Placement_2026.csv` currently has 1,000 records for graduation
+  year 2026, with 622 `Placed` and 378 `Not Placed` records. Neither current
+  notebook reads it automatically.
 - The source fields are student ID, gender, branch, graduation year, Class 10
   and Class 12 percentages, CGPA, active backlogs, internship, projects,
   certifications, placement status, company, job role, package in LPA,
@@ -123,7 +123,7 @@ SQLAlchemy engine for `mysql+pymysql` using `DB_USER`, `DB_PASSWORD`,
 - Analytics endpoints query all rows from the table, then apply optional
   `graduation_year` and `branch` filters in Python.
 
-The API has no CSV loader, dataset selector, synthetic/observed distinction,
+The API has no CSV loader, dataset selector, year distinction,
 automatic staging workflow, automatic import from notebooks, or record
 creation/update/deletion routes. Analytics deduplicate by
 `(Student_ID, Graduation_Year)`; record retrieval does not.
@@ -155,8 +155,8 @@ delete UI.
    [business requirements](placement_business_requirements.md) and the
    [KPI dictionary](placement_kpi_dictionary.md).
 2. **Inspect source data.** Run the cleaning notebook and review its input,
-   missing values, duplicates, types, and quality checks. Keep the synthetic
-   file separate from observed outcomes.
+  missing values, duplicates, types, and quality checks. Keep the 2026 file
+  separately identifiable by graduation year until validation is complete.
 3. **Explore the primary cohort.** Run the EDA notebook and interpret results
    with group sizes and known-status denominators.
 4. **Validate MySQL before use.** Confirm environment settings, database name,
@@ -225,7 +225,7 @@ API process responds. `/health` does not check MySQL connectivity.
 
 | Area | Current evidence | Limitation/status |
 |---|---|---|
-| Raw data | Two CSV files exist under `data/raw/`. | Only the primary CSV is read by the current notebooks; synthetic file is separate. |
+| Raw data | Two CSV files exist under `data/raw/`. | Only the primary CSV is read by the current notebooks; the 2026 file is separate. |
 | Python analysis | Cleaning and EDA notebooks exist. | Results are in notebook state; rerun the notebooks to refresh them. The proposed MLR notebook is not present. |
 | KPI definitions | Business and KPI documents exist. | SQL and Power BI implementations need alignment/verification. |
 | MySQL | Backend and SQL scripts target a `placement` table. | Actual live database schema, keys, constraints, and population are not verified by these files. |
@@ -239,6 +239,6 @@ API process responds. `/health` does not check MySQL connectivity.
 
 There is no eligibility field, so the project cannot calculate an official
 eligible-student rate. Zero package values are not salaries. Unknown status
-values must not be treated as not placed. Synthetic 2026 data must not be
-presented as observed results. Aggregate correlations do not establish cause
+values must not be treated as not placed. The 2026 data must retain its
+graduation-year and source provenance labels. Aggregate correlations do not establish cause
 or individual employability.

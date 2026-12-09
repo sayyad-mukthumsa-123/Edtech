@@ -1,18 +1,14 @@
 import os
 
 from dotenv import load_dotenv
-from sqlalchemy import URL, create_engine, text
+from sqlalchemy import create_engine, text
 
 load_dotenv()
 
-DATABASE_URL = URL.create(
-    drivername="mysql+pymysql",
-    username=os.getenv("DB_USER"),
-    password=os.getenv("DB_PASSWORD"),
-    host=os.getenv("DB_HOST", "localhost"),
-    port=int(os.getenv("DB_PORT", "3306")),
-    database=os.getenv("DB_NAME"),
-)
+DATABASE_URL = os.getenv("DATABASE_URL")
+
+if not DATABASE_URL:
+    raise RuntimeError("DATABASE_URL must be set in the environment")
 
 engine = create_engine(
     DATABASE_URL,

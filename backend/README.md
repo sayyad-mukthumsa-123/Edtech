@@ -71,11 +71,7 @@ Create or update `.env` in the project root. Use your own MySQL credentials;
 the following is a template and must not be committed with real secrets:
 
 ```dotenv
-DB_HOST=localhost
-DB_PORT=3306
-DB_NAME=placement_career_analytics
-DB_USER=your_mysql_username
-DB_PASSWORD=your_mysql_password
+DATABASE_URL=mysql+pymysql://your_mysql_username:your_mysql_password@localhost:3306/placement_career_analytics
 ```
 
 `database.py` calls `load_dotenv()`, so these values are loaded when the API
@@ -86,21 +82,21 @@ You can also set values for the current PowerShell session instead of using a
 `.env` file:
 
 ```powershell
-$env:DB_HOST = "localhost"
-$env:DB_PORT = "3306"
-$env:DB_NAME = "placement_career_analytics"
-$env:DB_USER = "your_mysql_username"
-$env:DB_PASSWORD = "your_mysql_password"
+$env:DATABASE_URL = "mysql+pymysql://your_mysql_username:your_mysql_password@localhost:3306/placement_career_analytics"
 ```
 
 Close the terminal or remove the session variables when finished if they are
 not intended to persist.
 
-### Database environment variables
+### Database environment variable
 
 `database.py` calls `load_dotenv()`, so the project-root `.env` file may provide
 these values. Environment variables take precedence according to
 `python-dotenv`'s normal loading behavior.
+
+The backend uses one required variable, `DATABASE_URL`, containing the complete
+SQLAlchemy database URL (for example,
+`mysql+pymysql://username:password@localhost:3306/placement_career_analytics`).
 
 | Variable | Required | Default | Meaning |
 |---|---:|---|---|
@@ -304,8 +300,8 @@ Placement_Type, Placement_Season, Location
 ```
 
 The backend does not verify the live schema, primary keys, uniqueness
-constraints, indexes, data provenance, or whether rows are observed or
-synthetic. Verify those separately before deployment.
+constraints, indexes, data provenance, or whether rows belong to the intended
+graduation years. Verify those separately before deployment.
 
 ## Error and limitation behavior
 

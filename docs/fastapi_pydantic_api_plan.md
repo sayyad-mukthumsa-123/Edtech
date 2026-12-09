@@ -7,7 +7,7 @@ The backend is a FastAPI application in `backend/main.py`. It uses
 `backend/database.py` for the SQLAlchemy MySQL connection.
 
 The API reads from one MySQL table, `placement`. It does not read
-project CSV files, import notebook data, choose between observed/synthetic
+project CSV files, import notebook data, or choose between year datasets
 datasets, create database tables, or execute the SQL scripts automatically.
 All rows already in the configured MySQL table are in the API's data scope.
 

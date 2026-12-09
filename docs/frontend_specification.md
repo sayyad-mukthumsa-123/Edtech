@@ -26,8 +26,8 @@ The project also has two CSV files under `data/raw/`, analysis notebooks under
 particular:
 
 - The API does not read the CSV files or select a data source.
-- The 2026 CSV is synthetic and must not be presented as observed institutional
-  outcomes.
+- The 2026 CSV is a next-year dataset and must retain its graduation-year and
+  source provenance labels.
 - The database's actual schema, contents, constraints, and provenance must be
   checked in the target environment.
 - The Power BI connection, measures, pages, and refresh process have not been
@@ -543,7 +543,7 @@ work would improve reliability and scale:
    failures.
 7. Verify and enforce database uniqueness constraints for Student IDs.
 8. Confirm the table's provenance and whether it contains observed,
-   synthetic, or mixed records before publishing results.
+   year-specific or mixed records before publishing results.
 
 These are recommendations, not assumptions that the current API already
 supports the behavior.

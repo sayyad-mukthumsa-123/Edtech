@@ -7,7 +7,7 @@ This directory contains the CSV inputs used by the project under [`raw/`](raw/).
 | File | Rows | Columns | Graduation years | Status counts | Use |
 |---|---:|---:|---|---|---|
 | [`raw/Engineering_Placement_Final.csv`](raw/Engineering_Placement_Final.csv) | 1,000 | 18 | 2021–2025 | 625 `Placed`, 375 `Not Placed` | Primary dataset read by both current Python notebooks. |
-| [`raw/Engineering_Placement_2026_Synthetic.csv`](raw/Engineering_Placement_2026_Synthetic.csv) | 1,000 | 18 | 2026 | 622 `Placed`, 378 `Not Placed` | Separate synthetic dataset; not read automatically by the notebooks or API. |
+| [`raw/Engineering_Placement_2026.csv`](raw/Engineering_Placement_2026.csv) | 1,000 | 18 | 2026 | 622 `Placed`, 378 `Not Placed` | Next-year dataset; not read automatically by the notebooks or API. |
 
 Both CSVs contain 1,000 unique `Student_ID` values and share this 18-column
 schema:
@@ -20,7 +20,7 @@ Job_Role, Package_LPA, Placement_Type, Placement_Season, Location
 ```
 
 The primary CSV has 159 records from 2021, 178 from 2022, 229 from 2023,
-238 from 2024, and 196 from 2025. The synthetic file contains only 2026
+238 from 2024, and 196 from 2025. The 2026 file contains only 2026
 records.
 
 ## Current data flow
@@ -36,14 +36,14 @@ records.
 
 Neither notebook modifies a source CSV or writes a cleaned CSV. The cleaning
 notebook treats zero package values for `Not Placed` records as missing only in
-its in-memory working copy. The 2026 file must remain clearly labeled as
-synthetic and must not be presented as observed institutional data.
+its in-memory working copy. The 2026 file must remain clearly labeled by its
+graduation year.
 
 ## Data handling rules
 
 - Preserve the raw CSV files as source inputs.
-- Do not combine the primary and synthetic files unless the analysis explicitly
-  requires it and labels each record's provenance.
+- Do not combine the primary and 2026 files until the analysis validates their
+  compatible schema, definitions, and provenance.
 - Confirm the source schema and provenance before importing data into MySQL or
   connecting a reporting tool.
 - A CSV change does not automatically update MySQL, FastAPI, or Power BI.

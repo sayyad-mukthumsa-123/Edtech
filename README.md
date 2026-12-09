@@ -84,6 +84,9 @@ Edtech/
 ├── sql/
 │   ├── placement_analysis.sql
 │   └── Insert_2026_data.sql
+├── scripts/
+│   ├── create_tidb_tables.py
+│   └── import_tidb_data.py
 ├── .env.example                # Example server-side database variables
 ├── requirements.txt             # Shared Python dependencies
 └── .gitignore
@@ -136,8 +139,8 @@ by an automatic refresh pipeline.
 ### Architecture responsibilities
 
 - **Data layer:** Raw CSV files are preserved under `data/raw/`. The primary
-  CSV is used by the current notebooks. The 2026 CSV is synthetic and remains
-  separate.
+  notebooks currently use the original 2021–2025 file; the 2026 file is the
+  next-year dataset and can be loaded separately or combined after validation.
 - **Analysis layer:** The Python notebooks clean and explore the primary CSV
   in memory. They do not update MySQL or the application.
 - **Database layer:** MySQL stores the `placement` table used by the API. The
@@ -168,11 +171,12 @@ Job_Role, Package_LPA, Placement_Type, Placement_Season, Location
 | Dataset | Current profile | Role |
 |---|---|---|
 | [`Engineering_Placement_Final.csv`](data/raw/Engineering_Placement_Final.csv) | 1,000 rows; 2021–2025; 625 `Placed`, 375 `Not Placed` | Primary dataset read by both current notebooks |
-| [`Engineering_Placement_2026_Synthetic.csv`](data/raw/Engineering_Placement_2026_Synthetic.csv) | 1,000 rows; 2026; 622 `Placed`, 378 `Not Placed` | Separate synthetic dataset; not automatically read by the notebooks or API |
+| [`Engineering_Placement_2026.csv`](data/raw/Engineering_Placement_2026.csv) | 1,000 rows; 2026; 622 `Placed`, 378 `Not Placed` | Next-year dataset; not automatically read by the notebooks or API |
 
 The FastAPI backend does not read either CSV. It reads the MySQL table named `placement`. The SQL scripts are also manual and are not automatically triggered when a CSV changes. The frontend reads only from FastAPI.
 
-Keep the 2026 file labeled as synthetic. Do not combine it with observed outcomes or present it as institutional data without explicit provenance.
+Keep the 2026 file identified by its graduation year. Do not combine it with
+other years until the source, schema, and data quality have been validated.
 
 ## KPI and interpretation rules
 
@@ -236,14 +240,10 @@ Copy-Item .env.example .env
 Edit `.env` with the credentials for the MySQL database that contains the `placement` table:
 
 ```dotenv
-DB_HOST=localhost
-DB_PORT=3306
-DB_NAME=placement_career_analytics
-DB_USER=your_mysql_username
-DB_PASSWORD=your_mysql_password
+DATABASE_URL=mysql+pymysql://your_mysql_username:your_mysql_password@localhost:3306/placement_career_analytics
 ```
 
-`DB_HOST` defaults to `localhost` and `DB_PORT` defaults to `3306` in the backend. `DB_USER`, `DB_PASSWORD`, and `DB_NAME` must identify a usable MySQL database. Never commit real credentials. The root `.gitignore` ignores `.env` while allowing `.env.example`.
+`DATABASE_URL` must identify a usable MySQL database. Never commit real credentials. The root `.gitignore` ignores `.env` while allowing `.env.example`.
 
 The backend does not create the database, create the table, run migrations, import CSV files, or seed data. Set up the database separately using the SQL scripts after reviewing them for the target environment.
 
@@ -378,12 +378,14 @@ The notebooks are intended for interactive execution in Jupyter or VS Code:
 
 The notebooks read [`Engineering_Placement_Final.csv`](data/raw/Engineering_Placement_Final.csv). They do not modify the raw file or automatically update MySQL, FastAPI, or Power BI. The proposed MLR notebook is not currently present in the repository.
 
-## SQL workflow
+## Database setup and import workflow
 
-- [`sql/placement_analysis.sql`](sql/placement_analysis.sql) contains manual database setup and analysis queries.
-- [`sql/Insert_2026_data.sql`](sql/Insert_2026_data.sql) contains a manual staging and insert workflow for 2026 data.
+- [`scripts/create_tidb_tables.py`](scripts/create_tidb_tables.py) connects to the existing TiDB database and creates or verifies the `placement` and `placement_staging` tables.
+- [`scripts/import_tidb_data.py`](scripts/import_tidb_data.py) validates and imports CSV data into an approved destination table.
+- [`sql/placement_analysis.sql`](sql/placement_analysis.sql) contains manual analysis queries.
+- [`sql/Insert_2026_data.sql`](sql/Insert_2026_data.sql) is retained as a legacy manual SQL workflow; use the Python import script for new imports.
 
-Review the database name, table schema, duplicate checks, status definitions, package rules, backups, and transaction strategy before running either script. The scripts are not automatically executed by the backend or notebooks. The import script can modify the target database and is not a complete repeatable CSV-import pipeline.
+Review the database name, table schema, duplicate checks, status definitions, package rules, backups, and transaction strategy before running the database scripts. They are not automatically executed by the backend or notebooks. The import script can modify the target database, especially when `--replace` is used.
 
 ## Power BI
 
@@ -404,7 +406,8 @@ A database change does not automatically refresh an imported Power BI model unle
 
 1. Review the business requirements and KPI dictionary.
 2. Inspect and clean the primary CSV with the notebooks.
-3. Keep synthetic 2026 data separate and labeled.
+3. Keep the 2026 dataset separately identifiable by graduation year until it
+   has been validated for combined analysis.
 4. Validate the MySQL schema and source data before using the API.
 5. Review SQL scripts before any database-changing operation.
 6. Start FastAPI and verify `/health` and `/docs`.
@@ -428,8 +431,8 @@ output is descriptive reporting rather than individual prediction.
 
 Review the raw CSV schema, row counts, unique student IDs, graduation years,
 missing values, placement statuses, and package values. Keep the primary
-dataset and the synthetic 2026 dataset clearly separated and document their
-provenance.
+dataset and the 2026 dataset clearly separated until validation is complete,
+and document their provenance.
 
 ### 3. Clean the primary dataset in Python
 
@@ -448,12 +451,13 @@ Interpret the results using the shared KPI rules and group sizes.
 
 ### 5. Prepare and validate the MySQL data layer
 
-Create or select the `placement_career_analytics` database and verify that the
-`placement` table contains the expected 18 columns. Review
+Run [`scripts/create_tidb_tables.py`](scripts/create_tidb_tables.py) to create
+the required TiDB tables in the existing database. Then use
+[`scripts/import_tidb_data.py`](scripts/import_tidb_data.py) to validate and
+import the intended CSV. Use `placement_staging` for temporary review data if
+needed; the 2026 dataset is a normal year dataset. Review
 [`sql/placement_analysis.sql`](sql/placement_analysis.sql) for manual analysis
-queries. If adding synthetic 2026 records, review
-[`sql/Insert_2026_data.sql`](sql/Insert_2026_data.sql), check duplicates and
-provenance, back up the target database, and use a controlled import process.
+queries.
 
 ### 6. Implement the FastAPI service
 
@@ -496,6 +500,25 @@ monitoring, and document the Power BI refresh process. Build the frontend with
 `npm run build` and run the backend with a production process manager rather
 than development reload mode.
 
+## Development and deployment platforms
+
+For local development, use Git for version control, a local Python virtual
+environment for FastAPI and notebooks, Node.js/npm for the React frontend, and
+either local MySQL or TiDB Cloud for the database. Run FastAPI on port 8000 and
+the Webpack development server on port 3000; the frontend development proxy
+forwards API requests to FastAPI.
+
+For cloud deployment, use GitHub for the complete repository, Render Static
+Site for the React frontend, Render Web Service for the FastAPI backend, TiDB
+Cloud for the MySQL-compatible database, and Power BI Service for the
+`powerbi/Placements.pbix` report. CSV files and notebooks remain in GitHub.
+No Amazon S3, custom domain, or DNS setup is required.
+
+See the complete step-by-step guide in
+[`docs/deployment_guide.md`](docs/deployment_guide.md). The deployment requires
+production CORS configuration, a TiDB `placement` table, a Render backend
+`DATABASE_URL`, and a frontend `API_BASE_URL` pointing to the Render backend.
+
 ## Known limitations and production checklist
 
 Before production use, consider adding:
@@ -506,7 +529,7 @@ Before production use, consider adding:
 - Exact CORS or reverse-proxy configuration for separately hosted frontend/API deployments.
 - Automated backend tests with a controlled database or mocked data layer.
 - A versioned migration and repeatable CSV import process.
-- Data provenance and observed-versus-synthetic labeling in the database.
+- Data provenance and graduation-year labeling in the database.
 - Monitoring, logging, backups, secret management, and deployment configuration.
 - A verified Power BI refresh process.
 

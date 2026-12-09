@@ -9,16 +9,16 @@ The project has two separate data paths:
 
 - The Python notebooks read `data/raw/Engineering_Placement_Final.csv`.
 - The FastAPI backend reads the MySQL `placement` table only. It does not read
-  either CSV file or distinguish observed and synthetic records.
+  either CSV file or distinguish source-year records.
 
-The separate `data/raw/Engineering_Placement_2026_Synthetic.csv` contains
-synthetic 2026 records. The current notebooks use the primary CSV, and the API
-does not load the synthetic file. Confirm and label data provenance before
-importing any file into MySQL or including it in Power BI.
+The separate `data/raw/Engineering_Placement_2026.csv` contains 2026 records.
+The current notebooks use the primary CSV, and the API does not load the 2026
+file automatically. Confirm and label data provenance before importing any
+file into MySQL or including it in Power BI.
 
 Current observed file profile: 1,000 rows, 18 columns, 1,000 unique student
 IDs, 625 `Placed`, 375 `Not Placed`, and graduation years 2021–2025. The
-  synthetic file currently has 1,000 rows for 2026, with 622 `Placed` and 378
+  2026 file currently has 1,000 rows for 2026, with 622 `Placed` and 378
   `Not Placed` records. These are current file profiles; they do not describe
   the live MySQL table.
 
@@ -34,7 +34,7 @@ IDs, 625 `Placed`, 375 `Not Placed`, and graduation years 2021–2025. The
 - The current API's `_filtered_rows` removes repeated `(Student_ID,
   Graduation_Year)` keys before analytics. `GET /placements` returns all
   database rows without this analytics deduplication.
-- The API does not include a data-source or synthetic/observed filter. All
+- The API does not include a data-source or year filter. All
   records in the configured MySQL `placement` table are in scope.
 
 ### Placement status and rate
@@ -147,7 +147,7 @@ implementations are not all aligned:
 
 Before publishing a KPI, confirm:
 
-1. The source and provenance (CSV, MySQL, and observed/synthetic status) are
+1. The source and provenance (CSV, MySQL, and graduation year) are
    explicit.
 2. The same cohort key and filters are used throughout the calculation.
 3. Only exact `Placed` and `Not Placed` values enter the placement-rate

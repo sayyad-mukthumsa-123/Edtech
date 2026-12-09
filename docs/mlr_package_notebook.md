@@ -27,7 +27,7 @@ isProject: false
 - **Scaling:** none. Keep CGPA, backlogs, projects, certifications, and LPA in original units.
 - **Planned deliverable:** `python/03_package_mlr.ipynb` only. No FastAPI, UI,
   or MySQL changes. This notebook has not yet been created.
-- **Data:** [`data/raw/Engineering_Placement_Final.csv`](../data/raw/Engineering_Placement_Final.csv). Do not mix in the 2026 synthetic file.
+- **Data:** [`data/raw/Engineering_Placement_Final.csv`](../data/raw/Engineering_Placement_Final.csv). Validate any 2026 file separately before combining years.
 
 ## Features and encoding (strict)
 

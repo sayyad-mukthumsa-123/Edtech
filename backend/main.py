@@ -1,7 +1,9 @@
+import os
 from statistics import median
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException, status
+from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 
 from database import engine
@@ -21,6 +23,20 @@ from schemas import (
 )
 
 app = FastAPI()
+
+# The frontend is hosted separately from FastAPI in the deployment architecture.
+# Keep a local default for development, while allowing Render to supply the
+# exact deployed frontend origin through FRONTEND_ORIGIN.
+frontend_origin = os.getenv("FRONTEND_ORIGIN", "http://127.0.0.1:3000").strip()
+allowed_origins = [origin.strip() for origin in frontend_origin.split(",") if origin.strip()]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_credentials=False,
+    allow_methods=["GET"],
+    allow_headers=["Accept", "Content-Type"],
+)
 
 GROUP_COLUMNS = {
     "internship": "Internship",
