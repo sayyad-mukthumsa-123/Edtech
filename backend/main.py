@@ -25,10 +25,14 @@ from schemas import (
 app = FastAPI()
 
 # The frontend is hosted separately from FastAPI in the deployment architecture.
-# Keep a local default for development, while allowing Render to supply the
-# exact deployed frontend origin through FRONTEND_ORIGIN.
-frontend_origin = os.getenv("FRONTEND_ORIGIN", "http://127.0.0.1:3000").strip()
-allowed_origins = [origin.strip() for origin in frontend_origin.split(",") if origin.strip()]
+# Keep local development working while requiring each deployment environment
+# to supply its exact frontend origin through FRONTEND_ORIGIN.
+frontend_origin = os.getenv("FRONTEND_ORIGIN", "http://127.0.0.1:3000")
+allowed_origins = [
+    origin.strip().rstrip("/")
+    for origin in frontend_origin.split(",")
+    if origin.strip()
+]
 
 app.add_middleware(
     CORSMiddleware,
